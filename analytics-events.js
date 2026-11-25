@@ -39,3 +39,21 @@
 
   window.rrAnalytics = { trackEvent: trackEvent };
 })();
+
+/* Metricool website analytics */
+(function () {
+  'use strict';
+  if (!(window.location.hostname === "1822kitchenandbar.com" || window.location.hostname === "www.1822kitchenandbar.com")) return;
+  var path = window.location.pathname.toLowerCase().replace(/\/+$/, '');
+  var hash = "2213203f465213e544535423ce13dca7";
+
+  if (!hash || window.__rivaMetricoolLoaded) return;
+  window.__rivaMetricoolLoaded = true;
+  var script = document.createElement('script');
+  script.src = 'https://tracker.metricool.com/resources/be.js';
+  script.async = true;
+  script.onload = function () {
+    if (window.beTracker) window.beTracker.t({ hash: hash });
+  };
+  document.head.appendChild(script);
+})();
