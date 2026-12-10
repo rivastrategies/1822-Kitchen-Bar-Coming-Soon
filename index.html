@@ -74,7 +74,7 @@
     <nav class="site-nav" aria-label="Main navigation">
       <a href="#space">The Space</a>
       <a href="#story">Our Story</a>
-      <a href="#menus">Menus</a>
+      <a href="#menus">Menu</a>
       <a href="#visit">Visit</a>
     </nav>
   </header>
@@ -94,7 +94,7 @@
         <p class="lede">Generations of family hospitality, taking a new place in Wilchester—at the heart of Houston’s Memorial area.</p>
         <div class="hero-actions">
           <a class="button" href="#space">Explore The Space</a>
-          <a class="text-link" href="#menus">Menus Coming Soon</a>
+          <a class="text-link" href="#menus">View The Menu</a>
         </div>
       </div>
     </section>
@@ -231,66 +231,274 @@
     <section class="band" id="menus" aria-labelledby="menus-heading">
       <div class="wrap">
         <div class="section-head">
-          <p class="kicker">Menus</p>
-          <h2 id="menus-heading">Lunch, Dinner, And Drinks</h2>
-          <p class="lede">The Lunch, Dinner, and Drinks &amp; Bar menus are launching next. Each section below is ready for the official menu file. No prices are listed until those files are in.</p>
+          <p class="kicker">Menu</p>
+          <h2 id="menus-heading">The Menu</h2>
+          <p class="menu-edition">1822 12.2026</p>
         </div>
         <div class="menu-board" data-menu-root>
-          <div class="menu-tabs" role="tablist" aria-label="Menus">
-            <button type="button" role="tab" id="tab-lunch" aria-controls="panel-lunch" aria-selected="true" tabindex="0">Lunch</button>
-            <button type="button" role="tab" id="tab-dinner" aria-controls="panel-dinner" aria-selected="false" tabindex="-1">Dinner</button>
-            <button type="button" role="tab" id="tab-drinks" aria-controls="panel-drinks" aria-selected="false" tabindex="-1">Drinks &amp; Bar</button>
+          <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+            <button type="button" role="tab" id="tab-all" data-filter="all" aria-selected="true" tabindex="0">All</button>
+            <button type="button" role="tab" id="tab-starters" data-filter="starters" aria-selected="false" tabindex="-1">Starters</button>
+            <button type="button" role="tab" id="tab-salads" data-filter="salads" aria-selected="false" tabindex="-1">Garden Salads &amp; Soup</button>
+            <button type="button" role="tab" id="tab-burgers" data-filter="burgers" aria-selected="false" tabindex="-1">Burgers &amp; Sandwiches</button>
+            <button type="button" role="tab" id="tab-entrees" data-filter="entrees" aria-selected="false" tabindex="-1">Entrées</button>
+            <button type="button" role="tab" id="tab-sides" data-filter="sides" aria-selected="false" tabindex="-1">Southern Sides</button>
+            <button type="button" role="tab" id="tab-desserts" data-filter="desserts" aria-selected="false" tabindex="-1">Desserts</button>
+            <button type="button" role="tab" id="tab-kids" data-filter="kids" aria-selected="false" tabindex="-1">Kid's Menu</button>
           </div>
-          <div role="tabpanel" id="panel-lunch" aria-labelledby="tab-lunch">
-            <p class="menu-empty">Launching next. This section is ready for the official Lunch menu.</p>
-            <ul class="menu-items" hidden></ul>
+        <section class="menu-group" id="menu-starters" data-category="starters">
+          <h3>Starters</h3>
+          <ul class="dish-grid">
+              <li>
+                <h4>Fried Zucchini</h4>
+                <p>Horseradish aioli</p>
+              </li>
+              <li>
+                <h4>Blistered Shishito Peppers <abbr class="gf" title="Gluten free">GF</abbr></h4>
+                <p>Wasabi soy aioli</p>
+              </li>
+              <li>
+                <h4>Shrimp Brochette <abbr class="gf" title="Gluten free">GF</abbr></h4>
+                <p>Jumbo Gulf shrimp, pepper jack cheese &amp; jalapeño, wrapped in bacon. Cajun remoulade for dipping (5pc)</p>
+              </li>
+              <li>
+                <h4>Shrimp &amp; Crawfish Fondue</h4>
+                <p>Gulf shrimp, Louisiana crawfish, garlic bread</p>
+              </li>
+              <li>
+                <h4>Spinach &amp; Artichoke Dip</h4>
+                <p>Served with fresh tortilla chips</p>
+              </li>
+              <li>
+                <h4>Wings</h4>
+                <p>6pc Texas-sized chicken wings. Buffalo or Garlic Parmesan. Ranch or bleu cheese</p>
+              </li>
+          </ul>
+
+        </section>
+        <section class="menu-group" id="menu-salads" data-category="salads">
+          <h3>Garden Salads &amp; Soup</h3>
+          <ul class="dish-grid">
+              <li>
+                <h4>Chicken &amp; Sausage Gumbo</h4>
+                <p>White rice &amp; garlic bread</p>
+              </li>
+              <li>
+                <h4>Tortilla Soup <abbr class="gf" title="Gluten free">GF</abbr></h4>
+                <p>Classic tortilla soup with fresh carrots, zucchini, yellow squash, tomatoes, shredded chicken, jack cheese &amp; diced avocado topped with crispy tortilla strips</p>
+              </li>
+              <li>
+                <h4>Soup &amp; Salad</h4>
+                <p>Your choice of tortilla soup or chicken &amp; sausage gumbo with a house salad</p>
+              </li>
+              <li>
+                <h4>House Salad</h4>
+                <p>Fresh iceberg &amp; green leaf lettuce, tomatoes, red onions, carrots, grated cheddar &amp; homemade croutons</p>
+              </li>
+              <li>
+                <h4>Classic Caesar Salad</h4>
+                <p>Romaine, croutons, parmesan cheese, tossed in homemade Caesar dressing</p>
+              </li>
+              <li>
+                <h4>Cobb Salad</h4>
+                <p>Green leaf &amp; iceberg mix, bleu cheese, egg, avocado, cherry tomatoes, red onion, bacon &amp; homemade croutons</p>
+                <p class="menu-options">Grilled or crispy chicken · Grilled shrimp</p>
+              </li>
+              <li>
+                <h4>Seafood Salad</h4>
+                <p>Spring mix, red onion, purple cabbage, radish, mango, avocado, cherry tomatoes, feta cheese &amp; strawberries</p>
+                <p class="menu-options">Ahi Tuna · Atlantic Salmon · Gulf Shrimp</p>
+              </li>
+              <li>
+                <h4>Chicken Caesar Salad</h4>
+                <p>Romaine lettuce, croutons, parmesan cheese, tossed in homemade Caesar dressing &amp; topped with grilled chicken</p>
+                <p class="menu-options">Add Avocado · Add Bacon</p>
+              </li>
+          </ul>
+          <div class="menu-notes">
+            <p class="menu-note"><abbr class="gf" title="Gluten free">GF</abbr> Our salads are gluten free when ordered without croutons. Crispy chicken is not gluten-free.</p>
+            <p class="menu-note"><span class="menu-label">Dressing Choices</span> Cilantro Lime Vinaigrette, Balsamic Vinaigrette, Lemon Vinaigrette, Ranch, Bleu Cheese, Caesar, Oil &amp; Vinegar</p>
+            <p class="menu-note"><abbr class="gf" title="Gluten free">GF</abbr> Vinaigrette dressings are gluten-free</p>
           </div>
-          <div role="tabpanel" id="panel-dinner" aria-labelledby="tab-dinner" hidden>
-            <p class="menu-empty">Launching next. This section is ready for the official Dinner menu.</p>
-            <ul class="menu-items" hidden></ul>
+        </section>
+        <section class="menu-group" id="menu-burgers" data-category="burgers">
+          <h3>Burgers &amp; Sandwiches</h3>
+          <p class="menu-subtitle">Served With French Fries</p>
+          <ul class="dish-grid">
+              <li>
+                <h4>Double Smash Cheeseburger</h4>
+                <p>Double meat, ½ Lb smash burger, choice of cheese, lettuce, tomato, pickles, red onion, mayo, mustard, brioche bun</p>
+              </li>
+              <li>
+                <h4>1822 Burger</h4>
+                <p>Double meat, ½ Lb smash burger, pepper jack cheese, grilled onions, mushrooms, jalapeños, chipotle mayo, brioche bun</p>
+              </li>
+              <li>
+                <h4>Old 300 Chicken Sandwich</h4>
+                <p>Cilantro lime grilled chicken breast, pepper jack cheese, bacon, avocado, lettuce, tomato, chipotle mayo, brioche bun</p>
+              </li>
+              <li>
+                <h4>Grilled Chicken Sandwich</h4>
+                <p>Grilled chicken breast, choice of cheese, lettuce, tomato, red onions, pickles, mayo, mustard, brioche bun</p>
+              </li>
+              <li>
+                <h4>Jumbo Shrimp Po-Boy</h4>
+                <p>Fried jumbo Gulf shrimp on garlic toasted French bread with arugula, tomato, red onion &amp; Cajun remoulade sauce</p>
+              </li>
+              <li>
+                <h4>Ribeye Steak Sandwich</h4>
+                <p>Thinly sliced grilled ribeye, sautéed mushrooms &amp; onions, provolone cheese, horseradish aioli, arugula, French bread</p>
+              </li>
+          </ul>
+          <div class="menu-notes">
+            <p class="menu-note"><span class="menu-label">Additions</span> Bacon, Mushrooms, Grilled Onions, Avocado, Cheese (Cheddar, American, Provolone, Pepper Jack)</p>
           </div>
-          <div role="tabpanel" id="panel-drinks" aria-labelledby="tab-drinks" hidden>
-            <p class="menu-empty">Launching next. This section is ready for the official Drinks &amp; Bar menu.</p>
-            <ul class="menu-items" hidden></ul>
+        </section>
+        <section class="menu-group" id="menu-entrees" data-category="entrees">
+          <h3>Entrées</h3>
+          <p class="menu-subtitle">Add a House Salad for 4.95</p>
+          <ul class="dish-grid">
+              <li>
+                <h4>Fried Chicken Tenders</h4>
+                <p>Crispy tenders, homemade cream gravy &amp; French fries</p>
+              </li>
+              <li>
+                <h4>Pepper Jack Chicken <abbr class="gf" title="Gluten free">GF</abbr></h4>
+                <p>Charbroiled chicken breast, topped with sautéed onions, mushrooms, jalapeños &amp; pepper jack cheese. Served with green beans &amp; mashed potatoes</p>
+              </li>
+              <li>
+                <h4>Chicken Fettuccine Alfredo</h4>
+                <p>Grilled or blackened. Served with garlic bread</p>
+                <p class="menu-options">Sub Blackened Shrimp</p>
+              </li>
+              <li>
+                <h4>Jumbo Gulf Fried Shrimp</h4>
+                <p>8 jumbo shrimp hand battered &amp; fried to a golden brown. Served with French fries</p>
+              </li>
+              <li>
+                <h4>Blackened Texas Redfish<sup class="advisory"><abbr title="See the menu advisory">*</abbr></sup> <abbr class="gf" title="Gluten free">GF</abbr></h4>
+                <p>Blackened redfish with Cajun dirty rice &amp; green beans</p>
+              </li>
+              <li>
+                <h4>French Onion Meatloaf</h4>
+                <p>Topped with brown onion gravy &amp; Gruyere cheese. Served with mashed potatoes &amp; green beans</p>
+              </li>
+              <li>
+                <h4>Black Angus Ribeye 14oz<sup class="advisory"><abbr title="See the menu advisory">*</abbr></sup> <abbr class="gf" title="Gluten free">GF</abbr></h4>
+                <p>Au gratin potatoes &amp; green beans</p>
+              </li>
+              <li>
+                <h4>Steak 1822<sup class="advisory"><abbr title="See the menu advisory">*</abbr></sup></h4>
+                <p>Tender outside skirt steak topped with sautéed mushrooms &amp; our signature cracked peppercorn cream sauce. Served with mashed potatoes &amp; green beans</p>
+              </li>
+              <li>
+                <h4>Shrimp Brochette<sup class="advisory"><abbr title="See the menu advisory">*</abbr></sup> <abbr class="gf" title="Gluten free">GF</abbr></h4>
+                <p>Bacon wrapped Gulf shrimp, jalapeño &amp; pepper jack cheese. Dirty rice &amp; green beans (5pc)</p>
+              </li>
+              <li>
+                <h4>Blackened Gulf Shrimp <abbr class="gf" title="Gluten free">GF</abbr></h4>
+                <p>8 fresh jumbo Gulf shrimp, blackened &amp; served with Cajun dirty rice &amp; green beans</p>
+              </li>
+              <li>
+                <h4>Atlantic Salmon<sup class="advisory"><abbr title="See the menu advisory">*</abbr></sup> <abbr class="gf" title="Gluten free">GF</abbr></h4>
+                <p>Blackened &amp; served with Cajun dirty rice &amp; green beans</p>
+              </li>
+              <li>
+                <h4>Chicken Fried Steak</h4>
+                <p>Mashed potatoes, green beans &amp; homemade cream gravy</p>
+              </li>
+              <li>
+                <h4>Chicken Fried Chicken</h4>
+                <p>Mashed potatoes, green beans &amp; homemade cream gravy</p>
+              </li>
+              <li>
+                <h4>Cilantro Lime Chicken <abbr class="gf" title="Gluten free">GF</abbr></h4>
+                <p>Cilantro lime marinade, tender grilled chicken breast, mashed potatoes &amp; sautéed vegetables</p>
+              </li>
+          </ul>
+          <div class="menu-notes">
+            <p class="menu-note"><span class="menu-label">Additions</span> Sautéed Mushrooms, Grilled Onions, Mushrooms &amp; Onions, Cracked Peppercorn Cream Sauce, Fried Or Blackened Shrimp (4)</p>
+          </div>
+        </section>
+        <section class="menu-group" id="menu-sides" data-category="sides">
+          <h3>Southern Sides</h3>
+          <p class="menu-subtitle">Made Fresh Daily</p>
+          <ul class="dish-grid">
+              <li>
+                <h4>Au Gratin Potatoes <abbr class="gf" title="Gluten free">GF</abbr></h4>
+              </li>
+              <li>
+                <h4>Mashed Potatoes &amp; Cream Gravy</h4>
+              </li>
+              <li>
+                <h4>Broccoli, Rice &amp; Cheese</h4>
+              </li>
+              <li>
+                <h4>Mac &amp; Cheese</h4>
+              </li>
+              <li>
+                <h4>Green Beans <abbr class="gf" title="Gluten free">GF</abbr></h4>
+              </li>
+              <li>
+                <h4>Sautéed Vegetables <abbr class="gf" title="Gluten free">GF</abbr></h4>
+              </li>
+              <li>
+                <h4>Cajun Dirty Rice <abbr class="gf" title="Gluten free">GF</abbr></h4>
+              </li>
+              <li>
+                <h4>French Fries <abbr class="gf" title="Gluten free">GF</abbr></h4>
+              </li>
+              <li>
+                <h4>Hand Battered Onion Rings</h4>
+              </li>
+          </ul>
+
+        </section>
+        <section class="menu-group" id="menu-desserts" data-category="desserts">
+          <h3>Desserts</h3>
+          <ul class="dish-grid">
+              <li>
+                <h4>Cheesecake</h4>
+                <p>Topped with strawberry sauce</p>
+              </li>
+              <li>
+                <h4>Pecan Cobbler</h4>
+                <p>Vanilla ice cream</p>
+              </li>
+          </ul>
+
+        </section>
+        <section class="menu-group" id="menu-kids" data-category="kids">
+          <h3>Kid's Menu</h3>
+          <p class="menu-subtitle">Includes Your Choice Of One Side &amp; A Kid's Drink</p>
+          <ul class="dish-grid">
+              <li>
+                <h4>Hamburger</h4>
+              </li>
+              <li>
+                <h4>Corn Dog Bites</h4>
+              </li>
+              <li>
+                <h4>Chicken Tenders</h4>
+              </li>
+              <li>
+                <h4>Mac &amp; Cheese</h4>
+              </li>
+              <li>
+                <h4>Grilled Cheese</h4>
+              </li>
+              <li>
+                <h4>Chicken Alfredo</h4>
+              </li>
+          </ul>
+
+        </section>
+          <div class="menu-footnotes">
+          <p><abbr class="gf" title="Gluten free">GF</abbr> 1822 Kitchen &amp; Bar cannot guarantee against the cross contamination of gluten-free products and products which contain gluten.</p>
+          <p><sup class="advisory">*</sup> Consuming raw or undercooked meats, poultry, seafood, shellfish or eggs may increase your risk of foodborne illness, especially if you have certain medical conditions. Before placing your order, please inform your server if a person in your party has a food allergy.</p>
+          <p>A suggested gratuity of 18% to 20% is customary. The amount of gratuity is discretionary. 20% auto-gratuity on parties of 8 or more.</p>
           </div>
         </div>
-        <div class="shared">
-          <h3 id="shared-heading">Dishes Already Shared</h3>
-          <p class="lede">Steak 1822 pairs outside skirt steak with sautéed mushrooms and cracked peppercorn cream sauce. The Blackened Texas Redfish comes with Cajun dirty rice and green beans. These names are already on the site. Prices are not shown.</p>
-          <div class="shared-grid">
-            <div>
-              <h3>Starters</h3>
-              <p>Fried Zucchini, Blistered Shishito Peppers, Shrimp Brochette, Shrimp &amp; Crawfish Fondue, Spinach &amp; Artichoke Dip, Wings.</p>
-            </div>
-            <div>
-              <h3>Garden Salads &amp; Soup</h3>
-              <p>Chicken &amp; Sausage Gumbo, Tortilla Soup, Soup &amp; Salad, House Salad, Classic Caesar Salad, Cobb Salad, Seafood Salad, Chicken Caesar Salad.</p>
-            </div>
-            <div>
-              <h3>Burgers &amp; Sandwiches</h3>
-              <p>Double Smash Cheeseburger, 1822 Burger, Old 300 Chicken Sandwich, Grilled Chicken Sandwich, Jumbo Shrimp Po-Boy, Ribeye Steak Sandwich.</p>
-            </div>
-            <div>
-              <h3>Entrées</h3>
-              <p>Steak 1822, Black Angus Ribeye (14 oz), Blackened Texas Redfish, Blackened Gulf Shrimp, Atlantic Salmon, Shrimp Brochette, Jumbo Gulf Fried Shrimp, French Onion Meatloaf, Chicken Fried Steak, Chicken Fried Chicken, Fried Chicken Tenders, Pepper Jack Chicken, Chicken Fettuccine Alfredo, Cilantro Lime Chicken.</p>
-            </div>
-            <div>
-              <h3>Southern Sides</h3>
-              <p>Au Gratin Potatoes, Mashed Potatoes &amp; Cream Gravy, Broccoli, Rice &amp; Cheese, Mac &amp; Cheese, Green Beans, Sautéed Vegetables, Cajun Dirty Rice, French Fries, Hand Battered Onion Rings.</p>
-            </div>
-            <div>
-              <h3>Desserts</h3>
-              <p>Cheesecake with strawberry sauce and Pecan Cobbler with vanilla ice cream.</p>
-            </div>
-            <div>
-              <h3>Kids’ Menu</h3>
-              <p>Hamburger, Corn Dog Bites, Chicken Tenders, Mac &amp; Cheese, Grilled Cheese, Chicken Alfredo.</p>
-            </div>
-          </div>
-        </div>
-        <noscript>
-          <p class="lede">Menus are launching next. Lunch, Dinner, and Drinks &amp; Bar will be published in this section.</p>
-        </noscript>
       </div>
     </section>
 

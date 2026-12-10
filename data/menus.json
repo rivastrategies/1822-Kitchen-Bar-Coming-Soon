@@ -1,114 +1,397 @@
 {
-  "status": "launching-next",
-  "note": "Official Lunch, Dinner, and Drinks & Bar menus are not published yet. Add supplied items to a section's items array. Each item may include name, description, and price. Leave items empty until a real menu file is provided. Do not invent dishes or prices.",
-  "itemFields": ["name", "description", "price"],
+  "edition": "1822 12.2026",
+  "title": "The Menu",
   "sections": [
     {
-      "id": "lunch",
-      "title": "Lunch",
-      "items": []
+      "id": "starters",
+      "title": "Starters",
+      "items": [
+        {
+          "name": "Fried Zucchini",
+          "gf": false,
+          "advisory": false,
+          "description": "Horseradish aioli"
+        },
+        {
+          "name": "Blistered Shishito Peppers",
+          "gf": true,
+          "advisory": false,
+          "description": "Wasabi soy aioli"
+        },
+        {
+          "name": "Shrimp Brochette",
+          "gf": true,
+          "advisory": false,
+          "description": "Jumbo Gulf shrimp, pepper jack cheese & jalapeño, wrapped in bacon. Cajun remoulade for dipping (5pc)"
+        },
+        {
+          "name": "Shrimp & Crawfish Fondue",
+          "gf": false,
+          "advisory": false,
+          "description": "Gulf shrimp, Louisiana crawfish, garlic bread"
+        },
+        {
+          "name": "Spinach & Artichoke Dip",
+          "gf": false,
+          "advisory": false,
+          "description": "Served with fresh tortilla chips"
+        },
+        {
+          "name": "Wings",
+          "gf": false,
+          "advisory": false,
+          "description": "6pc Texas-sized chicken wings. Buffalo or Garlic Parmesan. Ranch or bleu cheese"
+        }
+      ]
     },
     {
-      "id": "dinner",
-      "title": "Dinner",
-      "items": []
+      "id": "salads",
+      "title": "Garden Salads & Soup",
+      "items": [
+        {
+          "name": "Chicken & Sausage Gumbo",
+          "gf": false,
+          "advisory": false,
+          "description": "White rice & garlic bread"
+        },
+        {
+          "name": "Tortilla Soup",
+          "gf": true,
+          "advisory": false,
+          "description": "Classic tortilla soup with fresh carrots, zucchini, yellow squash, tomatoes, shredded chicken, jack cheese & diced avocado topped with crispy tortilla strips"
+        },
+        {
+          "name": "Soup & Salad",
+          "gf": false,
+          "advisory": false,
+          "description": "Your choice of tortilla soup or chicken & sausage gumbo with a house salad"
+        },
+        {
+          "name": "House Salad",
+          "gf": false,
+          "advisory": false,
+          "description": "Fresh iceberg & green leaf lettuce, tomatoes, red onions, carrots, grated cheddar & homemade croutons"
+        },
+        {
+          "name": "Classic Caesar Salad",
+          "gf": false,
+          "advisory": false,
+          "description": "Romaine, croutons, parmesan cheese, tossed in homemade Caesar dressing"
+        },
+        {
+          "name": "Cobb Salad",
+          "gf": false,
+          "advisory": false,
+          "description": "Green leaf & iceberg mix, bleu cheese, egg, avocado, cherry tomatoes, red onion, bacon & homemade croutons",
+          "options": [
+            "Grilled or crispy chicken",
+            "Grilled shrimp"
+          ]
+        },
+        {
+          "name": "Seafood Salad",
+          "gf": false,
+          "advisory": false,
+          "description": "Spring mix, red onion, purple cabbage, radish, mango, avocado, cherry tomatoes, feta cheese & strawberries",
+          "options": [
+            "Ahi Tuna",
+            "Atlantic Salmon",
+            "Gulf Shrimp"
+          ]
+        },
+        {
+          "name": "Chicken Caesar Salad",
+          "gf": false,
+          "advisory": false,
+          "description": "Romaine lettuce, croutons, parmesan cheese, tossed in homemade Caesar dressing & topped with grilled chicken",
+          "options": [
+            "Add Avocado",
+            "Add Bacon"
+          ]
+        }
+      ],
+      "notes": [
+        {
+          "gf": true,
+          "text": "Our salads are gluten free when ordered without croutons. Crispy chicken is not gluten-free."
+        }
+      ],
+      "dressings": {
+        "label": "Dressing Choices",
+        "choices": "Cilantro Lime Vinaigrette, Balsamic Vinaigrette, Lemon Vinaigrette, Ranch, Bleu Cheese, Caesar, Oil & Vinegar",
+        "gfNote": "Vinaigrette dressings are gluten-free"
+      }
     },
     {
-      "id": "drinks",
-      "title": "Drinks & Bar",
-      "items": []
+      "id": "burgers",
+      "title": "Burgers & Sandwiches",
+      "subtitle": "Served With French Fries",
+      "items": [
+        {
+          "name": "Double Smash Cheeseburger",
+          "gf": false,
+          "advisory": false,
+          "description": "Double meat, ½ Lb smash burger, choice of cheese, lettuce, tomato, pickles, red onion, mayo, mustard, brioche bun"
+        },
+        {
+          "name": "1822 Burger",
+          "gf": false,
+          "advisory": false,
+          "description": "Double meat, ½ Lb smash burger, pepper jack cheese, grilled onions, mushrooms, jalapeños, chipotle mayo, brioche bun"
+        },
+        {
+          "name": "Old 300 Chicken Sandwich",
+          "gf": false,
+          "advisory": false,
+          "description": "Cilantro lime grilled chicken breast, pepper jack cheese, bacon, avocado, lettuce, tomato, chipotle mayo, brioche bun"
+        },
+        {
+          "name": "Grilled Chicken Sandwich",
+          "gf": false,
+          "advisory": false,
+          "description": "Grilled chicken breast, choice of cheese, lettuce, tomato, red onions, pickles, mayo, mustard, brioche bun"
+        },
+        {
+          "name": "Jumbo Shrimp Po-Boy",
+          "gf": false,
+          "advisory": false,
+          "description": "Fried jumbo Gulf shrimp on garlic toasted French bread with arugula, tomato, red onion & Cajun remoulade sauce"
+        },
+        {
+          "name": "Ribeye Steak Sandwich",
+          "gf": false,
+          "advisory": false,
+          "description": "Thinly sliced grilled ribeye, sautéed mushrooms & onions, provolone cheese, horseradish aioli, arugula, French bread"
+        }
+      ],
+      "additions": [
+        "Bacon",
+        "Mushrooms",
+        "Grilled Onions",
+        "Avocado",
+        "Cheese (Cheddar, American, Provolone, Pepper Jack)"
+      ]
+    },
+    {
+      "id": "entrees",
+      "title": "Entrées",
+      "subtitle": "Add a House Salad for 4.95",
+      "items": [
+        {
+          "name": "Fried Chicken Tenders",
+          "gf": false,
+          "advisory": false,
+          "description": "Crispy tenders, homemade cream gravy & French fries"
+        },
+        {
+          "name": "Pepper Jack Chicken",
+          "gf": true,
+          "advisory": false,
+          "description": "Charbroiled chicken breast, topped with sautéed onions, mushrooms, jalapeños & pepper jack cheese. Served with green beans & mashed potatoes"
+        },
+        {
+          "name": "Chicken Fettuccine Alfredo",
+          "gf": false,
+          "advisory": false,
+          "description": "Grilled or blackened. Served with garlic bread",
+          "options": [
+            "Sub Blackened Shrimp"
+          ]
+        },
+        {
+          "name": "Jumbo Gulf Fried Shrimp",
+          "gf": false,
+          "advisory": false,
+          "description": "8 jumbo shrimp hand battered & fried to a golden brown. Served with French fries"
+        },
+        {
+          "name": "Blackened Texas Redfish",
+          "gf": true,
+          "advisory": true,
+          "description": "Blackened redfish with Cajun dirty rice & green beans"
+        },
+        {
+          "name": "French Onion Meatloaf",
+          "gf": false,
+          "advisory": false,
+          "description": "Topped with brown onion gravy & Gruyere cheese. Served with mashed potatoes & green beans"
+        },
+        {
+          "name": "Black Angus Ribeye 14oz",
+          "gf": true,
+          "advisory": true,
+          "description": "Au gratin potatoes & green beans"
+        },
+        {
+          "name": "Steak 1822",
+          "gf": false,
+          "advisory": true,
+          "description": "Tender outside skirt steak topped with sautéed mushrooms & our signature cracked peppercorn cream sauce. Served with mashed potatoes & green beans"
+        },
+        {
+          "name": "Shrimp Brochette",
+          "gf": true,
+          "advisory": true,
+          "description": "Bacon wrapped Gulf shrimp, jalapeño & pepper jack cheese. Dirty rice & green beans (5pc)"
+        },
+        {
+          "name": "Blackened Gulf Shrimp",
+          "gf": true,
+          "advisory": false,
+          "description": "8 fresh jumbo Gulf shrimp, blackened & served with Cajun dirty rice & green beans"
+        },
+        {
+          "name": "Atlantic Salmon",
+          "gf": true,
+          "advisory": true,
+          "description": "Blackened & served with Cajun dirty rice & green beans"
+        },
+        {
+          "name": "Chicken Fried Steak",
+          "gf": false,
+          "advisory": false,
+          "description": "Mashed potatoes, green beans & homemade cream gravy"
+        },
+        {
+          "name": "Chicken Fried Chicken",
+          "gf": false,
+          "advisory": false,
+          "description": "Mashed potatoes, green beans & homemade cream gravy"
+        },
+        {
+          "name": "Cilantro Lime Chicken",
+          "gf": true,
+          "advisory": false,
+          "description": "Cilantro lime marinade, tender grilled chicken breast, mashed potatoes & sautéed vegetables"
+        }
+      ],
+      "additions": [
+        "Sautéed Mushrooms",
+        "Grilled Onions",
+        "Mushrooms & Onions",
+        "Cracked Peppercorn Cream Sauce",
+        "Fried Or Blackened Shrimp (4)"
+      ]
+    },
+    {
+      "id": "sides",
+      "title": "Southern Sides",
+      "subtitle": "Made Fresh Daily",
+      "items": [
+        {
+          "name": "Au Gratin Potatoes",
+          "gf": true,
+          "advisory": false
+        },
+        {
+          "name": "Mashed Potatoes & Cream Gravy",
+          "gf": false,
+          "advisory": false
+        },
+        {
+          "name": "Broccoli, Rice & Cheese",
+          "gf": false,
+          "advisory": false
+        },
+        {
+          "name": "Mac & Cheese",
+          "gf": false,
+          "advisory": false
+        },
+        {
+          "name": "Green Beans",
+          "gf": true,
+          "advisory": false
+        },
+        {
+          "name": "Sautéed Vegetables",
+          "gf": true,
+          "advisory": false
+        },
+        {
+          "name": "Cajun Dirty Rice",
+          "gf": true,
+          "advisory": false
+        },
+        {
+          "name": "French Fries",
+          "gf": true,
+          "advisory": false
+        },
+        {
+          "name": "Hand Battered Onion Rings",
+          "gf": false,
+          "advisory": false
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "title": "Desserts",
+      "items": [
+        {
+          "name": "Cheesecake",
+          "gf": false,
+          "advisory": false,
+          "description": "Topped with strawberry sauce"
+        },
+        {
+          "name": "Pecan Cobbler",
+          "gf": false,
+          "advisory": false,
+          "description": "Vanilla ice cream"
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "title": "Kid's Menu",
+      "subtitle": "Includes Your Choice Of One Side & A Kid's Drink",
+      "items": [
+        {
+          "name": "Hamburger",
+          "gf": false,
+          "advisory": false
+        },
+        {
+          "name": "Corn Dog Bites",
+          "gf": false,
+          "advisory": false
+        },
+        {
+          "name": "Chicken Tenders",
+          "gf": false,
+          "advisory": false
+        },
+        {
+          "name": "Mac & Cheese",
+          "gf": false,
+          "advisory": false
+        },
+        {
+          "name": "Grilled Cheese",
+          "gf": false,
+          "advisory": false
+        },
+        {
+          "name": "Chicken Alfredo",
+          "gf": false,
+          "advisory": false
+        }
+      ]
     }
   ],
-  "previouslyShared": {
-    "intro": "Steak 1822 pairs outside skirt steak with sautéed mushrooms and cracked peppercorn cream sauce. The Blackened Texas Redfish comes with Cajun dirty rice and green beans.",
-    "groups": [
-      {
-        "title": "Starters",
-        "items": [
-          "Fried Zucchini",
-          "Blistered Shishito Peppers",
-          "Shrimp Brochette",
-          "Shrimp & Crawfish Fondue",
-          "Spinach & Artichoke Dip",
-          "Wings"
-        ]
-      },
-      {
-        "title": "Garden Salads & Soup",
-        "items": [
-          "Chicken & Sausage Gumbo",
-          "Tortilla Soup",
-          "Soup & Salad",
-          "House Salad",
-          "Classic Caesar Salad",
-          "Cobb Salad",
-          "Seafood Salad",
-          "Chicken Caesar Salad"
-        ]
-      },
-      {
-        "title": "Burgers & Sandwiches",
-        "items": [
-          "Double Smash Cheeseburger",
-          "1822 Burger",
-          "Old 300 Chicken Sandwich",
-          "Grilled Chicken Sandwich",
-          "Jumbo Shrimp Po-Boy",
-          "Ribeye Steak Sandwich"
-        ]
-      },
-      {
-        "title": "Entrées",
-        "items": [
-          "Steak 1822",
-          "Black Angus Ribeye (14 oz)",
-          "Blackened Texas Redfish",
-          "Blackened Gulf Shrimp",
-          "Atlantic Salmon",
-          "Shrimp Brochette",
-          "Jumbo Gulf Fried Shrimp",
-          "French Onion Meatloaf",
-          "Chicken Fried Steak",
-          "Chicken Fried Chicken",
-          "Fried Chicken Tenders",
-          "Pepper Jack Chicken",
-          "Chicken Fettuccine Alfredo",
-          "Cilantro Lime Chicken"
-        ]
-      },
-      {
-        "title": "Southern Sides",
-        "items": [
-          "Au Gratin Potatoes",
-          "Mashed Potatoes & Cream Gravy",
-          "Broccoli",
-          "Rice & Cheese",
-          "Mac & Cheese",
-          "Green Beans",
-          "Sautéed Vegetables",
-          "Cajun Dirty Rice",
-          "French Fries",
-          "Hand Battered Onion Rings"
-        ]
-      },
-      {
-        "title": "Desserts",
-        "items": [
-          "Cheesecake with strawberry sauce",
-          "Pecan Cobbler with vanilla ice cream"
-        ]
-      },
-      {
-        "title": "Kids’ Menu",
-        "items": [
-          "Hamburger",
-          "Corn Dog Bites",
-          "Chicken Tenders",
-          "Mac & Cheese",
-          "Grilled Cheese",
-          "Chicken Alfredo"
-        ]
-      }
-    ]
-  }
+  "footnotes": [
+    {
+      "gf": true,
+      "text": "1822 Kitchen & Bar cannot guarantee against the cross contamination of gluten-free products and products which contain gluten."
+    },
+    {
+      "advisory": true,
+      "text": "Consuming raw or undercooked meats, poultry, seafood, shellfish or eggs may increase your risk of foodborne illness, especially if you have certain medical conditions. Before placing your order, please inform your server if a person in your party has a food allergy."
+    },
+    {
+      "text": "A suggested gratuity of 18% to 20% is customary. The amount of gratuity is discretionary. 20% auto-gratuity on parties of 8 or more."
+    }
+  ]
 }

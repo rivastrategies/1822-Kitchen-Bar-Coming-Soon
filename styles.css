@@ -257,46 +257,89 @@ figcaption {
 }
 .gallery figcaption { display: block; }
 
+.menu-edition { margin: 0.85rem 0 0; color: var(--brass-deep); font-size: 0.95rem; }
 .menu-tabs {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.25rem 2rem;
+  gap: 0.15rem 1.35rem;
   border-bottom: 1px solid var(--line);
 }
 .menu-tabs button {
   margin: 0 0 -1px;
-  padding: 0.75rem 0;
+  padding: 0.7rem 0;
   border: 0;
   border-bottom: 2px solid transparent;
   background: transparent;
   color: var(--ink-soft);
   font-family: var(--serif);
-  font-size: 1.2rem;
+  font-size: 1.05rem;
   font-weight: 500;
   letter-spacing: -0.01em;
+  line-height: 1.2;
   cursor: pointer;
 }
 .menu-tabs button[aria-selected="true"] {
   color: var(--ink);
   border-bottom-color: var(--brass);
 }
-.menu-panel { padding-top: 1.35rem; max-width: 46rem; }
-.menu-empty { color: var(--ink-soft); max-width: 46ch; }
-.menu-items { list-style: none; margin: 0; padding: 0; }
-.menu-items li { padding: 1rem 0; border-bottom: 1px solid var(--line); }
-.menu-row { display: flex; justify-content: space-between; gap: 1.5rem; align-items: baseline; }
-.menu-row span:first-child { font-family: var(--serif); font-size: 1.2rem; font-weight: 500; }
-.menu-price { color: var(--ink-soft); font-variant-numeric: tabular-nums; }
-.menu-items p { margin-top: 0.35rem; color: var(--ink-soft); }
-.shared { margin-top: 4rem; padding-top: 2.5rem; border-top: 1px solid var(--line); }
-.shared .lede { margin: 1rem 0 1.75rem; }
-.shared-grid {
+.menu-group { margin-top: 2.4rem; }
+.menu-group h3 { margin-bottom: 0.3rem; }
+.menu-subtitle { margin: 0 0 1.15rem; color: var(--brass-deep); font-size: 1.02rem; }
+.dish-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1.75rem 3rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.35rem 2.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
-.shared-grid h3 { margin-bottom: 0.45rem; font-size: 1.25rem; }
-.shared-grid p { color: var(--ink-soft); max-width: none; }
+.dish-grid h4 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.22rem;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+.dish-grid p, .menu-note, .menu-footnotes p {
+  margin: 0.4rem 0 0;
+  color: var(--ink-soft);
+  font-size: 1rem;
+  line-height: 1.55;
+}
+.menu-options { letter-spacing: 0.01em; }
+.menu-notes { margin-top: 1.15rem; }
+.menu-label { color: var(--ink); font-weight: 500; }
+.gf {
+  display: inline-block;
+  margin-left: 0.35rem;
+  padding: 0.08rem 0.38rem 0.06rem;
+  border: 1px solid var(--brass);
+  border-radius: 2px;
+  color: var(--brass-deep);
+  font-family: var(--sans);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  line-height: 1.3;
+  text-decoration: none;
+  vertical-align: 0.2em;
+}
+.advisory {
+  margin-left: 0.12rem;
+  color: var(--heritage);
+  font-family: var(--sans);
+  font-size: 0.85em;
+  font-weight: 500;
+}
+.advisory abbr { text-decoration: none; }
+.menu-footnotes {
+  margin-top: 2.75rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid var(--line);
+}
+.menu-footnotes p { max-width: 78ch; }
 
 .visit-grid {
   display: grid;
@@ -445,7 +488,7 @@ figcaption {
   .hero-scrim {
     background: linear-gradient(to top, rgba(10, 8, 6, 0.94) 0%, rgba(10, 8, 6, 0.86) 20%, rgba(10, 8, 6, 0.62) 34%, rgba(10, 8, 6, 0.16) 44%, rgba(10, 8, 6, 0) 52%);
   }
-  .shared-grid { grid-template-columns: 1fr; }
+  .dish-grid { gap: 1.2rem 1.75rem; }
   .hero-copy { width: min(34rem, calc(100% - 2rem)); }
 }
 
@@ -456,7 +499,8 @@ figcaption {
   .site-nav { width: 100%; justify-content: space-between; gap: 0.25rem 0.75rem; }
   .site-nav a { font-size: 0.92rem; }
   .hero-copy { width: min(34rem, calc(100% - 2rem)); margin: 0 0 1.4rem 1rem; }
-  .gallery { grid-template-columns: 1fr; gap: 1.5rem; }
+  .gallery, .dish-grid { grid-template-columns: 1fr; gap: 1.35rem; }
+  .menu-tabs button { font-size: 0.98rem; }
   .form-grid { grid-template-columns: 1fr; }
   figcaption { flex-direction: column; gap: 0.2rem; }
   .footer-bottom { align-items: flex-start; flex-direction: column; }

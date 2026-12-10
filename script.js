@@ -42,22 +42,22 @@
   if (!menuRoot) return;
 
   const tabs = Array.prototype.slice.call(menuRoot.querySelectorAll('[role="tab"]'));
-  const panels = Array.prototype.slice.call(menuRoot.querySelectorAll('[role="tabpanel"]'));
+  const groups = Array.prototype.slice.call(menuRoot.querySelectorAll('.menu-group'));
 
-  function selectTab(panelId) {
+  function applyFilter(filter) {
+    groups.forEach(function (group) {
+      group.hidden = filter !== 'all' && group.getAttribute('data-category') !== filter;
+    });
     tabs.forEach(function (tab) {
-      const selected = tab.getAttribute('aria-controls') === panelId;
+      const selected = tab.getAttribute('data-filter') === filter;
       tab.setAttribute('aria-selected', selected ? 'true' : 'false');
       tab.tabIndex = selected ? 0 : -1;
-    });
-    panels.forEach(function (panel) {
-      panel.hidden = panel.id !== panelId;
     });
   }
 
   tabs.forEach(function (tab, index) {
     tab.addEventListener('click', function () {
-      selectTab(tab.getAttribute('aria-controls'));
+      applyFilter(tab.getAttribute('data-filter'));
     });
     tab.addEventListener('keydown', function (event) {
       let next = null;
@@ -68,53 +68,7 @@
       if (!next) return;
       event.preventDefault();
       next.focus();
-      selectTab(next.getAttribute('aria-controls'));
+      applyFilter(next.getAttribute('data-filter'));
     });
   });
-
-  function fillPanel(section) {
-    const panel = document.getElementById('panel-' + section.id);
-    if (!panel) return;
-    const list = panel.querySelector('.menu-items');
-    const empty = panel.querySelector('.menu-empty');
-    const items = Array.isArray(section.items) ? section.items : [];
-    list.replaceChildren();
-    items.forEach(function (item) {
-      if (!item || typeof item.name !== 'string' || !item.name.trim()) return;
-      const li = document.createElement('li');
-      const row = document.createElement('div');
-      row.className = 'menu-row';
-      const name = document.createElement('span');
-      name.textContent = item.name.trim();
-      row.append(name);
-      if (typeof item.price === 'string' && item.price.trim()) {
-        const price = document.createElement('span');
-        price.className = 'menu-price';
-        price.textContent = item.price.trim();
-        row.append(price);
-      }
-      li.append(row);
-      if (typeof item.description === 'string' && item.description.trim()) {
-        const description = document.createElement('p');
-        description.textContent = item.description.trim();
-        li.append(description);
-      }
-      list.append(li);
-    });
-    const hasItems = list.children.length > 0;
-    empty.hidden = hasItems;
-    list.hidden = !hasItems;
-  }
-
-  fetch('data/menus.json', { headers: { Accept: 'application/json' } })
-    .then(function (response) {
-      if (!response.ok) throw new Error('menus');
-      return response.json();
-    })
-    .then(function (data) {
-      (data.sections || []).forEach(fillPanel);
-    })
-    .catch(function () {
-      /* The static launching-next panels stay in place. */
-    });
 })();
