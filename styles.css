@@ -358,6 +358,22 @@ figcaption {
 .facts dd { margin: 0; }
 .visit-links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.5rem; margin-top: 1.25rem; }
 .visit-links a { display: inline-flex; align-items: center; min-height: 44px; }
+.visit-map {
+  margin: clamp(2.25rem, 5vw, 3.5rem) 0 0;
+  max-width: 100%;
+}
+.visit-map iframe {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--paper-deep);
+}
+.visit-map figcaption { justify-content: flex-start; }
+.visit-map figcaption a { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 0.25em; }
 .connect {
   margin-top: 2rem;
   padding-top: 1.5rem;
@@ -500,6 +516,7 @@ figcaption {
   .site-nav a { font-size: 0.92rem; }
   .hero-copy { width: min(34rem, calc(100% - 2rem)); margin: 0 0 1.4rem 1rem; }
   .gallery, .dish-grid { grid-template-columns: 1fr; gap: 1.35rem; }
+  .visit-map iframe { aspect-ratio: 4 / 3; }
   .menu-tabs button { font-size: 0.98rem; }
   .form-grid { grid-template-columns: 1fr; }
   figcaption { flex-direction: column; gap: 0.2rem; }
