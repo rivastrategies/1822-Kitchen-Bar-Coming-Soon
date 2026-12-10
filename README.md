@@ -1,9 +1,11 @@
 # 1822 Kitchen & Bar
 
-Pre-opening website for 1822 Kitchen & Bar in Memorial, Houston.
+Pre-opening website for 1822 Kitchen & Bar in Wilchester, on Memorial Drive in Houston.
 
-This design incorporates the approved hero direction recovered from the earlier production package: “Texas roots. A new table on Memorial Drive.” It deliberately avoids unconfirmed cuisine, opening-date, hours, chef, and reservation claims.
+The homepage leads with the exterior photograph. Venue photos live in `assets/photos/`. The approved logo files in `assets/brand/` are unchanged.
 
-## Photo drop-in
+Official Lunch, Dinner, and Drinks & Bar menus are not published yet. Add supplied items in `data/menus.json` under `sections` (`lunch`, `dinner`, `drinks`). Each item may include `name`, `description`, and `price`. Leave a section's `items` array empty until the menu file is ready. Do not add dishes or prices that were not supplied.
 
-Add the hostess stand photo to the project root as `hostess-stand.jpg`. The hero is already art-directed to use it with the brand color treatment, focal crop, and readable text overlay.
+Hours, a public phone number, reservation booking, and social profiles are not on the site because they are not confirmed.
+
+Careers applications post to the Formspree endpoint in `site-config.js`.

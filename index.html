@@ -33,7 +33,8 @@
   <meta name="twitter:image:alt" content="1822 Kitchen & Bar's approved badge on a navy background">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/photos/11-exterior-facade.webp" type="image/webp" imagesrcset="assets/photos/11-exterior-facade-1200.webp 1200w, assets/photos/11-exterior-facade.webp 2000w" imagesizes="100vw" fetchpriority="high">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="site-updates.css">
   <script defer src="site-config.js"></script>
@@ -47,7 +48,7 @@
       "url": "https://1822kitchenandbar.com/",
       "description": "1822 Kitchen & Bar is coming soon to Wilchester on Memorial Drive in Houston, Texas.",
       "logo": "https://1822kitchenandbar.com/assets/brand/primary-badge-web.png",
-      "image": "https://1822kitchenandbar.com/hostess-stand.jpg",
+      "image": "https://1822kitchenandbar.com/assets/photos/11-exterior-facade.jpg",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "14008 Memorial Drive, Suite F",
@@ -66,83 +67,327 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#main" aria-label="1822 Kitchen & Bar home">
+      <img src="assets/brand/header-badge-v1.webp" alt="1822 Kitchen & Bar" width="400" height="240">
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#space">The Space</a>
+      <a href="#story">Our Story</a>
+      <a href="#menus">Menus</a>
+      <a href="#visit">Visit</a>
+    </nav>
+  </header>
 
-  <main class="stage long-page" id="main">
-    <header class="masthead">
-      <a class="brand" href="#main" aria-label="1822 Kitchen & Bar home">
-        <img src="assets/brand/header-badge-v1.webp" alt="1822 Kitchen & Bar" width="400" height="240">
-      </a>
-      <nav class="site-nav" aria-label="Main navigation"><a href="#menu">Menu</a><a href="#story">Our story</a><a href="careers/">Careers</a></nav>
-    </header>
-
+  <main id="main">
     <section class="hero" aria-labelledby="headline">
+      <div class="hero-media">
+        <picture>
+          <source type="image/webp" srcset="assets/photos/11-exterior-facade-1200.webp 1200w, assets/photos/11-exterior-facade.webp 2000w" sizes="100vw">
+          <img src="assets/photos/11-exterior-facade.jpg" srcset="assets/photos/11-exterior-facade-1200.jpg 1200w, assets/photos/11-exterior-facade.jpg 2000w" sizes="100vw" alt="Exterior of 1822 Kitchen & Bar in Wilchester, with the black awning, stone patio wall, and storefront signage" width="2000" height="1309" fetchpriority="high">
+        </picture>
+        <div class="hero-scrim"></div>
+      </div>
       <div class="hero-copy">
-        <p class="edition">Coming soon · Wilchester · Houston, Texas</p>
-        <h1 id="headline"><span>Texas roots.</span><strong>A new table on<br>Memorial Drive.</strong></h1>
-        <p class="intro">Generations of family hospitality, taking a new place in Wilchester—at the heart of Houston’s Memorial area.</p>
-      </div>
-
-      <div class="portrait" data-portrait>
-        <div class="portrait-surface">
-          <img src="hostess-stand.jpg" alt="The 1822 Kitchen & Bar host stand in Wilchester, Houston" width="911" height="584" fetchpriority="high" data-hostess-photo>
+        <p class="kicker">Coming Soon · Wilchester · Houston, Texas</p>
+        <h1 id="headline">Texas Roots. A New Table On Memorial Drive.</h1>
+        <p class="lede">Generations of family hospitality, taking a new place in Wilchester—at the heart of Houston’s Memorial area.</p>
+        <div class="hero-actions">
+          <a class="button" href="#space">Explore The Space</a>
+          <a class="text-link" href="#menus">Menus Coming Soon</a>
         </div>
-        <p class="photo-note">The first welcome</p>
       </div>
     </section>
 
-    <section class="story" id="menu" aria-labelledby="menu-heading">
-      <h2 class="editorial-heading" id="menu-heading">1822 Kitchen &amp; Bar Menu</h2>
-      <p class="body-copy">Steak 1822 pairs outside skirt steak with sautéed mushrooms and cracked peppercorn cream sauce. The Blackened Texas Redfish comes with Cajun dirty rice and green beans.</p>
-      <details class="body-copy">
-        <summary><strong>Starters</strong></summary>
-        <p>Fried Zucchini, Blistered Shishito Peppers, Shrimp Brochette, Shrimp &amp; Crawfish Fondue, Spinach &amp; Artichoke Dip, Wings.</p>
-      </details>
-      <details class="body-copy">
-        <summary><strong>Garden Salads &amp; Soup</strong></summary>
-        <p>Chicken &amp; Sausage Gumbo, Tortilla Soup, Soup &amp; Salad, House Salad, Classic Caesar Salad, Cobb Salad, Seafood Salad, Chicken Caesar Salad.</p>
-      </details>
-      <details class="body-copy">
-        <summary><strong>Burgers &amp; Sandwiches</strong></summary>
-        <p>Double Smash Cheeseburger, 1822 Burger, Old 300 Chicken Sandwich, Grilled Chicken Sandwich, Jumbo Shrimp Po-Boy, Ribeye Steak Sandwich.</p>
-      </details>
-      <details class="body-copy">
-        <summary><strong>Entrées</strong></summary>
-        <p>Steak 1822, Black Angus Ribeye (14 oz), Blackened Texas Redfish, Blackened Gulf Shrimp, Atlantic Salmon, Shrimp Brochette, Jumbo Gulf Fried Shrimp, French Onion Meatloaf, Chicken Fried Steak, Chicken Fried Chicken, Fried Chicken Tenders, Pepper Jack Chicken, Chicken Fettuccine Alfredo, Cilantro Lime Chicken.</p>
-      </details>
-      <details class="body-copy">
-        <summary><strong>Southern Sides</strong></summary>
-        <p>Au Gratin Potatoes, Mashed Potatoes &amp; Cream Gravy, Broccoli, Rice &amp; Cheese, Mac &amp; Cheese, Green Beans, Sautéed Vegetables, Cajun Dirty Rice, French Fries, Hand Battered Onion Rings.</p>
-      </details>
-      <details class="body-copy">
-        <summary><strong>Desserts</strong></summary>
-        <p>Cheesecake with strawberry sauce and Pecan Cobbler with vanilla ice cream.</p>
-      </details>
-      <details class="body-copy">
-        <summary><strong>Kids’ Menu</strong></summary>
-        <p>Hamburger, Corn Dog Bites, Chicken Tenders, Mac &amp; Cheese, Grilled Cheese, Chicken Alfredo.</p>
-      </details>
-    </section>
-    <section class="story" id="story" aria-labelledby="story-heading">
-      <p class="section-label">The story behind our name</p>
-      <div class="story-heading">
-        <h2 class="editorial-heading" id="story-heading">A year. A family.<br><em>A story to share.</em></h2>
-        <div class="body-copy"><p>1822 marks the year Jared Ellison Groce and his family arrived in Texas as part of Stephen F. Austin’s Old Three Hundred.</p><p>For owners Kevin and Ric Kiersh, that history is personal: Groce was their fourth great-grandfather. The name 1822 honors that family connection and their Texas roots.</p></div>
+    <section class="band" id="story" aria-labelledby="story-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Our Story</p>
+          <h2 id="story-heading">A Year. A Family. A Story To Share.</h2>
+        </div>
+        <div class="story-layout">
+          <div class="stack body-copy">
+            <p>1822 marks the year Jared Ellison Groce and his family arrived in Texas as part of Stephen F. Austin’s Old Three Hundred.</p>
+            <p>For owners Kevin and Ric Kiersh, that history is personal: Groce was their fourth great-grandfather. The name 1822 honors that family connection and their Texas roots.</p>
+          </div>
+          <figure>
+            <button type="button" class="shot" data-lightbox data-full="assets/photos/01-wood-emblem.jpg" data-caption="Carved 1822 Emblem">
+              <picture>
+                <source type="image/webp" srcset="assets/photos/01-wood-emblem-1200.webp 1200w, assets/photos/01-wood-emblem.webp 2000w" sizes="(min-width: 900px) 38vw, 100vw">
+                <img src="assets/photos/01-wood-emblem.jpg" srcset="assets/photos/01-wood-emblem-1200.jpg 1200w, assets/photos/01-wood-emblem.jpg 2000w" sizes="(min-width: 900px) 38vw, 100vw" alt="Carved wood hexagonal 1822 Kitchen & Bar emblem on dark beadboard" width="2000" height="1317" loading="lazy" decoding="async">
+              </picture>
+            </button>
+            <figcaption>Carved 1822 Emblem</figcaption>
+          </figure>
+        </div>
+        <figure class="heritage">
+          <button type="button" class="shot" data-lightbox data-full="assets/photos/08-heritage-wall.jpg" data-caption="1822 · The Old 300">
+            <picture>
+              <source type="image/webp" srcset="assets/photos/08-heritage-wall-1200.webp 1200w, assets/photos/08-heritage-wall.webp 2000w" sizes="(min-width: 900px) 1120px, 100vw">
+              <img src="assets/photos/08-heritage-wall.jpg" srcset="assets/photos/08-heritage-wall-1200.jpg 1200w, assets/photos/08-heritage-wall.jpg 2000w" sizes="(min-width: 900px) 1120px, 100vw" alt="Limestone wall with the framed 1822 · The Old 300 Texas map and a Texas star flag" width="2000" height="1324" loading="lazy" decoding="async">
+            </picture>
+          </button>
+          <figcaption>
+            <span>1822 · The Old 300</span>
+            <span>Inside 1822 Kitchen &amp; Bar · Memorial &amp; Kirkwood</span>
+          </figcaption>
+        </figure>
+        <div class="story-close">
+          <h3>Rooted In Family. Looking Forward To The Next Story.</h3>
+          <div class="stack body-copy">
+            <p>Generations later, that connection continues through the Kiersh family and Red River Restaurants. Here on Memorial Drive, 1822 is the next chapter.</p>
+            <p>We look forward to the stories that will unfold around these tables: dinners with family, catching up with neighbors and meeting friends for a drink.</p>
+            <p>As the restaurant comes together, we’ll share more from inside. An opening date will be announced once confirmed.</p>
+          </div>
+        </div>
       </div>
-      <figure class="mural"><img src="assets/photos/mural-1600.jpg" srcset="assets/photos/mural-800.jpg 800w, assets/photos/mural-1600.jpg 1600w" sizes="(max-width: 600px) calc(100vw - 64px), 88vw" alt="The 1822 family-history mural on a stone wall, showing a Texas map and the name Jared Ellison Groce" width="1600" height="1200" loading="lazy" decoding="async"><figcaption><span>A piece of the family story, now on our walls.</span><span>Inside 1822 Kitchen &amp; Bar · Memorial &amp; Kirkwood</span></figcaption></figure>
-      <div class="story-closing"><h3>Rooted in family.<br>Looking forward to the next story.</h3><div class="body-copy"><p>Generations later, that connection continues through the Kiersh family and Red River Restaurants. Here on Memorial Drive, 1822 is the next chapter.</p><p>We look forward to the stories that will unfold around these tables: dinners with family, catching up with neighbors and meeting friends for a drink.</p><p>As the restaurant comes together, we’ll share more from inside. An opening date will be announced once confirmed.</p></div></div>
     </section>
-    <section class="careers-strip" aria-labelledby="team-heading"><div><h2 id="team-heading">Be part of the next chapter.</h2><p>Explore front-of-house and kitchen opportunities at 1822, and tell us about your experience and availability.</p></div><a class="button" href="careers/">Explore careers <span aria-hidden="true">↗</span></a></section>
-    <footer class="information" style="margin-top:40px">
-      <div><span>Address</span><strong>14008 Memorial Drive<br>Suite F</strong></div>
-      <div><span>Neighborhood</span><strong>Wilchester /<br>Memorial</strong></div>
-      <div><span>Family</span><strong>Red River<br>Restaurants</strong></div>
-      <a href="https://maps.google.com/?q=14008+Memorial+Drive+Suite+F+Houston+TX+77079" target="_blank" rel="noopener">
-        <span>Find the table</span><b>↗</b>
-      </a>
-    </footer>
+
+    <section class="band" id="space" aria-labelledby="space-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">The Space</p>
+          <h2 id="space-heading">Inside 1822 Kitchen &amp; Bar</h2>
+          <p class="lede">The dining room, the bar, the open kitchen, and the covered patio on Memorial Drive.</p>
+        </div>
+
+        <div class="room">
+          <h3>The Dining Room</h3>
+          <div class="pair">
+            <figure>
+              <button type="button" class="shot" data-lightbox data-full="assets/photos/02-dining-room-wide.jpg" data-caption="The Dining Room">
+                <picture>
+                  <source type="image/webp" srcset="assets/photos/02-dining-room-wide-1200.webp 1200w, assets/photos/02-dining-room-wide.webp 2000w" sizes="(min-width: 900px) 62vw, 100vw">
+                  <img src="assets/photos/02-dining-room-wide.jpg" srcset="assets/photos/02-dining-room-wide-1200.jpg 1200w, assets/photos/02-dining-room-wide.jpg 2000w" sizes="(min-width: 900px) 62vw, 100vw" alt="Wide view of the dining room, the full bar, and brass ring chandeliers" width="2000" height="1330" loading="lazy" decoding="async">
+                </picture>
+              </button>
+              <figcaption>The Dining Room</figcaption>
+            </figure>
+            <figure>
+              <button type="button" class="shot" data-lightbox data-full="assets/photos/06-booth-windmill.jpg" data-caption="Booth Along The Limestone Wall">
+                <picture>
+                  <source type="image/webp" srcset="assets/photos/06-booth-windmill-1200.webp 1200w, assets/photos/06-booth-windmill.webp 2000w" sizes="(min-width: 900px) 38vw, 100vw">
+                  <img src="assets/photos/06-booth-windmill.jpg" srcset="assets/photos/06-booth-windmill-1200.jpg 1200w, assets/photos/06-booth-windmill.jpg 2000w" sizes="(min-width: 900px) 38vw, 100vw" alt="Dining booth and walnut table against a limestone wall with a metal windmill" width="2000" height="1317" loading="lazy" decoding="async">
+                </picture>
+              </button>
+              <figcaption>Booth Along The Limestone Wall</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="room">
+          <h3>The Bar &amp; Local Drafts</h3>
+          <div class="bar-grid">
+            <figure>
+              <button type="button" class="shot" data-lightbox data-full="assets/photos/03-bar-main.jpg" data-caption="The Bar">
+                <picture>
+                  <source type="image/webp" srcset="assets/photos/03-bar-main-1200.webp 1200w, assets/photos/03-bar-main.webp 2000w" sizes="(min-width: 900px) 62vw, 100vw">
+                  <img src="assets/photos/03-bar-main.jpg" srcset="assets/photos/03-bar-main-1200.jpg 1200w, assets/photos/03-bar-main.jpg 2000w" sizes="(min-width: 900px) 62vw, 100vw" alt="Marble-topped bar with hanging wine and glass racks and bourbon shelves" width="2000" height="1320" loading="lazy" decoding="async">
+                </picture>
+              </button>
+              <figcaption>The Bar</figcaption>
+            </figure>
+            <div class="bar-side">
+              <figure>
+                <button type="button" class="shot" data-lightbox data-full="assets/photos/12-bar-perspective.jpg" data-caption="Down The Bar">
+                  <picture>
+                    <source type="image/webp" srcset="assets/photos/12-bar-perspective-1200.webp 1200w, assets/photos/12-bar-perspective.webp 2000w" sizes="(min-width: 900px) 38vw, 100vw">
+                    <img src="assets/photos/12-bar-perspective.jpg" srcset="assets/photos/12-bar-perspective-1200.jpg 1200w, assets/photos/12-bar-perspective.jpg 2000w" sizes="(min-width: 900px) 38vw, 100vw" alt="View down the marble bar and leather stools toward the 1822 heritage wall" width="2000" height="1311" loading="lazy" decoding="async">
+                  </picture>
+                </button>
+                <figcaption>Down The Bar</figcaption>
+              </figure>
+              <figure>
+                <button type="button" class="shot" data-lightbox data-full="assets/photos/07-draft-taps.jpg" data-caption="Local Drafts">
+                  <picture>
+                    <source type="image/webp" srcset="assets/photos/07-draft-taps-1200.webp 1200w, assets/photos/07-draft-taps.webp 2000w" sizes="(min-width: 900px) 38vw, 100vw">
+                    <img src="assets/photos/07-draft-taps.jpg" srcset="assets/photos/07-draft-taps-1200.jpg 1200w, assets/photos/07-draft-taps.jpg 2000w" sizes="(min-width: 900px) 38vw, 100vw" alt="Close view of Houston draft taps, including Saint Arnold Lawnmower and Art Car IPA" width="2000" height="1317" loading="lazy" decoding="async">
+                  </picture>
+                </button>
+                <figcaption>Local Drafts</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+
+        <div class="room">
+          <h3>The Open Kitchen</h3>
+          <figure class="kitchen">
+            <button type="button" class="shot" data-lightbox data-full="assets/photos/04-kitchen-pass.jpg" data-caption="The Open Kitchen">
+              <picture>
+                <source type="image/webp" srcset="assets/photos/04-kitchen-pass-1200.webp 1200w, assets/photos/04-kitchen-pass.webp 2000w" sizes="(min-width: 900px) 860px, 100vw">
+                <img src="assets/photos/04-kitchen-pass.jpg" srcset="assets/photos/04-kitchen-pass-1200.jpg 1200w, assets/photos/04-kitchen-pass.jpg 2000w" sizes="(min-width: 900px) 860px, 100vw" alt="Stainless-steel open kitchen pass" width="2000" height="1317" loading="lazy" decoding="async">
+              </picture>
+            </button>
+            <figcaption>The Open Kitchen</figcaption>
+          </figure>
+        </div>
+
+        <div class="room">
+          <h3>The Covered Patio</h3>
+          <div class="patio-grid">
+            <figure>
+              <button type="button" class="shot" data-lightbox data-full="assets/photos/09-patio-tables.jpg" data-caption="Patio Tables">
+                <picture>
+                  <source type="image/webp" srcset="assets/photos/09-patio-tables-1200.webp 1200w, assets/photos/09-patio-tables.webp 2000w" sizes="(min-width: 900px) 58vw, 100vw">
+                  <img src="assets/photos/09-patio-tables.jpg" srcset="assets/photos/09-patio-tables-1200.jpg 1200w, assets/photos/09-patio-tables.jpg 2000w" sizes="(min-width: 900px) 58vw, 100vw" alt="Outdoor patio tables in late light, set with navy napkins" width="2000" height="1322" loading="lazy" decoding="async">
+                </picture>
+              </button>
+              <figcaption>Patio Tables</figcaption>
+            </figure>
+            <figure>
+              <button type="button" class="shot" data-lightbox data-full="assets/photos/10-patio-covered.jpg" data-caption="Covered Patio">
+                <picture>
+                  <source type="image/webp" srcset="assets/photos/10-patio-covered-1200.webp 1200w, assets/photos/10-patio-covered.webp 2000w" sizes="(min-width: 900px) 40vw, 100vw">
+                  <img src="assets/photos/10-patio-covered.jpg" srcset="assets/photos/10-patio-covered-1200.jpg 1200w, assets/photos/10-patio-covered.jpg 2000w" sizes="(min-width: 900px) 40vw, 100vw" alt="Covered patio with string lights, ceiling fans, and a television" width="2000" height="1321" loading="lazy" decoding="async">
+                </picture>
+              </button>
+              <figcaption>Covered Patio</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="menus" aria-labelledby="menus-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Menus</p>
+          <h2 id="menus-heading">Lunch, Dinner, And Drinks</h2>
+          <p class="lede">The Lunch, Dinner, and Drinks &amp; Bar menus are launching next. Each section below is ready for the official menu file. No prices are listed until those files are in.</p>
+        </div>
+        <div class="menu-board" data-menu-root>
+          <div class="menu-tabs" role="tablist" aria-label="Menus">
+            <button type="button" role="tab" id="tab-lunch" aria-controls="panel-lunch" aria-selected="true" tabindex="0">Lunch</button>
+            <button type="button" role="tab" id="tab-dinner" aria-controls="panel-dinner" aria-selected="false" tabindex="-1">Dinner</button>
+            <button type="button" role="tab" id="tab-drinks" aria-controls="panel-drinks" aria-selected="false" tabindex="-1">Drinks &amp; Bar</button>
+          </div>
+          <div role="tabpanel" id="panel-lunch" aria-labelledby="tab-lunch">
+            <p class="menu-empty">Launching next. This section is ready for the official Lunch menu.</p>
+            <ul class="menu-items" hidden></ul>
+          </div>
+          <div role="tabpanel" id="panel-dinner" aria-labelledby="tab-dinner" hidden>
+            <p class="menu-empty">Launching next. This section is ready for the official Dinner menu.</p>
+            <ul class="menu-items" hidden></ul>
+          </div>
+          <div role="tabpanel" id="panel-drinks" aria-labelledby="tab-drinks" hidden>
+            <p class="menu-empty">Launching next. This section is ready for the official Drinks &amp; Bar menu.</p>
+            <ul class="menu-items" hidden></ul>
+          </div>
+        </div>
+        <div class="shared">
+          <h3 id="shared-heading">Dishes Already Shared</h3>
+          <p class="lede">Steak 1822 pairs outside skirt steak with sautéed mushrooms and cracked peppercorn cream sauce. The Blackened Texas Redfish comes with Cajun dirty rice and green beans. These names are already on the site. Prices are not shown.</p>
+          <div class="shared-grid">
+            <div>
+              <h3>Starters</h3>
+              <p>Fried Zucchini, Blistered Shishito Peppers, Shrimp Brochette, Shrimp &amp; Crawfish Fondue, Spinach &amp; Artichoke Dip, Wings.</p>
+            </div>
+            <div>
+              <h3>Garden Salads &amp; Soup</h3>
+              <p>Chicken &amp; Sausage Gumbo, Tortilla Soup, Soup &amp; Salad, House Salad, Classic Caesar Salad, Cobb Salad, Seafood Salad, Chicken Caesar Salad.</p>
+            </div>
+            <div>
+              <h3>Burgers &amp; Sandwiches</h3>
+              <p>Double Smash Cheeseburger, 1822 Burger, Old 300 Chicken Sandwich, Grilled Chicken Sandwich, Jumbo Shrimp Po-Boy, Ribeye Steak Sandwich.</p>
+            </div>
+            <div>
+              <h3>Entrées</h3>
+              <p>Steak 1822, Black Angus Ribeye (14 oz), Blackened Texas Redfish, Blackened Gulf Shrimp, Atlantic Salmon, Shrimp Brochette, Jumbo Gulf Fried Shrimp, French Onion Meatloaf, Chicken Fried Steak, Chicken Fried Chicken, Fried Chicken Tenders, Pepper Jack Chicken, Chicken Fettuccine Alfredo, Cilantro Lime Chicken.</p>
+            </div>
+            <div>
+              <h3>Southern Sides</h3>
+              <p>Au Gratin Potatoes, Mashed Potatoes &amp; Cream Gravy, Broccoli, Rice &amp; Cheese, Mac &amp; Cheese, Green Beans, Sautéed Vegetables, Cajun Dirty Rice, French Fries, Hand Battered Onion Rings.</p>
+            </div>
+            <div>
+              <h3>Desserts</h3>
+              <p>Cheesecake with strawberry sauce and Pecan Cobbler with vanilla ice cream.</p>
+            </div>
+            <div>
+              <h3>Kids’ Menu</h3>
+              <p>Hamburger, Corn Dog Bites, Chicken Tenders, Mac &amp; Cheese, Grilled Cheese, Chicken Alfredo.</p>
+            </div>
+          </div>
+        </div>
+        <noscript>
+          <p class="lede">Menus are launching next. Lunch, Dinner, and Drinks &amp; Bar will be published in this section.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <section class="band" id="visit" aria-labelledby="visit-heading">
+      <div class="wrap visit-grid">
+        <div>
+          <p class="kicker">Visit</p>
+          <h2 id="visit-heading">Visit Us In Wilchester</h2>
+          <p class="lede">1822 Kitchen &amp; Bar is coming soon to Wilchester on Memorial Drive in Houston, Texas. An opening date will be announced once confirmed.</p>
+          <dl class="facts">
+            <div>
+              <dt>Address</dt>
+              <dd>14008 Memorial Drive<br>Suite F<br>Houston, TX 77079</dd>
+            </div>
+            <div>
+              <dt>Neighborhood</dt>
+              <dd>Wilchester / Memorial<br>Memorial &amp; Kirkwood</dd>
+            </div>
+            <div>
+              <dt>Family</dt>
+              <dd><a href="https://redriverrestaurants.com/">Red River Restaurants</a></dd>
+            </div>
+          </dl>
+          <p class="visit-links">
+            <a href="https://maps.google.com/?q=14008+Memorial+Drive+Suite+F+Houston+TX+77079" target="_blank" rel="noopener">Find The Table</a>
+          </p>
+          <div class="connect">
+            <h3>Careers</h3>
+            <p>Explore front-of-house and kitchen opportunities at 1822, and tell us about your experience and availability.</p>
+            <p><a href="careers/">Explore Careers</a></p>
+            <p>Prefer to email your résumé? <a href="mailto:shane.swope@redriverrestaurants.com?subject=1822%20Kitchen%20%26%20Bar%20%E2%80%94%20R%C3%A9sum%C3%A9%20submission">shane.swope@redriverrestaurants.com</a></p>
+            <p>Please include the position you’re applying for in the subject line.</p>
+          </div>
+        </div>
+        <figure>
+          <button type="button" class="shot" data-lightbox data-full="assets/photos/05-entry-doors.jpg" data-caption="14008-F">
+            <picture>
+              <source type="image/webp" srcset="assets/photos/05-entry-doors-1100.webp 1100w, assets/photos/05-entry-doors.webp 1680w" sizes="(min-width: 900px) 42vw, 100vw">
+              <img src="assets/photos/05-entry-doors.jpg" srcset="assets/photos/05-entry-doors-1100.jpg 1100w, assets/photos/05-entry-doors.jpg 1680w" sizes="(min-width: 900px) 42vw, 100vw" alt="Glass double entrance doors marked 14008-F, with 1822 decals" width="1680" height="2521" loading="lazy" decoding="async">
+            </picture>
+          </button>
+          <figcaption>14008-F · Wilchester</figcaption>
+        </figure>
+      </div>
+    </section>
   </main>
 
-<footer class="site-footer" style="color:var(--paper)"><div class="footer-bottom"><p>1822 Kitchen &amp; Bar · Wilchester · Houston</p><a href="https://redriverrestaurants.com/privacy-policy/">Privacy Policy</a><a href="https://rivastrategies.com/">Built by Riva</a></div></footer>
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#main" aria-label="1822 Kitchen & Bar home">
+          <img src="assets/brand/header-badge-v1.webp" alt="1822 Kitchen & Bar" width="400" height="240">
+        </a>
+        <p>Texas roots. A new table on Memorial Drive.</p>
+      </div>
+      <div>
+        <p>14008 Memorial Drive, Suite F<br>Houston, TX 77079</p>
+        <p>Wilchester · Memorial · Houston</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://maps.google.com/?q=14008+Memorial+Drive+Suite+F+Houston+TX+77079" target="_blank" rel="noopener">Find The Table</a>
+        <a href="careers/">Careers</a>
+        <a href="https://redriverrestaurants.com/">Red River Restaurants</a>
+        <a href="https://redriverrestaurants.com/privacy-policy/">Privacy Policy</a>
+        <a href="https://rivastrategies.com/">Built by Riva</a>
+      </div>
+    </div>
+    <p class="copyright">© 2026 1822 Kitchen &amp; Bar</p>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-caption">
+    <button type="button" class="lightbox-close" data-close>Close</button>
+    <div class="lightbox-frame"></div>
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+  </dialog>
+
   <script src="script.js"></script>
   <script defer src="analytics-events.js"></script>
 </body>

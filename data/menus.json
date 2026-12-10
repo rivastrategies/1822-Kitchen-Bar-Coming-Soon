@@ -1,0 +1,114 @@
+{
+  "status": "launching-next",
+  "note": "Official Lunch, Dinner, and Drinks & Bar menus are not published yet. Add supplied items to a section's items array. Each item may include name, description, and price. Leave items empty until a real menu file is provided. Do not invent dishes or prices.",
+  "itemFields": ["name", "description", "price"],
+  "sections": [
+    {
+      "id": "lunch",
+      "title": "Lunch",
+      "items": []
+    },
+    {
+      "id": "dinner",
+      "title": "Dinner",
+      "items": []
+    },
+    {
+      "id": "drinks",
+      "title": "Drinks & Bar",
+      "items": []
+    }
+  ],
+  "previouslyShared": {
+    "intro": "Steak 1822 pairs outside skirt steak with sautéed mushrooms and cracked peppercorn cream sauce. The Blackened Texas Redfish comes with Cajun dirty rice and green beans.",
+    "groups": [
+      {
+        "title": "Starters",
+        "items": [
+          "Fried Zucchini",
+          "Blistered Shishito Peppers",
+          "Shrimp Brochette",
+          "Shrimp & Crawfish Fondue",
+          "Spinach & Artichoke Dip",
+          "Wings"
+        ]
+      },
+      {
+        "title": "Garden Salads & Soup",
+        "items": [
+          "Chicken & Sausage Gumbo",
+          "Tortilla Soup",
+          "Soup & Salad",
+          "House Salad",
+          "Classic Caesar Salad",
+          "Cobb Salad",
+          "Seafood Salad",
+          "Chicken Caesar Salad"
+        ]
+      },
+      {
+        "title": "Burgers & Sandwiches",
+        "items": [
+          "Double Smash Cheeseburger",
+          "1822 Burger",
+          "Old 300 Chicken Sandwich",
+          "Grilled Chicken Sandwich",
+          "Jumbo Shrimp Po-Boy",
+          "Ribeye Steak Sandwich"
+        ]
+      },
+      {
+        "title": "Entrées",
+        "items": [
+          "Steak 1822",
+          "Black Angus Ribeye (14 oz)",
+          "Blackened Texas Redfish",
+          "Blackened Gulf Shrimp",
+          "Atlantic Salmon",
+          "Shrimp Brochette",
+          "Jumbo Gulf Fried Shrimp",
+          "French Onion Meatloaf",
+          "Chicken Fried Steak",
+          "Chicken Fried Chicken",
+          "Fried Chicken Tenders",
+          "Pepper Jack Chicken",
+          "Chicken Fettuccine Alfredo",
+          "Cilantro Lime Chicken"
+        ]
+      },
+      {
+        "title": "Southern Sides",
+        "items": [
+          "Au Gratin Potatoes",
+          "Mashed Potatoes & Cream Gravy",
+          "Broccoli",
+          "Rice & Cheese",
+          "Mac & Cheese",
+          "Green Beans",
+          "Sautéed Vegetables",
+          "Cajun Dirty Rice",
+          "French Fries",
+          "Hand Battered Onion Rings"
+        ]
+      },
+      {
+        "title": "Desserts",
+        "items": [
+          "Cheesecake with strawberry sauce",
+          "Pecan Cobbler with vanilla ice cream"
+        ]
+      },
+      {
+        "title": "Kids’ Menu",
+        "items": [
+          "Hamburger",
+          "Corn Dog Bites",
+          "Chicken Tenders",
+          "Mac & Cheese",
+          "Grilled Cheese",
+          "Chicken Alfredo"
+        ]
+      }
+    ]
+  }
+}
