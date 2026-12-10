@@ -31,7 +31,7 @@
       var url = new URL(href, window.location.href);
       var host = url.hostname.toLowerCase();
       if (host === 'maps.app.goo.gl' || host === 'goo.gl' ||
-          (host.indexOf('google.') !== -1 && (url.pathname.toLowerCase().indexOf('/maps') !== -1 || url.searchParams.has('q') || url.searchParams.has('destination')))) {
+          (host.indexOf('google.') !== -1 && (url.pathname.toLowerCase().indexOf('/maps') !== -1 || url.searchParams.has('q') || url.searchParams.has('cid') || url.searchParams.has('destination')))) {
         trackEvent('click_directions', { provider: 'google' });
       }
     } catch (error) {}
