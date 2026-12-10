@@ -3,7 +3,6 @@
 
   const dialog = document.getElementById('lightbox');
   const frame = dialog && dialog.querySelector('.lightbox-frame');
-  const caption = document.getElementById('lightbox-caption');
   let lastTrigger = null;
 
   function openLightbox(trigger) {
@@ -17,7 +16,7 @@
     view.width = source.naturalWidth || Number(source.getAttribute('width')) || 2000;
     view.height = source.naturalHeight || Number(source.getAttribute('height')) || 1300;
     frame.append(view);
-    if (caption) caption.textContent = trigger.getAttribute('data-caption') || source.alt;
+    if (source.alt) dialog.setAttribute('aria-label', source.alt);
     dialog.showModal();
     const close = dialog.querySelector('[data-close]');
     if (close) close.focus();
