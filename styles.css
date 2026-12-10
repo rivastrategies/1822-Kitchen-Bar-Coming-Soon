@@ -176,7 +176,7 @@ p { margin: 0; }
 .hero-scrim {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(18, 13, 10, 0.84) 0%, rgba(18, 13, 10, 0.55) 12%, rgba(18, 13, 10, 0.14) 24%, rgba(18, 13, 10, 0) 34%);
+  background: linear-gradient(to top, rgba(12, 9, 7, 0.92) 0%, rgba(12, 9, 7, 0.78) 16%, rgba(12, 9, 7, 0.42) 28%, rgba(12, 9, 7, 0) 40%);
   pointer-events: none;
 }
 .hero-copy {
@@ -233,33 +233,29 @@ figcaption {
 }
 .shot img, .frame img { width: 100%; height: auto; }
 
-.room + .room { margin-top: clamp(3rem, 6vw, 4.75rem); }
-.room h3 {
-  display: flex;
-  align-items: baseline;
-  gap: 1rem;
-  margin-bottom: 1.15rem;
-}
-.room h3::after {
-  content: "";
-  flex: 1;
-  height: 1px;
-  background: var(--line);
-}
-.pair, .patio-grid {
+.gallery {
   display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
-  gap: 1.35rem 1.25rem;
-  align-items: start;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.75rem 1.25rem;
 }
-.bar-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
-  gap: 1.35rem 1.25rem;
-  align-items: start;
+.gallery .shot {
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
 }
-.bar-side { display: grid; gap: 1.35rem; }
-.kitchen { max-width: 860px; }
+.gallery .shot picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.gallery .shot img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  object-position: center center;
+}
+.gallery figcaption { display: block; }
 
 .menu-tabs {
   display: flex;
@@ -443,10 +439,12 @@ figcaption {
 .page-careers .site-footer { margin-top: 0; }
 
 @media (max-width: 900px) {
-  .story-layout, .story-close, .pair, .patio-grid, .bar-grid, .visit-grid, .careers-hero, .application-section, .footer-grid {
+  .story-layout, .story-close, .visit-grid, .careers-hero, .application-section, .footer-grid {
     grid-template-columns: 1fr;
   }
-  .bar-side { grid-template-columns: 1fr; }
+  .hero-scrim {
+    background: linear-gradient(to top, rgba(10, 8, 6, 0.94) 0%, rgba(10, 8, 6, 0.86) 20%, rgba(10, 8, 6, 0.62) 34%, rgba(10, 8, 6, 0.16) 44%, rgba(10, 8, 6, 0) 52%);
+  }
   .shared-grid { grid-template-columns: 1fr; }
   .hero-copy { width: min(34rem, calc(100% - 2rem)); }
 }
@@ -458,6 +456,7 @@ figcaption {
   .site-nav { width: 100%; justify-content: space-between; gap: 0.25rem 0.75rem; }
   .site-nav a { font-size: 0.92rem; }
   .hero-copy { width: min(34rem, calc(100% - 2rem)); margin: 0 0 1.4rem 1rem; }
+  .gallery { grid-template-columns: 1fr; gap: 1.5rem; }
   .form-grid { grid-template-columns: 1fr; }
   figcaption { flex-direction: column; gap: 0.2rem; }
   .footer-bottom { align-items: flex-start; flex-direction: column; }
