@@ -16,7 +16,15 @@ for filename in ['index.html','careers/index.html','404.html']:
     path=ROOT/filename; html=path.read_text(); p=Page(path); p.feed(html)
     assert p.h1==1, filename
     assert len(p.ids)==len(set(p.ids)), 'Duplicate IDs'
-    assert 'Built by Riva' in html and 'https://rivastrategies.com/' in html
+    assert 'Built By Riva Strategies' in html and 'https://rivastrategies.com' in html
+    assert 'https://kiershcateringevents.com/' in html
+    assert 'target="_blank" rel="noopener noreferrer"' in html
+    riva = [(t, a) for t, a in p.tags if t == 'a' and 'rivastrategies.com' in a.get('href', '')]
+    assert riva, filename
+    for _, a in riva:
+        rel = set(a.get('rel', '').split())
+        assert {'nofollow', 'noopener', 'noreferrer'} <= rel, (filename, a.get('rel'))
+        assert a.get('target') == '_blank', filename
     assert any(t=='meta' and a.get('name')=='viewport' for t,a in p.tags)
     for tag,a in p.tags:
         if tag=='img': assert a.get('alt') and a.get('width') and a.get('height')

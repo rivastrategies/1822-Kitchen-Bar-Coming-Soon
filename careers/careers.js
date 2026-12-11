@@ -14,7 +14,7 @@
   let sent = false;
   let started = false;
   let reference = null;
-  const label = draft ? 'Send test application ↗' : 'Send application ↗';
+  const label = draft ? 'Send Test Application ↗' : 'Send Application ↗';
 
   function track(event) {
     if (live && window.rrAnalytics) window.rrAnalytics.trackEvent(event, { provider: 'formspree' });
