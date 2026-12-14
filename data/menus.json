@@ -231,7 +231,7 @@
           "price": "21.95"
         },
         {
-          "name": "Blackened Texas Redfish",
+          "name": "Blackened Texas Redfish *",
           "description": "Blackened redfish with Cajun dirty rice & green beans",
           "price": "24.95",
           "gf": true,
@@ -243,20 +243,20 @@
           "price": "19.95"
         },
         {
-          "name": "Black Angus Ribeye 14oz",
+          "name": "Black Angus Ribeye 14oz *",
           "description": "Au gratin potatoes & green beans",
           "price": "36.95",
           "gf": true,
           "advisory": true
         },
         {
-          "name": "Steak 1822",
+          "name": "Steak 1822 *",
           "description": "Tender outside skirt steak topped with sautéed mushrooms & our signature cracked peppercorn cream sauce. Served with mashed potatoes & green beans",
           "price": "29.95",
           "advisory": true
         },
         {
-          "name": "Shrimp Brochette",
+          "name": "Shrimp Brochette *",
           "description": "Bacon wrapped Gulf shrimp, jalapeño & pepper jack cheese. Dirty rice & green beans (5pc)",
           "price": "22.95",
           "gf": true,
@@ -269,7 +269,7 @@
           "gf": true
         },
         {
-          "name": "Atlantic Salmon",
+          "name": "Atlantic Salmon *",
           "description": "Blackened & served with Cajun dirty rice & green beans",
           "price": "25.95",
           "gf": true,
@@ -436,12 +436,12 @@
           },
           {
             "name": "Dragon Fruit Cosmopolitan",
-            "description": "Kettle One vodka, Cointreau, cranberry, lime & dragon fruit purée",
+            "description": "Ketel One vodka, Cointreau, cranberry, lime & dragon fruit purée",
             "price": "14"
           },
           {
             "name": "Smoked Cinnamon Maple Manhattan",
-            "description": "Woodford Reserve bourbon, sweet vermouth & aromatic biters",
+            "description": "Woodford Reserve bourbon, sweet vermouth & aromatic bitters",
             "price": "14"
           },
           {
@@ -475,7 +475,7 @@
             "price": "15"
           },
           {
-            "name": "House Maragarita",
+            "name": "House Margarita",
             "description": "El Jimador Tequila, orange liqueur, lemon and lime juice & agave. Frozen or on the Rocks",
             "price": "13"
           }
@@ -575,18 +575,11 @@
           {
             "name": "Moet & Chandon Imperial Brut",
             "prices": [
-              {
-                "name": "Glass",
-                "price": "17"
-              },
-              {
-                "name": "Bottle",
-                "price": "75"
-              }
+              "17",
+              "75"
             ]
           }
-        ],
-        "note_before": "Where two prices are shown, the first is by the glass and the second is by the bottle."
+        ]
       },
       {
         "id": "white-wine",
@@ -595,55 +588,31 @@
           {
             "name": "La Crema Chardonnay Sonoma",
             "prices": [
-              {
-                "name": "Glass",
-                "price": "14"
-              },
-              {
-                "name": "Bottle",
-                "price": "49"
-              }
+              "14",
+              "49"
             ]
           },
           {
             "name": "Santa Margherita Pinot Grigio Italy",
             "prices": [
-              {
-                "name": "Glass",
-                "price": "12"
-              },
-              {
-                "name": "Bottle",
-                "price": "38"
-              }
+              "12",
+              "38"
             ]
           },
           {
             "name": "Kim Crawford Sauvignon Blanc",
             "description": "New Zealand",
             "prices": [
-              {
-                "name": "Glass",
-                "price": "13"
-              },
-              {
-                "name": "Bottle",
-                "price": "46"
-              }
+              "13",
+              "46"
             ]
           },
           {
             "name": "Whitehaven Sauvignon Blanc",
             "description": "New Zealand",
             "prices": [
-              {
-                "name": "Glass",
-                "price": "14"
-              },
-              {
-                "name": "Bottle",
-                "price": "49"
-              }
+              "14",
+              "49"
             ]
           },
           {
@@ -659,55 +628,31 @@
           {
             "name": "The Prisoner Blend Napa",
             "prices": [
-              {
-                "name": "Glass",
-                "price": "15"
-              },
-              {
-                "name": "Bottle",
-                "price": "55"
-              }
+              "15",
+              "55"
             ]
           },
           {
             "name": "The Red Schooner Malbec Napa",
             "prices": [
-              {
-                "name": "Glass",
-                "price": "13"
-              },
-              {
-                "name": "Bottle",
-                "price": "45"
-              }
+              "13",
+              "45"
             ]
           },
           {
             "name": "Goldeneye Pinot Noir",
             "description": "Anderson Valley",
             "prices": [
-              {
-                "name": "Glass",
-                "price": "24"
-              },
-              {
-                "name": "Bottle",
-                "price": "95"
-              }
+              "24",
+              "95"
             ]
           },
           {
             "name": "Austin Hope Cabernet Sauvignon",
             "description": "Paso Robles",
             "prices": [
-              {
-                "name": "Glass",
-                "price": "19"
-              },
-              {
-                "name": "Bottle",
-                "price": "85"
-              }
+              "19",
+              "85"
             ]
           },
           {
@@ -728,40 +673,22 @@
           {
             "name": "“Angelina” Sweet White",
             "prices": [
-              {
-                "name": "Glass",
-                "price": "14"
-              },
-              {
-                "name": "Bottle",
-                "price": "55"
-              }
+              "14",
+              "55"
             ]
           },
           {
             "name": "“The Empresario” Sangiovese",
             "prices": [
-              {
-                "name": "Glass",
-                "price": "15"
-              },
-              {
-                "name": "Bottle",
-                "price": "60"
-              }
+              "15",
+              "60"
             ]
           },
           {
             "name": "“Come and Take It” Petite Sirah",
             "prices": [
-              {
-                "name": "Glass",
-                "price": "15"
-              },
-              {
-                "name": "Bottle",
-                "price": "60"
-              }
+              "15",
+              "60"
             ]
           }
         ]
@@ -858,7 +785,7 @@
         "title": "Scotch",
         "items": [
           {
-            "name": "Johnny Walker Black"
+            "name": "Johnnie Walker Black"
           },
           {
             "name": "Macallan 12"
