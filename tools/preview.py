@@ -5,11 +5,11 @@ from pathlib import Path
 from urllib.parse import urlsplit, unquote
 
 ROOT = Path(__file__).resolve().parents[1]
-ALLOWED = {'.html', '.css', '.js', '.jpg', '.png', '.webp', '.svg', '.ico', '.webmanifest'}
+ALLOWED = {'.html', '.css', '.js', '.jpg', '.png', '.webp', '.svg', '.ico', '.webmanifest', '.pdf'}
 
 class Preview(SimpleHTTPRequestHandler):
     extensions_map = {**SimpleHTTPRequestHandler.extensions_map,
-                      '.webmanifest': 'application/manifest+json', '.ico': 'image/x-icon', '.webp': 'image/webp'}
+                      '.webmanifest': 'application/manifest+json', '.ico': 'image/x-icon', '.webp': 'image/webp', '.pdf': 'application/pdf'}
 
     def allowed_path(self):
         path = unquote(urlsplit(self.path).path)

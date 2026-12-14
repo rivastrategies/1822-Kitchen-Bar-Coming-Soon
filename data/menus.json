@@ -8,39 +8,35 @@
       "items": [
         {
           "name": "Fried Zucchini",
-          "gf": false,
-          "advisory": false,
-          "description": "Horseradish aioli"
+          "description": "Horseradish aioli",
+          "price": "11.95"
         },
         {
           "name": "Blistered Shishito Peppers",
-          "gf": true,
-          "advisory": false,
-          "description": "Wasabi soy aioli"
+          "description": "Wasabi soy aioli",
+          "price": "11.95",
+          "gf": true
         },
         {
           "name": "Shrimp Brochette",
-          "gf": true,
-          "advisory": false,
-          "description": "Jumbo Gulf shrimp, pepper jack cheese & jalapeño, wrapped in bacon. Cajun remoulade for dipping (5pc)"
+          "description": "Jumbo Gulf shrimp, pepper jack cheese & jalapeño, wrapped in bacon. Cajun remoulade for dipping (5pc)",
+          "price": "14.95",
+          "gf": true
         },
         {
           "name": "Shrimp & Crawfish Fondue",
-          "gf": false,
-          "advisory": false,
-          "description": "Gulf shrimp, Louisiana crawfish, garlic bread"
+          "description": "Gulf shrimp, Louisiana crawfish, garlic bread",
+          "price": "19.95"
         },
         {
           "name": "Spinach & Artichoke Dip",
-          "gf": false,
-          "advisory": false,
-          "description": "Served with fresh tortilla chips"
+          "description": "Served with fresh tortilla chips",
+          "price": "14.95"
         },
         {
           "name": "Wings",
-          "gf": false,
-          "advisory": false,
-          "description": "6pc Texas-sized chicken wings. Buffalo or Garlic Parmesan. Ranch or bleu cheese"
+          "description": "6pc Texas-sized chicken wings. Buffalo or Garlic Parmesan. Ranch or bleu cheese",
+          "price": "11.95"
         }
       ]
     },
@@ -50,63 +46,76 @@
       "items": [
         {
           "name": "Chicken & Sausage Gumbo",
-          "gf": false,
-          "advisory": false,
-          "description": "White rice & garlic bread"
+          "description": "White rice & garlic bread",
+          "price": "13.95"
         },
         {
           "name": "Tortilla Soup",
-          "gf": true,
-          "advisory": false,
-          "description": "Classic tortilla soup with fresh carrots, zucchini, yellow squash, tomatoes, shredded chicken, jack cheese & diced avocado topped with crispy tortilla strips"
+          "description": "Classic tortilla soup with fresh carrots, zucchini, yellow squash, tomatoes, shredded chicken, jack cheese & diced avocado topped with crispy tortilla strips",
+          "price": "13.95",
+          "gf": true
         },
         {
           "name": "Soup & Salad",
-          "gf": false,
-          "advisory": false,
-          "description": "Your choice of tortilla soup or chicken & sausage gumbo with a house salad"
+          "description": "Your choice of tortilla soup or chicken & sausage gumbo with a house salad",
+          "price": "16.95"
         },
         {
           "name": "House Salad",
-          "gf": false,
-          "advisory": false,
-          "description": "Fresh iceberg & green leaf lettuce, tomatoes, red onions, carrots, grated cheddar & homemade croutons"
+          "description": "Fresh iceberg & green leaf lettuce, tomatoes, red onions, carrots, grated cheddar & homemade croutons",
+          "price": "6.95"
         },
         {
           "name": "Classic Caesar Salad",
-          "gf": false,
-          "advisory": false,
-          "description": "Romaine, croutons, parmesan cheese, tossed in homemade Caesar dressing"
+          "description": "Romaine, croutons, parmesan cheese, tossed in homemade Caesar dressing",
+          "price": "7.95"
         },
         {
           "name": "Cobb Salad",
-          "gf": false,
-          "advisory": false,
           "description": "Green leaf & iceberg mix, bleu cheese, egg, avocado, cherry tomatoes, red onion, bacon & homemade croutons",
+          "price": "14.95",
           "options": [
-            "Grilled or crispy chicken",
-            "Grilled shrimp"
+            {
+              "name": "grilled or crispy chicken",
+              "price": "+5"
+            },
+            {
+              "name": "grilled shrimp",
+              "price": "+7"
+            }
           ]
         },
         {
           "name": "Seafood Salad",
-          "gf": false,
-          "advisory": false,
           "description": "Spring mix, red onion, purple cabbage, radish, mango, avocado, cherry tomatoes, feta cheese & strawberries",
           "options": [
-            "Ahi Tuna",
-            "Atlantic Salmon",
-            "Gulf Shrimp"
+            {
+              "name": "Ahi Tuna",
+              "price": "19.95"
+            },
+            {
+              "name": "Atlantic Salmon",
+              "price": "21.95"
+            },
+            {
+              "name": "Gulf Shrimp",
+              "price": "18.95"
+            }
           ]
         },
         {
           "name": "Chicken Caesar Salad",
-          "gf": false,
-          "advisory": false,
           "description": "Romaine lettuce, croutons, parmesan cheese, tossed in homemade Caesar dressing & topped with grilled chicken",
+          "price": "17.95",
           "options": [
-            "Add Avocado",
-            "Add Bacon"
+            {
+              "name": "Add Avocado",
+              "price": "2"
+            },
+            {
+              "name": "Add Bacon",
+              "price": "2"
+            }
           ]
         }
       ],
@@ -114,216 +123,238 @@
         {
           "gf": true,
           "text": "Our salads are gluten free when ordered without croutons. Crispy chicken is not gluten-free."
+        },
+        {
+          "label": "Dressing Choices",
+          "text": "Cilantro Lime Vinaigrette, Balsamic Vinaigrette, Lemon Vinaigrette, Ranch, Bleu Cheese, Caesar, Oil & Vinegar"
+        },
+        {
+          "gf": true,
+          "text": "Vinaigrette dressings are gluten-free"
         }
-      ],
-      "dressings": {
-        "label": "Dressing Choices",
-        "choices": "Cilantro Lime Vinaigrette, Balsamic Vinaigrette, Lemon Vinaigrette, Ranch, Bleu Cheese, Caesar, Oil & Vinegar",
-        "gfNote": "Vinaigrette dressings are gluten-free"
-      }
+      ]
     },
     {
       "id": "burgers",
       "title": "Burgers & Sandwiches",
-      "subtitle": "Served With French Fries",
       "items": [
         {
           "name": "Double Smash Cheeseburger",
-          "gf": false,
-          "advisory": false,
-          "description": "Double meat, ½ Lb smash burger, choice of cheese, lettuce, tomato, pickles, red onion, mayo, mustard, brioche bun"
+          "description": "Double meat, ½ Lb smash burger, choice of cheese, lettuce, tomato, pickles, red onion, mayo, mustard, brioche bun",
+          "price": "15.95"
         },
         {
           "name": "1822 Burger",
-          "gf": false,
-          "advisory": false,
-          "description": "Double meat, ½ Lb smash burger, pepper jack cheese, grilled onions, mushrooms, jalapeños, chipotle mayo, brioche bun"
+          "description": "Double meat, ½ Lb smash burger, pepper jack cheese, grilled onions, mushrooms, jalapeños, chipotle mayo, brioche bun",
+          "price": "17.95"
         },
         {
           "name": "Old 300 Chicken Sandwich",
-          "gf": false,
-          "advisory": false,
-          "description": "Cilantro lime grilled chicken breast, pepper jack cheese, bacon, avocado, lettuce, tomato, chipotle mayo, brioche bun"
+          "description": "Cilantro lime grilled chicken breast, pepper jack cheese, bacon, avocado, lettuce, tomato, chipotle mayo, brioche bun",
+          "price": "17.95"
         },
         {
           "name": "Grilled Chicken Sandwich",
-          "gf": false,
-          "advisory": false,
-          "description": "Grilled chicken breast, choice of cheese, lettuce, tomato, red onions, pickles, mayo, mustard, brioche bun"
+          "description": "Grilled chicken breast, choice of cheese, lettuce, tomato, red onions, pickles, mayo, mustard, brioche bun",
+          "price": "15.95"
         },
         {
           "name": "Jumbo Shrimp Po-Boy",
-          "gf": false,
-          "advisory": false,
-          "description": "Fried jumbo Gulf shrimp on garlic toasted French bread with arugula, tomato, red onion & Cajun remoulade sauce"
+          "description": "Fried jumbo Gulf shrimp on garlic toasted French bread with arugula, tomato, red onion & Cajun remoulade sauce",
+          "price": "17.95"
         },
         {
           "name": "Ribeye Steak Sandwich",
-          "gf": false,
-          "advisory": false,
-          "description": "Thinly sliced grilled ribeye, sautéed mushrooms & onions, provolone cheese, horseradish aioli, arugula, French bread"
+          "description": "Thinly sliced grilled ribeye, sautéed mushrooms & onions, provolone cheese, horseradish aioli, arugula, French bread",
+          "price": "21.95"
         }
       ],
+      "subtitle": "Served with French fries",
       "additions": [
-        "Bacon",
-        "Mushrooms",
-        "Grilled Onions",
-        "Avocado",
-        "Cheese (Cheddar, American, Provolone, Pepper Jack)"
+        {
+          "name": "Bacon",
+          "price": "2"
+        },
+        {
+          "name": "Mushrooms",
+          "price": "1"
+        },
+        {
+          "name": "Grilled Onions",
+          "price": "1"
+        },
+        {
+          "name": "Avocado",
+          "price": "2"
+        },
+        {
+          "name": "Cheese (Cheddar, American, Provolone, Pepper Jack)",
+          "price": "1"
+        }
       ]
     },
     {
       "id": "entrees",
       "title": "Entrées",
-      "subtitle": "Add a House Salad for 4.95",
       "items": [
         {
           "name": "Fried Chicken Tenders",
-          "gf": false,
-          "advisory": false,
-          "description": "Crispy tenders, homemade cream gravy & French fries"
+          "description": "Crispy tenders, homemade cream gravy & French fries",
+          "price": "16.95"
         },
         {
           "name": "Pepper Jack Chicken",
+          "description": "Charbroiled chicken breast, topped with sautéed onions, mushrooms, jalapeños & pepper jack cheese. Served with green beans & mashed potatoes",
+          "price": "18.95",
           "gf": true,
-          "advisory": false,
-          "description": "Charbroiled chicken breast, topped with sautéed onions, mushrooms, jalapeños & pepper jack cheese. Served with green beans & mashed potatoes"
+          "options": [
+            {
+              "name": "Naked – no toppings",
+              "price": "16.95"
+            }
+          ]
         },
         {
           "name": "Chicken Fettuccine Alfredo",
-          "gf": false,
-          "advisory": false,
           "description": "Grilled or blackened. Served with garlic bread",
+          "price": "19.95",
           "options": [
-            "Sub Blackened Shrimp"
+            {
+              "name": "Sub Blackened Shrimp",
+              "price": "+4"
+            }
           ]
         },
         {
           "name": "Jumbo Gulf Fried Shrimp",
-          "gf": false,
-          "advisory": false,
-          "description": "8 jumbo shrimp hand battered & fried to a golden brown. Served with French fries"
+          "description": "8 jumbo shrimp hand battered & fried to a golden brown. Served with French fries",
+          "price": "21.95"
         },
         {
           "name": "Blackened Texas Redfish",
+          "description": "Blackened redfish with Cajun dirty rice & green beans",
+          "price": "24.95",
           "gf": true,
-          "advisory": true,
-          "description": "Blackened redfish with Cajun dirty rice & green beans"
+          "advisory": true
         },
         {
           "name": "French Onion Meatloaf",
-          "gf": false,
-          "advisory": false,
-          "description": "Topped with brown onion gravy & Gruyere cheese. Served with mashed potatoes & green beans"
+          "description": "Topped with brown onion gravy & Gruyere cheese. Served with mashed potatoes & green beans",
+          "price": "19.95"
         },
         {
           "name": "Black Angus Ribeye 14oz",
+          "description": "Au gratin potatoes & green beans",
+          "price": "36.95",
           "gf": true,
-          "advisory": true,
-          "description": "Au gratin potatoes & green beans"
+          "advisory": true
         },
         {
           "name": "Steak 1822",
-          "gf": false,
-          "advisory": true,
-          "description": "Tender outside skirt steak topped with sautéed mushrooms & our signature cracked peppercorn cream sauce. Served with mashed potatoes & green beans"
+          "description": "Tender outside skirt steak topped with sautéed mushrooms & our signature cracked peppercorn cream sauce. Served with mashed potatoes & green beans",
+          "price": "29.95",
+          "advisory": true
         },
         {
           "name": "Shrimp Brochette",
+          "description": "Bacon wrapped Gulf shrimp, jalapeño & pepper jack cheese. Dirty rice & green beans (5pc)",
+          "price": "22.95",
           "gf": true,
-          "advisory": true,
-          "description": "Bacon wrapped Gulf shrimp, jalapeño & pepper jack cheese. Dirty rice & green beans (5pc)"
+          "advisory": true
         },
         {
           "name": "Blackened Gulf Shrimp",
-          "gf": true,
-          "advisory": false,
-          "description": "8 fresh jumbo Gulf shrimp, blackened & served with Cajun dirty rice & green beans"
+          "description": "8 fresh jumbo Gulf shrimp, blackened & served with Cajun dirty rice & green beans",
+          "price": "21.95",
+          "gf": true
         },
         {
           "name": "Atlantic Salmon",
+          "description": "Blackened & served with Cajun dirty rice & green beans",
+          "price": "25.95",
           "gf": true,
-          "advisory": true,
-          "description": "Blackened & served with Cajun dirty rice & green beans"
+          "advisory": true
         },
         {
           "name": "Chicken Fried Steak",
-          "gf": false,
-          "advisory": false,
-          "description": "Mashed potatoes, green beans & homemade cream gravy"
+          "description": "Mashed potatoes, green beans & homemade cream gravy",
+          "price": "21.95"
         },
         {
           "name": "Chicken Fried Chicken",
-          "gf": false,
-          "advisory": false,
-          "description": "Mashed potatoes, green beans & homemade cream gravy"
+          "description": "Mashed potatoes, green beans & homemade cream gravy",
+          "price": "18.95"
         },
         {
           "name": "Cilantro Lime Chicken",
-          "gf": true,
-          "advisory": false,
-          "description": "Cilantro lime marinade, tender grilled chicken breast, mashed potatoes & sautéed vegetables"
+          "description": "Cilantro lime marinade, tender grilled chicken breast, mashed potatoes & sautéed vegetables",
+          "price": "19.95",
+          "gf": true
         }
       ],
+      "subtitle": "Add a House Salad for 4.95",
       "additions": [
-        "Sautéed Mushrooms",
-        "Grilled Onions",
-        "Mushrooms & Onions",
-        "Cracked Peppercorn Cream Sauce",
-        "Fried Or Blackened Shrimp (4)"
+        {
+          "name": "Sautéed Mushrooms",
+          "price": "2"
+        },
+        {
+          "name": "Grilled Onions",
+          "price": "2"
+        },
+        {
+          "name": "Mushrooms & Onions",
+          "price": "3"
+        },
+        {
+          "name": "Cracked Peppercorn Cream Sauce",
+          "price": "3"
+        },
+        {
+          "name": "Fried Or Blackened Shrimp (4)",
+          "price": "8"
+        }
       ]
     },
     {
       "id": "sides",
       "title": "Southern Sides",
-      "subtitle": "Made Fresh Daily",
       "items": [
         {
           "name": "Au Gratin Potatoes",
-          "gf": true,
-          "advisory": false
+          "gf": true
         },
         {
-          "name": "Mashed Potatoes & Cream Gravy",
-          "gf": false,
-          "advisory": false
+          "name": "Mashed Potatoes & Cream Gravy"
         },
         {
-          "name": "Broccoli, Rice & Cheese",
-          "gf": false,
-          "advisory": false
+          "name": "Broccoli, Rice & Cheese"
         },
         {
-          "name": "Mac & Cheese",
-          "gf": false,
-          "advisory": false
+          "name": "Mac & Cheese"
         },
         {
           "name": "Green Beans",
-          "gf": true,
-          "advisory": false
+          "gf": true
         },
         {
           "name": "Sautéed Vegetables",
-          "gf": true,
-          "advisory": false
+          "gf": true
         },
         {
           "name": "Cajun Dirty Rice",
-          "gf": true,
-          "advisory": false
+          "gf": true
         },
         {
           "name": "French Fries",
-          "gf": true,
-          "advisory": false
+          "gf": true
         },
         {
           "name": "Hand Battered Onion Rings",
-          "gf": false,
-          "advisory": false
+          "price": "+1"
         }
-      ]
+      ],
+      "subtitle": "made fresh daily"
     },
     {
       "id": "desserts",
@@ -331,56 +362,565 @@
       "items": [
         {
           "name": "Cheesecake",
-          "gf": false,
-          "advisory": false,
-          "description": "Topped with strawberry sauce"
+          "description": "Topped with strawberry sauce",
+          "price": "8.95"
         },
         {
           "name": "Pecan Cobbler",
-          "gf": false,
-          "advisory": false,
-          "description": "Vanilla ice cream"
+          "description": "Vanilla ice cream",
+          "price": "8.95"
         }
       ]
     },
     {
       "id": "kids",
-      "title": "Kid's Menu",
-      "subtitle": "Includes Your Choice Of One Side & A Kid's Drink",
+      "title": "Kid’s Menu",
       "items": [
         {
           "name": "Hamburger",
-          "gf": false,
-          "advisory": false
+          "price": "8.95"
         },
         {
           "name": "Corn Dog Bites",
-          "gf": false,
-          "advisory": false
+          "price": "7.95"
         },
         {
           "name": "Chicken Tenders",
-          "gf": false,
-          "advisory": false
+          "price": "8.95"
         },
         {
           "name": "Mac & Cheese",
-          "gf": false,
-          "advisory": false
+          "price": "7.95"
         },
         {
           "name": "Grilled Cheese",
-          "gf": false,
-          "advisory": false
+          "price": "7.95"
         },
         {
           "name": "Chicken Alfredo",
-          "gf": false,
-          "advisory": false
+          "price": "8.95"
         }
-      ]
+      ],
+      "subtitle": "Includes your choice of one side & a kid’s drink"
     }
   ],
+  "bar": {
+    "title": "Bar Menu",
+    "edition": "1822 12.2026",
+    "sections": [
+      {
+        "id": "happy-hour",
+        "title": "Happy Hour",
+        "items": [
+          {
+            "name": "$1 off All Draft Beer"
+          },
+          {
+            "name": "$2 off All House Wine by the Glass"
+          },
+          {
+            "name": "$1 off Tito’s"
+          }
+        ],
+        "subtitle": "Monday – Friday 3pm – 6pm",
+        "label": "Drinks"
+      },
+      {
+        "id": "cocktails",
+        "title": "Cocktails",
+        "items": [
+          {
+            "name": "Smoked Brown Sugar Old Fashioned",
+            "description": "Garrison Brothers bourbon, brown sugar, aromatic bitters & smoked with hickory",
+            "price": "15"
+          },
+          {
+            "name": "Dragon Fruit Cosmopolitan",
+            "description": "Kettle One vodka, Cointreau, cranberry, lime & dragon fruit purée",
+            "price": "14"
+          },
+          {
+            "name": "Smoked Cinnamon Maple Manhattan",
+            "description": "Woodford Reserve bourbon, sweet vermouth & aromatic biters",
+            "price": "14"
+          },
+          {
+            "name": "Strawberry Mint Lemonade",
+            "description": "Tito’s vodka, strawberry, fresh lemon, mint & lemonade",
+            "price": "13"
+          },
+          {
+            "name": "Gold Rush",
+            "description": "Buffalo Trace bourbon, hot honey syrup & fresh lemon juice",
+            "price": "14"
+          },
+          {
+            "name": "Spicy Blackberry Margarita",
+            "description": "Lalo tequila, blackberry, lime, agave & fire bitters",
+            "price": "14"
+          },
+          {
+            "name": "Kentucky Bourbon Pear Mule",
+            "description": "Woodford Reserve bourbon, pear liqueur, salted caramel & simple syrup",
+            "price": "15"
+          },
+          {
+            "name": "Herradura Double Barrel Select Margarita",
+            "description": "Herradura Double Barrel Select Reposado, Grand Marnier, lime & agave",
+            "price": "15"
+          },
+          {
+            "name": "Espresso Martini",
+            "description": "Grey Goose vodka, Della Coffee espresso, coffee liqueur & simple syrup",
+            "price": "15"
+          },
+          {
+            "name": "House Maragarita",
+            "description": "El Jimador Tequila, orange liqueur, lemon and lime juice & agave. Frozen or on the Rocks",
+            "price": "13"
+          }
+        ]
+      },
+      {
+        "id": "classics",
+        "title": "Classics",
+        "items": [
+          {
+            "name": "Old Fashioned",
+            "description": "Maker’s Mark bourbon, Angostura bitters & orange peel",
+            "price": "13"
+          },
+          {
+            "name": "French 75",
+            "description": "Tanqueray gin, lemon, simple syrup & bubbles",
+            "price": "13"
+          },
+          {
+            "name": "White Cosmopolitan",
+            "description": "Texas Tail, St. Germain Elderflower, White Cranberry & lemon",
+            "price": "13"
+          },
+          {
+            "name": "Sangria 1822",
+            "description": "House-made red sangria",
+            "price": "13"
+          }
+        ]
+      },
+      {
+        "id": "bottled-beer",
+        "title": "Bottled Beer",
+        "items": [
+          {
+            "name": "Coors Light",
+            "price": "4.95"
+          },
+          {
+            "name": "Mich Ultra Zero",
+            "price": "4.95"
+          },
+          {
+            "name": "Corona Premier",
+            "price": "5.75"
+          },
+          {
+            "name": "Miller Lite",
+            "price": "4.95"
+          },
+          {
+            "name": "Dos Equis Ambar",
+            "price": "5.75"
+          },
+          {
+            "name": "Shiner",
+            "price": "5.50"
+          },
+          {
+            "name": "Michelob Ultra",
+            "price": "4.95"
+          }
+        ]
+      },
+      {
+        "id": "draft-beer",
+        "title": "Draft Beer",
+        "items": [
+          {
+            "name": "Michelob Ultra",
+            "price": "4.95"
+          },
+          {
+            "name": "Dos XX",
+            "price": "5.95"
+          },
+          {
+            "name": "Saint Arnold Art Car IPA",
+            "price": "5.95"
+          },
+          {
+            "name": "Saint Arnold Lawnmower",
+            "price": "5.95"
+          }
+        ],
+        "subtitle": "Pint"
+      },
+      {
+        "id": "sparkling",
+        "title": "Sparkling",
+        "items": [
+          {
+            "name": "La Marca Prosecco",
+            "price": "9"
+          },
+          {
+            "name": "Moet & Chandon Imperial Brut",
+            "prices": [
+              {
+                "name": "Glass",
+                "price": "17"
+              },
+              {
+                "name": "Bottle",
+                "price": "75"
+              }
+            ]
+          }
+        ],
+        "note_before": "Where two prices are shown, the first is by the glass and the second is by the bottle."
+      },
+      {
+        "id": "white-wine",
+        "title": "White Wine",
+        "items": [
+          {
+            "name": "La Crema Chardonnay Sonoma",
+            "prices": [
+              {
+                "name": "Glass",
+                "price": "14"
+              },
+              {
+                "name": "Bottle",
+                "price": "49"
+              }
+            ]
+          },
+          {
+            "name": "Santa Margherita Pinot Grigio Italy",
+            "prices": [
+              {
+                "name": "Glass",
+                "price": "12"
+              },
+              {
+                "name": "Bottle",
+                "price": "38"
+              }
+            ]
+          },
+          {
+            "name": "Kim Crawford Sauvignon Blanc",
+            "description": "New Zealand",
+            "prices": [
+              {
+                "name": "Glass",
+                "price": "13"
+              },
+              {
+                "name": "Bottle",
+                "price": "46"
+              }
+            ]
+          },
+          {
+            "name": "Whitehaven Sauvignon Blanc",
+            "description": "New Zealand",
+            "prices": [
+              {
+                "name": "Glass",
+                "price": "14"
+              },
+              {
+                "name": "Bottle",
+                "price": "49"
+              }
+            ]
+          },
+          {
+            "name": "Domaine Sautereau Sancerre",
+            "price": "75"
+          }
+        ]
+      },
+      {
+        "id": "red-wine",
+        "title": "Red Wine",
+        "items": [
+          {
+            "name": "The Prisoner Blend Napa",
+            "prices": [
+              {
+                "name": "Glass",
+                "price": "15"
+              },
+              {
+                "name": "Bottle",
+                "price": "55"
+              }
+            ]
+          },
+          {
+            "name": "The Red Schooner Malbec Napa",
+            "prices": [
+              {
+                "name": "Glass",
+                "price": "13"
+              },
+              {
+                "name": "Bottle",
+                "price": "45"
+              }
+            ]
+          },
+          {
+            "name": "Goldeneye Pinot Noir",
+            "description": "Anderson Valley",
+            "prices": [
+              {
+                "name": "Glass",
+                "price": "24"
+              },
+              {
+                "name": "Bottle",
+                "price": "95"
+              }
+            ]
+          },
+          {
+            "name": "Austin Hope Cabernet Sauvignon",
+            "description": "Paso Robles",
+            "prices": [
+              {
+                "name": "Glass",
+                "price": "19"
+              },
+              {
+                "name": "Bottle",
+                "price": "85"
+              }
+            ]
+          },
+          {
+            "name": "Caymus Cabernet Sauvignon Napa",
+            "price": "140"
+          },
+          {
+            "name": "Silver Oak Cabernet Sauvignon",
+            "description": "Alexander Valley",
+            "price": "150"
+          }
+        ]
+      },
+      {
+        "id": "texas-republic",
+        "title": "Texas Republic",
+        "items": [
+          {
+            "name": "“Angelina” Sweet White",
+            "prices": [
+              {
+                "name": "Glass",
+                "price": "14"
+              },
+              {
+                "name": "Bottle",
+                "price": "55"
+              }
+            ]
+          },
+          {
+            "name": "“The Empresario” Sangiovese",
+            "prices": [
+              {
+                "name": "Glass",
+                "price": "15"
+              },
+              {
+                "name": "Bottle",
+                "price": "60"
+              }
+            ]
+          },
+          {
+            "name": "“Come and Take It” Petite Sirah",
+            "prices": [
+              {
+                "name": "Glass",
+                "price": "15"
+              },
+              {
+                "name": "Bottle",
+                "price": "60"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bourbon",
+        "title": "Bourbon & Whiskey",
+        "items": [
+          {
+            "name": "Blanton’s"
+          },
+          {
+            "name": "Garrison Brothers – Small Batch"
+          },
+          {
+            "name": "Buffalo Trace"
+          },
+          {
+            "name": "Jack Daniel’s Black"
+          },
+          {
+            "name": "Charles Goodnight"
+          },
+          {
+            "name": "Maker’s Mark"
+          },
+          {
+            "name": "Crown Royal"
+          },
+          {
+            "name": "Weller"
+          },
+          {
+            "name": "Eagle Rare 10"
+          },
+          {
+            "name": "Woodford Reserve"
+          }
+        ]
+      },
+      {
+        "id": "vodka",
+        "title": "Vodka",
+        "items": [
+          {
+            "name": "Deep Eddy Lemon"
+          },
+          {
+            "name": "Ketel One"
+          },
+          {
+            "name": "Grey Goose"
+          },
+          {
+            "name": "Texas Tail"
+          },
+          {
+            "name": "Grey Goose Vanilla"
+          },
+          {
+            "name": "Tito’s"
+          },
+          {
+            "name": "Goodnight Loving"
+          }
+        ]
+      },
+      {
+        "id": "rum",
+        "title": "Rum",
+        "items": [
+          {
+            "name": "Bacardi"
+          },
+          {
+            "name": "Diplomatico"
+          },
+          {
+            "name": "Blue Chair Key Lime"
+          },
+          {
+            "name": "Kraken"
+          },
+          {
+            "name": "Blue Chair White"
+          },
+          {
+            "name": "Malibu"
+          }
+        ]
+      },
+      {
+        "id": "scotch",
+        "title": "Scotch",
+        "items": [
+          {
+            "name": "Johnny Walker Black"
+          },
+          {
+            "name": "Macallan 12"
+          },
+          {
+            "name": "Macallan 18"
+          }
+        ]
+      },
+      {
+        "id": "gin",
+        "title": "Gin",
+        "items": [
+          {
+            "name": "Hendrick’s"
+          },
+          {
+            "name": "Monkey 47"
+          },
+          {
+            "name": "Tanqueray"
+          }
+        ]
+      },
+      {
+        "id": "tequila",
+        "title": "Tequila",
+        "items": [
+          {
+            "name": "Clase Azul"
+          },
+          {
+            "name": "Don Julio 1942"
+          },
+          {
+            "name": "Don Julio Blanco"
+          },
+          {
+            "name": "Don Julio Reposado"
+          },
+          {
+            "name": "El Jimador Reposado"
+          },
+          {
+            "name": "Herradura Double Barrel – RRC"
+          },
+          {
+            "name": "Herradura Legend"
+          },
+          {
+            "name": "Herradura Silver"
+          },
+          {
+            "name": "Lalo Blanco"
+          },
+          {
+            "name": "Patron Silver"
+          }
+        ]
+      }
+    ]
+  },
   "footnotes": [
     {
       "gf": true,

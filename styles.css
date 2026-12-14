@@ -262,6 +262,19 @@ figcaption {
   object-position: center center;
 }
 .menu-edition { margin: 0.85rem 0 0; color: var(--brass-deep); font-size: 0.95rem; }
+.menu-downloads {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 1.5rem;
+  margin-top: 0.35rem;
+}
+.menu-downloads a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
 .menu-tabs {
   display: flex;
   flex-wrap: wrap;
@@ -298,6 +311,10 @@ figcaption {
   list-style: none;
 }
 .dish-grid h4 {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem 1.25rem;
   margin: 0;
   font-family: var(--serif);
   font-size: 1.22rem;
@@ -305,6 +322,13 @@ figcaption {
   letter-spacing: -0.015em;
   line-height: 1.25;
   text-wrap: balance;
+}
+.dish-name { min-width: 0; }
+.dish-price {
+  flex: 0 0 auto;
+  color: var(--brass-deep);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 .dish-grid p, .menu-note, .menu-footnotes p {
   margin: 0.4rem 0 0;
