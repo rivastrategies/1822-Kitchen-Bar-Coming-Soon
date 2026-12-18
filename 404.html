@@ -14,30 +14,49 @@
   <link rel="manifest" href="/site.webmanifest">
   <style>
     body { margin: 0; background: #f3efe6; color: #241c17; font-family: Georgia, serif; }
-    main { min-height: 100vh; display: grid; place-items: center; padding: 2rem; text-align: center; }
-    section { max-width: 40rem; }
-    img { width: min(18rem, 70vw); height: auto; margin: 0 auto 1.5rem; }
+    .stack { min-height: 100vh; display: grid; align-content: center; justify-items: center; padding: 2rem; text-align: center; }
+    header img { width: min(18rem, 70vw); height: auto; margin: 0 auto 1.5rem; }
+    main { max-width: 40rem; }
     p { line-height: 1.6; }
     a { color: #241c17; text-underline-offset: 3px; }
     .home { display: inline-block; margin-top: .5rem; padding: .85rem 1.1rem; background: #2a211c; color: #f3efe6; font-weight: 500; text-decoration: none; }
+    .skip { position: fixed; z-index: 80; top: .6rem; left: .6rem; padding: .55rem .8rem; background: #fff; color: #241c17; transform: translateY(-160%); }
+    .skip:focus { transform: none; }
+    :focus-visible { outline: 2px solid #7a6140; outline-offset: 3px; }
+    footer { text-align: center; padding: 28px 20px; }
+    .footer-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: .35rem 1rem; margin: 0 0 14px; padding: 0; }
+    .footer-nav a, .footer-nav button { display: inline-flex; align-items: center; min-height: 44px; color: #241c17; font: inherit; background: none; border: 0; padding: 0; text-decoration: underline; text-underline-offset: .25em; cursor: pointer; }
   </style>
 </head>
 <body>
-  <main>
-    <section>
-      <img src="/assets/brand/header-badge-v1.webp" alt="1822 Kitchen & Bar" width="400" height="240">
+  <a class="skip" href="#main">Skip To Main Content</a>
+  <div class="stack">
+    <header>
+      <a href="/" aria-label="1822 Kitchen & Bar Home"><img src="/assets/brand/header-badge-v1.webp" alt="1822 Kitchen & Bar" width="400" height="240"></a>
+    </header>
+    <main id="main" tabindex="-1">
       <p>404</p>
       <h1>This Page Has Not Reached The Table.</h1>
       <p>The address may have changed, or the link may be out of date.</p>
-      <a class="home" href="/">Return To 1822 Kitchen & Bar</a>
-    </section>
-  </main>
-  <footer style="text-align:center;padding:28px 20px;font-family:Georgia,serif">
-    <p style="margin:0 0 14px"><a href="https://kiershcateringevents.com/" target="_blank" rel="noopener noreferrer">Catering &amp; Events</a></p>
+      <a class="home" href="/">Return To 1822 Kitchen &amp; Bar</a>
+    </main>
+  </div>
+  <footer>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="https://kiershcateringevents.com/" target="_blank" rel="noopener noreferrer">Catering &amp; Events</a>
+      <a href="/privacy-policy/">Privacy Policy</a>
+      <a href="/terms/">Terms Of Service</a>
+      <a href="/accessibility/">Accessibility Statement</a>
+      <button type="button" class="cookie-settings" data-cookie-settings>Cookie Settings</button>
+    </nav>
     <a href="https://rivastrategies.com" target="_blank" rel="nofollow noopener noreferrer" style="display:inline-flex;align-items:center;justify-content:center;gap:12px;max-width:100%;color:#5c534b;font-family:'Segoe UI',sans-serif;font-size:13px;letter-spacing:.03em;text-decoration:none">
       Built By Riva Strategies
       <img src="/assets/brand/riva-strategies-logo.png" alt="Riva Strategies" width="380" height="140" style="width:94px;height:auto">
     </a>
   </footer>
+  <script defer src="/site-config.js"></script>
+  <script defer src="/site.js"></script>
+  <script defer src="/consent.js"></script>
+  <script defer src="/analytics-events.js"></script>
 </body>
 </html>

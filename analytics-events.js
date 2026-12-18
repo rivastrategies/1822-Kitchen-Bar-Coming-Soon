@@ -11,12 +11,9 @@
     };
     if (params && typeof params.provider === 'string') clean.provider = params.provider.slice(0, 80);
 
-    if (typeof window.gtag === 'function') {
-      window.gtag('event', name, clean);
-    } else {
-      window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push(Object.assign({ event: name }, clean));
-    }
+    if (!window.siteConsent || window.siteConsent.analyticsAllowed() !== true) return;
+    if (typeof window.gtag !== 'function') return;
+    window.gtag('event', name, clean);
   }
 
   document.addEventListener('click', function (event) {
@@ -38,22 +35,4 @@
   });
 
   window.rrAnalytics = { trackEvent: trackEvent };
-})();
-
-/* Metricool website analytics */
-(function () {
-  'use strict';
-  if (!(window.location.hostname === "1822kitchenandbar.com" || window.location.hostname === "www.1822kitchenandbar.com")) return;
-  var path = window.location.pathname.toLowerCase().replace(/\/+$/, '');
-  var hash = "2213203f465213e544535423ce13dca7";
-
-  if (!hash || window.__rivaMetricoolLoaded) return;
-  window.__rivaMetricoolLoaded = true;
-  var script = document.createElement('script');
-  script.src = 'https://tracker.metricool.com/resources/be.js';
-  script.async = true;
-  script.onload = function () {
-    if (window.beTracker) window.beTracker.t({ hash: hash });
-  };
-  document.head.appendChild(script);
 })();
