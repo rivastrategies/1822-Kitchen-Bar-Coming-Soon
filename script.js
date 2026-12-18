@@ -37,6 +37,24 @@
     });
   }
 
+  document.querySelectorAll('[data-load-map]').forEach(function (button) {
+    button.addEventListener('click', function () {
+      var holder = button.closest('[data-map-placeholder]');
+      if (!holder || holder.querySelector('iframe')) return;
+      var frame = document.createElement('iframe');
+      frame.title = 'Map To 1822 Kitchen & Bar At 14008 Memorial Drive, Suite F, Houston, TX 77079';
+      frame.src = 'https://www.google.com/maps?q=1822+Kitchen+%26+Bar,+14008+Memorial+Dr+Suite+F,+Houston,+TX+77079&output=embed';
+      frame.width = '600';
+      frame.height = '450';
+      frame.loading = 'lazy';
+      frame.referrerPolicy = 'no-referrer-when-downgrade';
+      frame.setAttribute('allowfullscreen', '');
+      holder.replaceChildren(frame);
+      frame.setAttribute('tabindex', '0');
+      frame.focus();
+    });
+  });
+
   const menuRoot = document.querySelector('[data-menu-root]');
   if (!menuRoot) return;
 
