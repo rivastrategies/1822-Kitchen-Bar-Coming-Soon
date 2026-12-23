@@ -75,7 +75,10 @@
         }
       ],
       "areaServed": ["Wilchester", "Memorial", "Memorial & Kirkwood", "Houston, TX 77079"],
-      "hasMenu": { "@id": "https://1822kitchenandbar.com/#dinemenu" },
+      "hasMenu": [
+        { "@id": "https://1822kitchenandbar.com/#dinemenu" },
+        { "@id": "https://1822kitchenandbar.com/#barmenu" }
+      ],
       "hasMap": "https://maps.google.com/?cid=8378227119734815829",
       "sameAs": ["https://www.facebook.com/people/1822-Kitchen-Bar/61570801831789/"],
       "parentOrganization": {
@@ -90,7 +93,7 @@
   "@context": "https://schema.org",
   "@type": "Menu",
   "@id": "https://1822kitchenandbar.com/#dinemenu",
-  "name": "1822 Kitchen & Bar Menu",
+  "name": "Food Menu",
   "url": "https://1822kitchenandbar.com/#menu",
   "hasMenuSection": [
     {
@@ -100,34 +103,64 @@
         {
           "@type": "MenuItem",
           "name": "Fried Zucchini",
-          "description": "Horseradish aioli"
+          "description": "Horseradish aioli",
+          "offers": {
+            "@type": "Offer",
+            "price": "11.95",
+            "priceCurrency": "USD"
+          }
         },
         {
           "@type": "MenuItem",
           "name": "Blistered Shishito Peppers",
           "description": "Wasabi soy aioli",
-          "suitableForDiet": "https://schema.org/GlutenFreeDiet"
+          "suitableForDiet": "https://schema.org/GlutenFreeDiet",
+          "offers": {
+            "@type": "Offer",
+            "price": "11.95",
+            "priceCurrency": "USD"
+          }
         },
         {
           "@type": "MenuItem",
           "name": "Shrimp Brochette",
           "description": "Jumbo Gulf shrimp, pepper jack cheese & jalapeño, wrapped in bacon. Cajun remoulade for dipping (5pc)",
-          "suitableForDiet": "https://schema.org/GlutenFreeDiet"
+          "suitableForDiet": "https://schema.org/GlutenFreeDiet",
+          "offers": {
+            "@type": "Offer",
+            "price": "14.95",
+            "priceCurrency": "USD"
+          }
         },
         {
           "@type": "MenuItem",
           "name": "Shrimp & Crawfish Fondue",
-          "description": "Gulf shrimp, Louisiana crawfish, garlic bread"
+          "description": "Gulf shrimp, Louisiana crawfish, garlic bread",
+          "offers": {
+            "@type": "Offer",
+            "price": "19.95",
+            "priceCurrency": "USD"
+          }
         },
         {
           "@type": "MenuItem",
           "name": "Spinach & Artichoke Dip",
-          "description": "Served with fresh tortilla chips"
+          "description": "Served with fresh tortilla chips",
+          "offers": {
+            "@type": "Offer",
+            "price": "14.95",
+            "priceCurrency": "USD"
+          }
         },
         {
           "@type": "MenuItem",
           "name": "Wings",
-          "description": "6pc Texas-sized chicken wings. Buffalo or Garlic Parmesan. Ranch or bleu cheese"
+          "description": "6pc Texas-sized chicken wings. Buffalo or Garlic Parmesan. Ranch or bleu cheese",
+          "offers": {
+            "@type": "Offer",
+            "price": "11.95",
+            "priceCurrency": "USD"
+          }
         }
       ]
     },
@@ -138,43 +171,126 @@
         {
           "@type": "MenuItem",
           "name": "Chicken & Sausage Gumbo",
-          "description": "White rice & garlic bread"
+          "description": "White rice & garlic bread",
+          "offers": {
+            "@type": "Offer",
+            "price": "13.95",
+            "priceCurrency": "USD"
+          }
         },
         {
           "@type": "MenuItem",
           "name": "Tortilla Soup",
           "description": "Classic tortilla soup with fresh carrots, zucchini, yellow squash, tomatoes, shredded chicken, jack cheese & diced avocado topped with crispy tortilla strips",
-          "suitableForDiet": "https://schema.org/GlutenFreeDiet"
+          "suitableForDiet": "https://schema.org/GlutenFreeDiet",
+          "offers": {
+            "@type": "Offer",
+            "price": "13.95",
+            "priceCurrency": "USD"
+          }
         },
         {
           "@type": "MenuItem",
           "name": "Soup & Salad",
-          "description": "Your choice of tortilla soup or chicken & sausage gumbo with a house salad"
+          "description": "Your choice of tortilla soup or chicken & sausage gumbo with a house salad",
+          "offers": {
+            "@type": "Offer",
+            "price": "16.95",
+            "priceCurrency": "USD"
+          }
         },
         {
           "@type": "MenuItem",
           "name": "House Salad",
-          "description": "Fresh iceberg & green leaf lettuce, tomatoes, red onions, carrots, grated cheddar & homemade croutons"
+          "description": "Fresh iceberg & green leaf lettuce, tomatoes, red onions, carrots, grated cheddar & homemade croutons",
+          "offers": {
+            "@type": "Offer",
+            "price": "6.95",
+            "priceCurrency": "USD"
+          }
         },
         {
           "@type": "MenuItem",
           "name": "Classic Caesar Salad",
-          "description": "Romaine, croutons, parmesan cheese, tossed in homemade Caesar dressing"
+          "description": "Romaine, croutons, parmesan cheese, tossed in homemade Caesar dressing",
+          "offers": {
+            "@type": "Offer",
+            "price": "7.95",
+            "priceCurrency": "USD"
+          }
         },
         {
           "@type": "MenuItem",
           "name": "Cobb Salad",
-          "description": "Green leaf & iceberg mix, bleu cheese, egg, avocado, cherry tomatoes, red onion, bacon & homemade croutons Grilled or crispy chicken · Grilled shrimp"
+          "description": "Green leaf & iceberg mix, bleu cheese, egg, avocado, cherry tomatoes, red onion, bacon & homemade croutons",
+          "offers": [
+            {
+              "@type": "Offer",
+              "price": "14.95",
+              "priceCurrency": "USD"
+            },
+            {
+              "@type": "Offer",
+              "price": "+5",
+              "priceCurrency": "USD",
+              "name": "grilled or crispy chicken"
+            },
+            {
+              "@type": "Offer",
+              "price": "+7",
+              "priceCurrency": "USD",
+              "name": "grilled shrimp"
+            }
+          ]
         },
         {
           "@type": "MenuItem",
           "name": "Seafood Salad",
-          "description": "Spring mix, red onion, purple cabbage, radish, mango, avocado, cherry tomatoes, feta cheese & strawberries Ahi Tuna · Atlantic Salmon · Gulf Shrimp"
+          "description": "Spring mix, red onion, purple cabbage, radish, mango, avocado, cherry tomatoes, feta cheese & strawberries",
+          "offers": [
+            {
+              "@type": "Offer",
+              "price": "19.95",
+              "priceCurrency": "USD",
+              "name": "Ahi Tuna"
+            },
+            {
+              "@type": "Offer",
+              "price": "21.95",
+              "priceCurrency": "USD",
+              "name": "Atlantic Salmon"
+            },
+            {
+              "@type": "Offer",
+              "price": "18.95",
+              "priceCurrency": "USD",
+              "name": "Gulf Shrimp"
+            }
+          ]
         },
         {
           "@type": "MenuItem",
           "name": "Chicken Caesar Salad",
-          "description": "Romaine lettuce, croutons, parmesan cheese, tossed in homemade Caesar dressing & topped with grilled chicken Add Avocado · Add Bacon"
+          "description": "Romaine lettuce, croutons, parmesan cheese, tossed in homemade Caesar dressing & topped with grilled chicken",
+          "offers": [
+            {
+              "@type": "Offer",
+              "price": "17.95",
+              "priceCurrency": "USD"
+            },
+            {
+              "@type": "Offer",
+              "price": "2",
+              "priceCurrency": "USD",
+              "name": "Add Avocado"
+            },
+            {
+              "@type": "Offer",
+              "price": "2",
+              "priceCurrency": "USD",
+              "name": "Add Bacon"
+            }
+          ]
         }
       ]
     },
@@ -185,35 +301,110 @@
         {
           "@type": "MenuItem",
           "name": "Double Smash Cheeseburger",
-          "description": "Double meat, ½ Lb smash burger, choice of cheese, lettuce, tomato, pickles, red onion, mayo, mustard, brioche bun"
+          "description": "Double meat, ½ Lb smash burger, choice of cheese, lettuce, tomato, pickles, red onion, mayo, mustard, brioche bun",
+          "offers": {
+            "@type": "Offer",
+            "price": "15.95",
+            "priceCurrency": "USD"
+          }
         },
         {
           "@type": "MenuItem",
           "name": "1822 Burger",
-          "description": "Double meat, ½ Lb smash burger, pepper jack cheese, grilled onions, mushrooms, jalapeños, chipotle mayo, brioche bun"
+          "description": "Double meat, ½ Lb smash burger, pepper jack cheese, grilled onions, mushrooms, jalapeños, chipotle mayo, brioche bun",
+          "offers": {
+            "@type": "Offer",
+            "price": "17.95",
+            "priceCurrency": "USD"
+          }
         },
         {
           "@type": "MenuItem",
           "name": "Old 300 Chicken Sandwich",
-          "description": "Cilantro lime grilled chicken breast, pepper jack cheese, bacon, avocado, lettuce, tomato, chipotle mayo, brioche bun"
+          "description": "Cilantro lime grilled chicken breast, pepper jack cheese, bacon, avocado, lettuce, tomato, chipotle mayo, brioche bun",
+          "offers": {
+            "@type": "Offer",
+            "price": "17.95",
+            "priceCurrency": "USD"
+          }
         },
         {
           "@type": "MenuItem",
           "name": "Grilled Chicken Sandwich",
-          "description": "Grilled chicken breast, choice of cheese, lettuce, tomato, red onions, pickles, mayo, mustard, brioche bun"
+          "description": "Grilled chicken breast, choice of cheese, lettuce, tomato, red onions, pickles, mayo, mustard, brioche bun",
+          "offers": {
+            "@type": "Offer",
+            "price": "15.95",
+            "priceCurrency": "USD"
+          }
         },
         {
           "@type": "MenuItem",
           "name": "Jumbo Shrimp Po-Boy",
-          "description": "Fried jumbo Gulf shrimp on garlic toasted French bread with arugula, tomato, red onion & Cajun remoulade sauce"
+          "description": "Fried jumbo Gulf shrimp on garlic toasted French bread with arugula, tomato, red onion & Cajun remoulade sauce",
+          "offers": {
+            "@type": "Offer",
+            "price": "17.95",
+            "priceCurrency": "USD"
+          }
         },
         {
           "@type": "MenuItem",
           "name": "Ribeye Steak Sandwich",
-          "description": "Thinly sliced grilled ribeye, sautéed mushrooms & onions, provolone cheese, horseradish aioli, arugula, French bread"
+          "description": "Thinly sliced grilled ribeye, sautéed mushrooms & onions, provolone cheese, horseradish aioli, arugula, French bread",
+          "offers": {
+            "@type": "Offer",
+            "price": "21.95",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Bacon",
+          "offers": {
+            "@type": "Offer",
+            "price": "2",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Mushrooms",
+          "offers": {
+            "@type": "Offer",
+            "price": "1",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Grilled Onions",
+          "offers": {
+            "@type": "Offer",
+            "price": "1",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Avocado",
+          "offers": {
+            "@type": "Offer",
+            "price": "2",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Cheese (Cheddar, American, Provolone, Pepper Jack)",
+          "offers": {
+            "@type": "Offer",
+            "price": "1",
+            "priceCurrency": "USD"
+          }
         }
       ],
-      "description": "Served With French Fries"
+      "description": "Served with French fries"
     },
     {
       "@type": "MenuSection",
@@ -222,79 +413,210 @@
         {
           "@type": "MenuItem",
           "name": "Fried Chicken Tenders",
-          "description": "Crispy tenders, homemade cream gravy & French fries"
+          "description": "Crispy tenders, homemade cream gravy & French fries",
+          "offers": {
+            "@type": "Offer",
+            "price": "16.95",
+            "priceCurrency": "USD"
+          }
         },
         {
           "@type": "MenuItem",
           "name": "Pepper Jack Chicken",
           "description": "Charbroiled chicken breast, topped with sautéed onions, mushrooms, jalapeños & pepper jack cheese. Served with green beans & mashed potatoes",
-          "suitableForDiet": "https://schema.org/GlutenFreeDiet"
+          "suitableForDiet": "https://schema.org/GlutenFreeDiet",
+          "offers": [
+            {
+              "@type": "Offer",
+              "price": "18.95",
+              "priceCurrency": "USD"
+            },
+            {
+              "@type": "Offer",
+              "price": "16.95",
+              "priceCurrency": "USD",
+              "name": "Naked – no toppings"
+            }
+          ]
         },
         {
           "@type": "MenuItem",
           "name": "Chicken Fettuccine Alfredo",
-          "description": "Grilled or blackened. Served with garlic bread Sub Blackened Shrimp"
+          "description": "Grilled or blackened. Served with garlic bread",
+          "offers": [
+            {
+              "@type": "Offer",
+              "price": "19.95",
+              "priceCurrency": "USD"
+            },
+            {
+              "@type": "Offer",
+              "price": "+4",
+              "priceCurrency": "USD",
+              "name": "Sub Blackened Shrimp"
+            }
+          ]
         },
         {
           "@type": "MenuItem",
           "name": "Jumbo Gulf Fried Shrimp",
-          "description": "8 jumbo shrimp hand battered & fried to a golden brown. Served with French fries"
+          "description": "8 jumbo shrimp hand battered & fried to a golden brown. Served with French fries",
+          "offers": {
+            "@type": "Offer",
+            "price": "21.95",
+            "priceCurrency": "USD"
+          }
         },
         {
           "@type": "MenuItem",
-          "name": "Blackened Texas Redfish",
+          "name": "Blackened Texas Redfish *",
           "description": "Blackened redfish with Cajun dirty rice & green beans",
-          "suitableForDiet": "https://schema.org/GlutenFreeDiet"
+          "suitableForDiet": "https://schema.org/GlutenFreeDiet",
+          "offers": {
+            "@type": "Offer",
+            "price": "24.95",
+            "priceCurrency": "USD"
+          }
         },
         {
           "@type": "MenuItem",
           "name": "French Onion Meatloaf",
-          "description": "Topped with brown onion gravy & Gruyere cheese. Served with mashed potatoes & green beans"
+          "description": "Topped with brown onion gravy & Gruyere cheese. Served with mashed potatoes & green beans",
+          "offers": {
+            "@type": "Offer",
+            "price": "19.95",
+            "priceCurrency": "USD"
+          }
         },
         {
           "@type": "MenuItem",
-          "name": "Black Angus Ribeye 14oz",
+          "name": "Black Angus Ribeye 14oz *",
           "description": "Au gratin potatoes & green beans",
-          "suitableForDiet": "https://schema.org/GlutenFreeDiet"
+          "suitableForDiet": "https://schema.org/GlutenFreeDiet",
+          "offers": {
+            "@type": "Offer",
+            "price": "36.95",
+            "priceCurrency": "USD"
+          }
         },
         {
           "@type": "MenuItem",
-          "name": "Steak 1822",
-          "description": "Tender outside skirt steak topped with sautéed mushrooms & our signature cracked peppercorn cream sauce. Served with mashed potatoes & green beans"
+          "name": "Steak 1822 *",
+          "description": "Tender outside skirt steak topped with sautéed mushrooms & our signature cracked peppercorn cream sauce. Served with mashed potatoes & green beans",
+          "offers": {
+            "@type": "Offer",
+            "price": "29.95",
+            "priceCurrency": "USD"
+          }
         },
         {
           "@type": "MenuItem",
-          "name": "Shrimp Brochette",
+          "name": "Shrimp Brochette *",
           "description": "Bacon wrapped Gulf shrimp, jalapeño & pepper jack cheese. Dirty rice & green beans (5pc)",
-          "suitableForDiet": "https://schema.org/GlutenFreeDiet"
+          "suitableForDiet": "https://schema.org/GlutenFreeDiet",
+          "offers": {
+            "@type": "Offer",
+            "price": "22.95",
+            "priceCurrency": "USD"
+          }
         },
         {
           "@type": "MenuItem",
           "name": "Blackened Gulf Shrimp",
           "description": "8 fresh jumbo Gulf shrimp, blackened & served with Cajun dirty rice & green beans",
-          "suitableForDiet": "https://schema.org/GlutenFreeDiet"
+          "suitableForDiet": "https://schema.org/GlutenFreeDiet",
+          "offers": {
+            "@type": "Offer",
+            "price": "21.95",
+            "priceCurrency": "USD"
+          }
         },
         {
           "@type": "MenuItem",
-          "name": "Atlantic Salmon",
+          "name": "Atlantic Salmon *",
           "description": "Blackened & served with Cajun dirty rice & green beans",
-          "suitableForDiet": "https://schema.org/GlutenFreeDiet"
+          "suitableForDiet": "https://schema.org/GlutenFreeDiet",
+          "offers": {
+            "@type": "Offer",
+            "price": "25.95",
+            "priceCurrency": "USD"
+          }
         },
         {
           "@type": "MenuItem",
           "name": "Chicken Fried Steak",
-          "description": "Mashed potatoes, green beans & homemade cream gravy"
+          "description": "Mashed potatoes, green beans & homemade cream gravy",
+          "offers": {
+            "@type": "Offer",
+            "price": "21.95",
+            "priceCurrency": "USD"
+          }
         },
         {
           "@type": "MenuItem",
           "name": "Chicken Fried Chicken",
-          "description": "Mashed potatoes, green beans & homemade cream gravy"
+          "description": "Mashed potatoes, green beans & homemade cream gravy",
+          "offers": {
+            "@type": "Offer",
+            "price": "18.95",
+            "priceCurrency": "USD"
+          }
         },
         {
           "@type": "MenuItem",
           "name": "Cilantro Lime Chicken",
           "description": "Cilantro lime marinade, tender grilled chicken breast, mashed potatoes & sautéed vegetables",
-          "suitableForDiet": "https://schema.org/GlutenFreeDiet"
+          "suitableForDiet": "https://schema.org/GlutenFreeDiet",
+          "offers": {
+            "@type": "Offer",
+            "price": "19.95",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Sautéed Mushrooms",
+          "offers": {
+            "@type": "Offer",
+            "price": "2",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Grilled Onions",
+          "offers": {
+            "@type": "Offer",
+            "price": "2",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Mushrooms & Onions",
+          "offers": {
+            "@type": "Offer",
+            "price": "3",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Cracked Peppercorn Cream Sauce",
+          "offers": {
+            "@type": "Offer",
+            "price": "3",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Fried Or Blackened Shrimp (4)",
+          "offers": {
+            "@type": "Offer",
+            "price": "8",
+            "priceCurrency": "USD"
+          }
         }
       ],
       "description": "Add a House Salad for 4.95"
@@ -342,10 +664,15 @@
         },
         {
           "@type": "MenuItem",
-          "name": "Hand Battered Onion Rings"
+          "name": "Hand Battered Onion Rings",
+          "offers": {
+            "@type": "Offer",
+            "price": "+1",
+            "priceCurrency": "USD"
+          }
         }
       ],
-      "description": "Made Fresh Daily"
+      "description": "made fresh daily"
     },
     {
       "@type": "MenuSection",
@@ -354,45 +681,828 @@
         {
           "@type": "MenuItem",
           "name": "Cheesecake",
-          "description": "Topped with strawberry sauce"
+          "description": "Topped with strawberry sauce",
+          "offers": {
+            "@type": "Offer",
+            "price": "8.95",
+            "priceCurrency": "USD"
+          }
         },
         {
           "@type": "MenuItem",
           "name": "Pecan Cobbler",
-          "description": "Vanilla ice cream"
+          "description": "Vanilla ice cream",
+          "offers": {
+            "@type": "Offer",
+            "price": "8.95",
+            "priceCurrency": "USD"
+          }
         }
       ]
     },
     {
       "@type": "MenuSection",
-      "name": "Kid's Menu",
+      "name": "Kid’s Menu",
       "hasMenuItem": [
         {
           "@type": "MenuItem",
-          "name": "Hamburger"
+          "name": "Hamburger",
+          "offers": {
+            "@type": "Offer",
+            "price": "8.95",
+            "priceCurrency": "USD"
+          }
         },
         {
           "@type": "MenuItem",
-          "name": "Corn Dog Bites"
+          "name": "Corn Dog Bites",
+          "offers": {
+            "@type": "Offer",
+            "price": "7.95",
+            "priceCurrency": "USD"
+          }
         },
         {
           "@type": "MenuItem",
-          "name": "Chicken Tenders"
+          "name": "Chicken Tenders",
+          "offers": {
+            "@type": "Offer",
+            "price": "8.95",
+            "priceCurrency": "USD"
+          }
         },
         {
           "@type": "MenuItem",
-          "name": "Mac & Cheese"
+          "name": "Mac & Cheese",
+          "offers": {
+            "@type": "Offer",
+            "price": "7.95",
+            "priceCurrency": "USD"
+          }
         },
         {
           "@type": "MenuItem",
-          "name": "Grilled Cheese"
+          "name": "Grilled Cheese",
+          "offers": {
+            "@type": "Offer",
+            "price": "7.95",
+            "priceCurrency": "USD"
+          }
         },
         {
           "@type": "MenuItem",
-          "name": "Chicken Alfredo"
+          "name": "Chicken Alfredo",
+          "offers": {
+            "@type": "Offer",
+            "price": "8.95",
+            "priceCurrency": "USD"
+          }
         }
       ],
-      "description": "Includes Your Choice Of One Side & A Kid's Drink"
+      "description": "Includes your choice of one side & a kid’s drink"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Menu",
+  "@id": "https://1822kitchenandbar.com/#barmenu",
+  "name": "Bar Menu",
+  "url": "https://1822kitchenandbar.com/#bar-menu",
+  "hasMenuSection": [
+    {
+      "@type": "MenuSection",
+      "name": "Happy Hour",
+      "hasMenuItem": [
+        {
+          "@type": "MenuItem",
+          "name": "$1 off All Draft Beer"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "$2 off All House Wine by the Glass"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "$1 off Tito’s"
+        }
+      ],
+      "description": "Monday – Friday 3pm – 6pm. Drinks"
+    },
+    {
+      "@type": "MenuSection",
+      "name": "Cocktails",
+      "hasMenuItem": [
+        {
+          "@type": "MenuItem",
+          "name": "Smoked Brown Sugar Old Fashioned",
+          "description": "Garrison Brothers bourbon, brown sugar, aromatic bitters & smoked with hickory",
+          "offers": {
+            "@type": "Offer",
+            "price": "15",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Dragon Fruit Cosmopolitan",
+          "description": "Ketel One vodka, Cointreau, cranberry, lime & dragon fruit purée",
+          "offers": {
+            "@type": "Offer",
+            "price": "14",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Smoked Cinnamon Maple Manhattan",
+          "description": "Woodford Reserve bourbon, sweet vermouth & aromatic bitters",
+          "offers": {
+            "@type": "Offer",
+            "price": "14",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Strawberry Mint Lemonade",
+          "description": "Tito’s vodka, strawberry, fresh lemon, mint & lemonade",
+          "offers": {
+            "@type": "Offer",
+            "price": "13",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Gold Rush",
+          "description": "Buffalo Trace bourbon, hot honey syrup & fresh lemon juice",
+          "offers": {
+            "@type": "Offer",
+            "price": "14",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Spicy Blackberry Margarita",
+          "description": "Lalo tequila, blackberry, lime, agave & fire bitters",
+          "offers": {
+            "@type": "Offer",
+            "price": "14",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Kentucky Bourbon Pear Mule",
+          "description": "Woodford Reserve bourbon, pear liqueur, salted caramel & simple syrup",
+          "offers": {
+            "@type": "Offer",
+            "price": "15",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Herradura Double Barrel Select Margarita",
+          "description": "Herradura Double Barrel Select Reposado, Grand Marnier, lime & agave",
+          "offers": {
+            "@type": "Offer",
+            "price": "15",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Espresso Martini",
+          "description": "Grey Goose vodka, Della Coffee espresso, coffee liqueur & simple syrup",
+          "offers": {
+            "@type": "Offer",
+            "price": "15",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "House Margarita",
+          "description": "El Jimador Tequila, orange liqueur, lemon and lime juice & agave. Frozen or on the Rocks",
+          "offers": {
+            "@type": "Offer",
+            "price": "13",
+            "priceCurrency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "MenuSection",
+      "name": "Classics",
+      "hasMenuItem": [
+        {
+          "@type": "MenuItem",
+          "name": "Old Fashioned",
+          "description": "Maker’s Mark bourbon, Angostura bitters & orange peel",
+          "offers": {
+            "@type": "Offer",
+            "price": "13",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "French 75",
+          "description": "Tanqueray gin, lemon, simple syrup & bubbles",
+          "offers": {
+            "@type": "Offer",
+            "price": "13",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "White Cosmopolitan",
+          "description": "Texas Tail, St. Germain Elderflower, White Cranberry & lemon",
+          "offers": {
+            "@type": "Offer",
+            "price": "13",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Sangria 1822",
+          "description": "House-made red sangria",
+          "offers": {
+            "@type": "Offer",
+            "price": "13",
+            "priceCurrency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "MenuSection",
+      "name": "Bottled Beer",
+      "hasMenuItem": [
+        {
+          "@type": "MenuItem",
+          "name": "Coors Light",
+          "offers": {
+            "@type": "Offer",
+            "price": "4.95",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Mich Ultra Zero",
+          "offers": {
+            "@type": "Offer",
+            "price": "4.95",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Corona Premier",
+          "offers": {
+            "@type": "Offer",
+            "price": "5.75",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Miller Lite",
+          "offers": {
+            "@type": "Offer",
+            "price": "4.95",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Dos Equis Ambar",
+          "offers": {
+            "@type": "Offer",
+            "price": "5.75",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Shiner",
+          "offers": {
+            "@type": "Offer",
+            "price": "5.50",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Michelob Ultra",
+          "offers": {
+            "@type": "Offer",
+            "price": "4.95",
+            "priceCurrency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "MenuSection",
+      "name": "Draft Beer",
+      "hasMenuItem": [
+        {
+          "@type": "MenuItem",
+          "name": "Michelob Ultra",
+          "offers": {
+            "@type": "Offer",
+            "price": "4.95",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Dos XX",
+          "offers": {
+            "@type": "Offer",
+            "price": "5.95",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Saint Arnold Art Car IPA",
+          "offers": {
+            "@type": "Offer",
+            "price": "5.95",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Saint Arnold Lawnmower",
+          "offers": {
+            "@type": "Offer",
+            "price": "5.95",
+            "priceCurrency": "USD"
+          }
+        }
+      ],
+      "description": "Pint"
+    },
+    {
+      "@type": "MenuSection",
+      "name": "Sparkling",
+      "hasMenuItem": [
+        {
+          "@type": "MenuItem",
+          "name": "La Marca Prosecco",
+          "offers": {
+            "@type": "Offer",
+            "price": "9",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Moet & Chandon Imperial Brut",
+          "offers": [
+            {
+              "@type": "Offer",
+              "price": "17",
+              "priceCurrency": "USD"
+            },
+            {
+              "@type": "Offer",
+              "price": "75",
+              "priceCurrency": "USD"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@type": "MenuSection",
+      "name": "White Wine",
+      "hasMenuItem": [
+        {
+          "@type": "MenuItem",
+          "name": "La Crema Chardonnay Sonoma",
+          "offers": [
+            {
+              "@type": "Offer",
+              "price": "14",
+              "priceCurrency": "USD"
+            },
+            {
+              "@type": "Offer",
+              "price": "49",
+              "priceCurrency": "USD"
+            }
+          ]
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Santa Margherita Pinot Grigio Italy",
+          "offers": [
+            {
+              "@type": "Offer",
+              "price": "12",
+              "priceCurrency": "USD"
+            },
+            {
+              "@type": "Offer",
+              "price": "38",
+              "priceCurrency": "USD"
+            }
+          ]
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Kim Crawford Sauvignon Blanc",
+          "description": "New Zealand",
+          "offers": [
+            {
+              "@type": "Offer",
+              "price": "13",
+              "priceCurrency": "USD"
+            },
+            {
+              "@type": "Offer",
+              "price": "46",
+              "priceCurrency": "USD"
+            }
+          ]
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Whitehaven Sauvignon Blanc",
+          "description": "New Zealand",
+          "offers": [
+            {
+              "@type": "Offer",
+              "price": "14",
+              "priceCurrency": "USD"
+            },
+            {
+              "@type": "Offer",
+              "price": "49",
+              "priceCurrency": "USD"
+            }
+          ]
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Domaine Sautereau Sancerre",
+          "offers": {
+            "@type": "Offer",
+            "price": "75",
+            "priceCurrency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "MenuSection",
+      "name": "Red Wine",
+      "hasMenuItem": [
+        {
+          "@type": "MenuItem",
+          "name": "The Prisoner Blend Napa",
+          "offers": [
+            {
+              "@type": "Offer",
+              "price": "15",
+              "priceCurrency": "USD"
+            },
+            {
+              "@type": "Offer",
+              "price": "55",
+              "priceCurrency": "USD"
+            }
+          ]
+        },
+        {
+          "@type": "MenuItem",
+          "name": "The Red Schooner Malbec Napa",
+          "offers": [
+            {
+              "@type": "Offer",
+              "price": "13",
+              "priceCurrency": "USD"
+            },
+            {
+              "@type": "Offer",
+              "price": "45",
+              "priceCurrency": "USD"
+            }
+          ]
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Goldeneye Pinot Noir",
+          "description": "Anderson Valley",
+          "offers": [
+            {
+              "@type": "Offer",
+              "price": "24",
+              "priceCurrency": "USD"
+            },
+            {
+              "@type": "Offer",
+              "price": "95",
+              "priceCurrency": "USD"
+            }
+          ]
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Austin Hope Cabernet Sauvignon",
+          "description": "Paso Robles",
+          "offers": [
+            {
+              "@type": "Offer",
+              "price": "19",
+              "priceCurrency": "USD"
+            },
+            {
+              "@type": "Offer",
+              "price": "85",
+              "priceCurrency": "USD"
+            }
+          ]
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Caymus Cabernet Sauvignon Napa",
+          "offers": {
+            "@type": "Offer",
+            "price": "140",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Silver Oak Cabernet Sauvignon",
+          "description": "Alexander Valley",
+          "offers": {
+            "@type": "Offer",
+            "price": "150",
+            "priceCurrency": "USD"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "MenuSection",
+      "name": "Texas Republic",
+      "hasMenuItem": [
+        {
+          "@type": "MenuItem",
+          "name": "“Angelina” Sweet White",
+          "offers": [
+            {
+              "@type": "Offer",
+              "price": "14",
+              "priceCurrency": "USD"
+            },
+            {
+              "@type": "Offer",
+              "price": "55",
+              "priceCurrency": "USD"
+            }
+          ]
+        },
+        {
+          "@type": "MenuItem",
+          "name": "“The Empresario” Sangiovese",
+          "offers": [
+            {
+              "@type": "Offer",
+              "price": "15",
+              "priceCurrency": "USD"
+            },
+            {
+              "@type": "Offer",
+              "price": "60",
+              "priceCurrency": "USD"
+            }
+          ]
+        },
+        {
+          "@type": "MenuItem",
+          "name": "“Come and Take It” Petite Sirah",
+          "offers": [
+            {
+              "@type": "Offer",
+              "price": "15",
+              "priceCurrency": "USD"
+            },
+            {
+              "@type": "Offer",
+              "price": "60",
+              "priceCurrency": "USD"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@type": "MenuSection",
+      "name": "Bourbon & Whiskey",
+      "hasMenuItem": [
+        {
+          "@type": "MenuItem",
+          "name": "Blanton’s"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Garrison Brothers – Small Batch"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Buffalo Trace"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Jack Daniel’s Black"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Charles Goodnight"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Maker’s Mark"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Crown Royal"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Weller"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Eagle Rare 10"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Woodford Reserve"
+        }
+      ]
+    },
+    {
+      "@type": "MenuSection",
+      "name": "Vodka",
+      "hasMenuItem": [
+        {
+          "@type": "MenuItem",
+          "name": "Deep Eddy Lemon"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Ketel One"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Grey Goose"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Texas Tail"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Grey Goose Vanilla"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Tito’s"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Goodnight Loving"
+        }
+      ]
+    },
+    {
+      "@type": "MenuSection",
+      "name": "Rum",
+      "hasMenuItem": [
+        {
+          "@type": "MenuItem",
+          "name": "Bacardi"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Diplomatico"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Blue Chair Key Lime"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Kraken"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Blue Chair White"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Malibu"
+        }
+      ]
+    },
+    {
+      "@type": "MenuSection",
+      "name": "Scotch",
+      "hasMenuItem": [
+        {
+          "@type": "MenuItem",
+          "name": "Johnnie Walker Black"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Macallan 12"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Macallan 18"
+        }
+      ]
+    },
+    {
+      "@type": "MenuSection",
+      "name": "Gin",
+      "hasMenuItem": [
+        {
+          "@type": "MenuItem",
+          "name": "Hendrick’s"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Monkey 47"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Tanqueray"
+        }
+      ]
+    },
+    {
+      "@type": "MenuSection",
+      "name": "Tequila",
+      "hasMenuItem": [
+        {
+          "@type": "MenuItem",
+          "name": "Clase Azul"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Don Julio 1942"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Don Julio Blanco"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Don Julio Reposado"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "El Jimador Reposado"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Herradura Double Barrel – RRC"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Herradura Legend"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Herradura Silver"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Lalo Blanco"
+        },
+        {
+          "@type": "MenuItem",
+          "name": "Patron Silver"
+        }
+      ]
     }
   ]
 }
@@ -456,6 +1566,7 @@
       <a href="#space">The Space</a>
       <a href="#story">Our Story</a>
       <a href="#menu">Menu</a>
+      <a href="#bar-menu">Bar</a>
       <a href="#visit">Visit</a>
       <a href="reviews/">Reviews</a>
       <a href="https://kiershcateringevents.com/" target="_blank" rel="noopener noreferrer">Catering</a>
@@ -604,86 +1715,91 @@
           <p class="kicker">Menu</p>
           <h2 id="menus-heading">The Menu</h2>
           <p class="menu-edition">1822 12.2026</p>
+        <p class="menu-downloads">
+          <a href="#bar-menu">Bar Menu</a>
+          <a href="menus/1822-food-menu-12-2026.pdf" download="1822-food-menu-12-2026.pdf">Download Food Menu</a>
+          <a href="menus/1822-bar-menu.pdf" download="1822-bar-menu.pdf">Download Bar Menu</a>
+        </p>
         </div>
         <div class="menu-board" data-menu-root>
           <div class="menu-tabs" role="tablist" aria-label="Menu Categories">
-            <button type="button" role="tab" id="tab-all" data-filter="all" aria-selected="true" tabindex="0">All</button>
-            <button type="button" role="tab" id="tab-starters" data-filter="starters" aria-selected="false" tabindex="-1">Starters</button>
-            <button type="button" role="tab" id="tab-salads" data-filter="salads" aria-selected="false" tabindex="-1">Garden Salads &amp; Soup</button>
-            <button type="button" role="tab" id="tab-burgers" data-filter="burgers" aria-selected="false" tabindex="-1">Burgers &amp; Sandwiches</button>
-            <button type="button" role="tab" id="tab-entrees" data-filter="entrees" aria-selected="false" tabindex="-1">Entrées</button>
-            <button type="button" role="tab" id="tab-sides" data-filter="sides" aria-selected="false" tabindex="-1">Southern Sides</button>
-            <button type="button" role="tab" id="tab-desserts" data-filter="desserts" aria-selected="false" tabindex="-1">Desserts</button>
-            <button type="button" role="tab" id="tab-kids" data-filter="kids" aria-selected="false" tabindex="-1">Kid's Menu</button>
+          <button type="button" role="tab" id="tab-all" data-filter="all" aria-selected="true" tabindex="0">All</button>
+          <button type="button" role="tab" id="tab-starters" data-filter="starters" aria-selected="false" tabindex="-1">Starters</button>
+          <button type="button" role="tab" id="tab-salads" data-filter="salads" aria-selected="false" tabindex="-1">Garden Salads &amp; Soup</button>
+          <button type="button" role="tab" id="tab-burgers" data-filter="burgers" aria-selected="false" tabindex="-1">Burgers &amp; Sandwiches</button>
+          <button type="button" role="tab" id="tab-entrees" data-filter="entrees" aria-selected="false" tabindex="-1">Entrées</button>
+          <button type="button" role="tab" id="tab-sides" data-filter="sides" aria-selected="false" tabindex="-1">Southern Sides</button>
+          <button type="button" role="tab" id="tab-desserts" data-filter="desserts" aria-selected="false" tabindex="-1">Desserts</button>
+          <button type="button" role="tab" id="tab-kids" data-filter="kids" aria-selected="false" tabindex="-1">Kid’s Menu</button>
           </div>
         <section class="menu-group" id="menu-starters" data-category="starters">
           <h3>Starters</h3>
           <ul class="dish-grid">
-              <li>
-                <h4>Fried Zucchini</h4>
-                <p>Horseradish aioli</p>
-              </li>
-              <li>
-                <h4>Blistered Shishito Peppers <abbr class="gf" title="Gluten free">GF</abbr></h4>
-                <p>Wasabi soy aioli</p>
-              </li>
-              <li>
-                <h4>Shrimp Brochette <abbr class="gf" title="Gluten free">GF</abbr></h4>
-                <p>Jumbo Gulf shrimp, pepper jack cheese &amp; jalapeño, wrapped in bacon. Cajun remoulade for dipping (5pc)</p>
-              </li>
-              <li>
-                <h4>Shrimp &amp; Crawfish Fondue</h4>
-                <p>Gulf shrimp, Louisiana crawfish, garlic bread</p>
-              </li>
-              <li>
-                <h4>Spinach &amp; Artichoke Dip</h4>
-                <p>Served with fresh tortilla chips</p>
-              </li>
-              <li>
-                <h4>Wings</h4>
-                <p>6pc Texas-sized chicken wings. Buffalo or Garlic Parmesan. Ranch or bleu cheese</p>
-              </li>
+            <li>
+              <h4><span class="dish-name">Fried Zucchini</span><span class="dish-price">11.95</span></h4>
+              <p>Horseradish aioli</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Blistered Shishito Peppers <abbr class="gf" title="Gluten free">GF</abbr></span><span class="dish-price">11.95</span></h4>
+              <p>Wasabi soy aioli</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Shrimp Brochette <abbr class="gf" title="Gluten free">GF</abbr></span><span class="dish-price">14.95</span></h4>
+              <p>Jumbo Gulf shrimp, pepper jack cheese &amp; jalapeño, wrapped in bacon. Cajun remoulade for dipping (5pc)</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Shrimp &amp; Crawfish Fondue</span><span class="dish-price">19.95</span></h4>
+              <p>Gulf shrimp, Louisiana crawfish, garlic bread</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Spinach &amp; Artichoke Dip</span><span class="dish-price">14.95</span></h4>
+              <p>Served with fresh tortilla chips</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Wings</span><span class="dish-price">11.95</span></h4>
+              <p>6pc Texas-sized chicken wings. Buffalo or Garlic Parmesan. Ranch or bleu cheese</p>
+            </li>
           </ul>
-
         </section>
+
         <section class="menu-group" id="menu-salads" data-category="salads">
           <h3>Garden Salads &amp; Soup</h3>
           <ul class="dish-grid">
-              <li>
-                <h4>Chicken &amp; Sausage Gumbo</h4>
-                <p>White rice &amp; garlic bread</p>
-              </li>
-              <li>
-                <h4>Tortilla Soup <abbr class="gf" title="Gluten free">GF</abbr></h4>
-                <p>Classic tortilla soup with fresh carrots, zucchini, yellow squash, tomatoes, shredded chicken, jack cheese &amp; diced avocado topped with crispy tortilla strips</p>
-              </li>
-              <li>
-                <h4>Soup &amp; Salad</h4>
-                <p>Your choice of tortilla soup or chicken &amp; sausage gumbo with a house salad</p>
-              </li>
-              <li>
-                <h4>House Salad</h4>
-                <p>Fresh iceberg &amp; green leaf lettuce, tomatoes, red onions, carrots, grated cheddar &amp; homemade croutons</p>
-              </li>
-              <li>
-                <h4>Classic Caesar Salad</h4>
-                <p>Romaine, croutons, parmesan cheese, tossed in homemade Caesar dressing</p>
-              </li>
-              <li>
-                <h4>Cobb Salad</h4>
-                <p>Green leaf &amp; iceberg mix, bleu cheese, egg, avocado, cherry tomatoes, red onion, bacon &amp; homemade croutons</p>
-                <p class="menu-options">Grilled or crispy chicken · Grilled shrimp</p>
-              </li>
-              <li>
-                <h4>Seafood Salad</h4>
-                <p>Spring mix, red onion, purple cabbage, radish, mango, avocado, cherry tomatoes, feta cheese &amp; strawberries</p>
-                <p class="menu-options">Ahi Tuna · Atlantic Salmon · Gulf Shrimp</p>
-              </li>
-              <li>
-                <h4>Chicken Caesar Salad</h4>
-                <p>Romaine lettuce, croutons, parmesan cheese, tossed in homemade Caesar dressing &amp; topped with grilled chicken</p>
-                <p class="menu-options">Add Avocado · Add Bacon</p>
-              </li>
+            <li>
+              <h4><span class="dish-name">Chicken &amp; Sausage Gumbo</span><span class="dish-price">13.95</span></h4>
+              <p>White rice &amp; garlic bread</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Tortilla Soup <abbr class="gf" title="Gluten free">GF</abbr></span><span class="dish-price">13.95</span></h4>
+              <p>Classic tortilla soup with fresh carrots, zucchini, yellow squash, tomatoes, shredded chicken, jack cheese &amp; diced avocado topped with crispy tortilla strips</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Soup &amp; Salad</span><span class="dish-price">16.95</span></h4>
+              <p>Your choice of tortilla soup or chicken &amp; sausage gumbo with a house salad</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">House Salad</span><span class="dish-price">6.95</span></h4>
+              <p>Fresh iceberg &amp; green leaf lettuce, tomatoes, red onions, carrots, grated cheddar &amp; homemade croutons</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Classic Caesar Salad</span><span class="dish-price">7.95</span></h4>
+              <p>Romaine, croutons, parmesan cheese, tossed in homemade Caesar dressing</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Cobb Salad</span><span class="dish-price">14.95</span></h4>
+              <p>Green leaf &amp; iceberg mix, bleu cheese, egg, avocado, cherry tomatoes, red onion, bacon &amp; homemade croutons</p>
+              <p class="menu-options">grilled or crispy chicken +5 · grilled shrimp +7</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Seafood Salad</span></h4>
+              <p>Spring mix, red onion, purple cabbage, radish, mango, avocado, cherry tomatoes, feta cheese &amp; strawberries</p>
+              <p class="menu-options">Ahi Tuna 19.95 · Atlantic Salmon 21.95 · Gulf Shrimp 18.95</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Chicken Caesar Salad</span><span class="dish-price">17.95</span></h4>
+              <p>Romaine lettuce, croutons, parmesan cheese, tossed in homemade Caesar dressing &amp; topped with grilled chicken</p>
+              <p class="menu-options">Add Avocado 2 · Add Bacon 2</p>
+            </li>
           </ul>
           <div class="menu-notes">
             <p class="menu-note"><abbr class="gf" title="Gluten free">GF</abbr> Our salads are gluten free when ordered without croutons. Crispy chicken is not gluten-free.</p>
@@ -691,184 +1807,564 @@
             <p class="menu-note"><abbr class="gf" title="Gluten free">GF</abbr> Vinaigrette dressings are gluten-free</p>
           </div>
         </section>
+
         <section class="menu-group" id="menu-burgers" data-category="burgers">
           <h3>Burgers &amp; Sandwiches</h3>
-          <p class="menu-subtitle">Served With French Fries</p>
+          <p class="menu-subtitle">Served with French fries</p>
           <ul class="dish-grid">
-              <li>
-                <h4>Double Smash Cheeseburger</h4>
-                <p>Double meat, ½ Lb smash burger, choice of cheese, lettuce, tomato, pickles, red onion, mayo, mustard, brioche bun</p>
-              </li>
-              <li>
-                <h4>1822 Burger</h4>
-                <p>Double meat, ½ Lb smash burger, pepper jack cheese, grilled onions, mushrooms, jalapeños, chipotle mayo, brioche bun</p>
-              </li>
-              <li>
-                <h4>Old 300 Chicken Sandwich</h4>
-                <p>Cilantro lime grilled chicken breast, pepper jack cheese, bacon, avocado, lettuce, tomato, chipotle mayo, brioche bun</p>
-              </li>
-              <li>
-                <h4>Grilled Chicken Sandwich</h4>
-                <p>Grilled chicken breast, choice of cheese, lettuce, tomato, red onions, pickles, mayo, mustard, brioche bun</p>
-              </li>
-              <li>
-                <h4>Jumbo Shrimp Po-Boy</h4>
-                <p>Fried jumbo Gulf shrimp on garlic toasted French bread with arugula, tomato, red onion &amp; Cajun remoulade sauce</p>
-              </li>
-              <li>
-                <h4>Ribeye Steak Sandwich</h4>
-                <p>Thinly sliced grilled ribeye, sautéed mushrooms &amp; onions, provolone cheese, horseradish aioli, arugula, French bread</p>
-              </li>
+            <li>
+              <h4><span class="dish-name">Double Smash Cheeseburger</span><span class="dish-price">15.95</span></h4>
+              <p>Double meat, ½ Lb smash burger, choice of cheese, lettuce, tomato, pickles, red onion, mayo, mustard, brioche bun</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">1822 Burger</span><span class="dish-price">17.95</span></h4>
+              <p>Double meat, ½ Lb smash burger, pepper jack cheese, grilled onions, mushrooms, jalapeños, chipotle mayo, brioche bun</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Old 300 Chicken Sandwich</span><span class="dish-price">17.95</span></h4>
+              <p>Cilantro lime grilled chicken breast, pepper jack cheese, bacon, avocado, lettuce, tomato, chipotle mayo, brioche bun</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Grilled Chicken Sandwich</span><span class="dish-price">15.95</span></h4>
+              <p>Grilled chicken breast, choice of cheese, lettuce, tomato, red onions, pickles, mayo, mustard, brioche bun</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Jumbo Shrimp Po-Boy</span><span class="dish-price">17.95</span></h4>
+              <p>Fried jumbo Gulf shrimp on garlic toasted French bread with arugula, tomato, red onion &amp; Cajun remoulade sauce</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Ribeye Steak Sandwich</span><span class="dish-price">21.95</span></h4>
+              <p>Thinly sliced grilled ribeye, sautéed mushrooms &amp; onions, provolone cheese, horseradish aioli, arugula, French bread</p>
+            </li>
           </ul>
           <div class="menu-notes">
-            <p class="menu-note"><span class="menu-label">Additions</span> Bacon, Mushrooms, Grilled Onions, Avocado, Cheese (Cheddar, American, Provolone, Pepper Jack)</p>
+            <p class="menu-note"><span class="menu-label">Additions</span> Bacon 2, Mushrooms 1, Grilled Onions 1, Avocado 2, Cheese (Cheddar, American, Provolone, Pepper Jack) 1</p>
           </div>
         </section>
+
         <section class="menu-group" id="menu-entrees" data-category="entrees">
           <h3>Entrées</h3>
           <p class="menu-subtitle">Add a House Salad for 4.95</p>
           <ul class="dish-grid">
-              <li>
-                <h4>Fried Chicken Tenders</h4>
-                <p>Crispy tenders, homemade cream gravy &amp; French fries</p>
-              </li>
-              <li>
-                <h4>Pepper Jack Chicken <abbr class="gf" title="Gluten free">GF</abbr></h4>
-                <p>Charbroiled chicken breast, topped with sautéed onions, mushrooms, jalapeños &amp; pepper jack cheese. Served with green beans &amp; mashed potatoes</p>
-              </li>
-              <li>
-                <h4>Chicken Fettuccine Alfredo</h4>
-                <p>Grilled or blackened. Served with garlic bread</p>
-                <p class="menu-options">Sub Blackened Shrimp</p>
-              </li>
-              <li>
-                <h4>Jumbo Gulf Fried Shrimp</h4>
-                <p>8 jumbo shrimp hand battered &amp; fried to a golden brown. Served with French fries</p>
-              </li>
-              <li>
-                <h4>Blackened Texas Redfish<sup class="advisory"><abbr title="See the menu advisory">*</abbr></sup> <abbr class="gf" title="Gluten free">GF</abbr></h4>
-                <p>Blackened redfish with Cajun dirty rice &amp; green beans</p>
-              </li>
-              <li>
-                <h4>French Onion Meatloaf</h4>
-                <p>Topped with brown onion gravy &amp; Gruyere cheese. Served with mashed potatoes &amp; green beans</p>
-              </li>
-              <li>
-                <h4>Black Angus Ribeye 14oz<sup class="advisory"><abbr title="See the menu advisory">*</abbr></sup> <abbr class="gf" title="Gluten free">GF</abbr></h4>
-                <p>Au gratin potatoes &amp; green beans</p>
-              </li>
-              <li>
-                <h4>Steak 1822<sup class="advisory"><abbr title="See the menu advisory">*</abbr></sup></h4>
-                <p>Tender outside skirt steak topped with sautéed mushrooms &amp; our signature cracked peppercorn cream sauce. Served with mashed potatoes &amp; green beans</p>
-              </li>
-              <li>
-                <h4>Shrimp Brochette<sup class="advisory"><abbr title="See the menu advisory">*</abbr></sup> <abbr class="gf" title="Gluten free">GF</abbr></h4>
-                <p>Bacon wrapped Gulf shrimp, jalapeño &amp; pepper jack cheese. Dirty rice &amp; green beans (5pc)</p>
-              </li>
-              <li>
-                <h4>Blackened Gulf Shrimp <abbr class="gf" title="Gluten free">GF</abbr></h4>
-                <p>8 fresh jumbo Gulf shrimp, blackened &amp; served with Cajun dirty rice &amp; green beans</p>
-              </li>
-              <li>
-                <h4>Atlantic Salmon<sup class="advisory"><abbr title="See the menu advisory">*</abbr></sup> <abbr class="gf" title="Gluten free">GF</abbr></h4>
-                <p>Blackened &amp; served with Cajun dirty rice &amp; green beans</p>
-              </li>
-              <li>
-                <h4>Chicken Fried Steak</h4>
-                <p>Mashed potatoes, green beans &amp; homemade cream gravy</p>
-              </li>
-              <li>
-                <h4>Chicken Fried Chicken</h4>
-                <p>Mashed potatoes, green beans &amp; homemade cream gravy</p>
-              </li>
-              <li>
-                <h4>Cilantro Lime Chicken <abbr class="gf" title="Gluten free">GF</abbr></h4>
-                <p>Cilantro lime marinade, tender grilled chicken breast, mashed potatoes &amp; sautéed vegetables</p>
-              </li>
+            <li>
+              <h4><span class="dish-name">Fried Chicken Tenders</span><span class="dish-price">16.95</span></h4>
+              <p>Crispy tenders, homemade cream gravy &amp; French fries</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Pepper Jack Chicken <abbr class="gf" title="Gluten free">GF</abbr></span><span class="dish-price">18.95</span></h4>
+              <p>Charbroiled chicken breast, topped with sautéed onions, mushrooms, jalapeños &amp; pepper jack cheese. Served with green beans &amp; mashed potatoes</p>
+              <p class="menu-options">Naked – no toppings 16.95</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Chicken Fettuccine Alfredo</span><span class="dish-price">19.95</span></h4>
+              <p>Grilled or blackened. Served with garlic bread</p>
+              <p class="menu-options">Sub Blackened Shrimp +4</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Jumbo Gulf Fried Shrimp</span><span class="dish-price">21.95</span></h4>
+              <p>8 jumbo shrimp hand battered &amp; fried to a golden brown. Served with French fries</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Blackened Texas Redfish<sup class="advisory"><abbr title="See the menu advisory">*</abbr></sup> <abbr class="gf" title="Gluten free">GF</abbr></span><span class="dish-price">24.95</span></h4>
+              <p>Blackened redfish with Cajun dirty rice &amp; green beans</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">French Onion Meatloaf</span><span class="dish-price">19.95</span></h4>
+              <p>Topped with brown onion gravy &amp; Gruyere cheese. Served with mashed potatoes &amp; green beans</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Black Angus Ribeye 14oz<sup class="advisory"><abbr title="See the menu advisory">*</abbr></sup> <abbr class="gf" title="Gluten free">GF</abbr></span><span class="dish-price">36.95</span></h4>
+              <p>Au gratin potatoes &amp; green beans</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Steak 1822<sup class="advisory"><abbr title="See the menu advisory">*</abbr></sup></span><span class="dish-price">29.95</span></h4>
+              <p>Tender outside skirt steak topped with sautéed mushrooms &amp; our signature cracked peppercorn cream sauce. Served with mashed potatoes &amp; green beans</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Shrimp Brochette<sup class="advisory"><abbr title="See the menu advisory">*</abbr></sup> <abbr class="gf" title="Gluten free">GF</abbr></span><span class="dish-price">22.95</span></h4>
+              <p>Bacon wrapped Gulf shrimp, jalapeño &amp; pepper jack cheese. Dirty rice &amp; green beans (5pc)</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Blackened Gulf Shrimp <abbr class="gf" title="Gluten free">GF</abbr></span><span class="dish-price">21.95</span></h4>
+              <p>8 fresh jumbo Gulf shrimp, blackened &amp; served with Cajun dirty rice &amp; green beans</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Atlantic Salmon<sup class="advisory"><abbr title="See the menu advisory">*</abbr></sup> <abbr class="gf" title="Gluten free">GF</abbr></span><span class="dish-price">25.95</span></h4>
+              <p>Blackened &amp; served with Cajun dirty rice &amp; green beans</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Chicken Fried Steak</span><span class="dish-price">21.95</span></h4>
+              <p>Mashed potatoes, green beans &amp; homemade cream gravy</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Chicken Fried Chicken</span><span class="dish-price">18.95</span></h4>
+              <p>Mashed potatoes, green beans &amp; homemade cream gravy</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Cilantro Lime Chicken <abbr class="gf" title="Gluten free">GF</abbr></span><span class="dish-price">19.95</span></h4>
+              <p>Cilantro lime marinade, tender grilled chicken breast, mashed potatoes &amp; sautéed vegetables</p>
+            </li>
           </ul>
           <div class="menu-notes">
-            <p class="menu-note"><span class="menu-label">Additions</span> Sautéed Mushrooms, Grilled Onions, Mushrooms &amp; Onions, Cracked Peppercorn Cream Sauce, Fried Or Blackened Shrimp (4)</p>
+            <p class="menu-note"><span class="menu-label">Additions</span> Sautéed Mushrooms 2, Grilled Onions 2, Mushrooms &amp; Onions 3, Cracked Peppercorn Cream Sauce 3, Fried Or Blackened Shrimp (4) 8</p>
           </div>
         </section>
+
         <section class="menu-group" id="menu-sides" data-category="sides">
           <h3>Southern Sides</h3>
-          <p class="menu-subtitle">Made Fresh Daily</p>
+          <p class="menu-subtitle">made fresh daily</p>
           <ul class="dish-grid">
-              <li>
-                <h4>Au Gratin Potatoes <abbr class="gf" title="Gluten free">GF</abbr></h4>
-              </li>
-              <li>
-                <h4>Mashed Potatoes &amp; Cream Gravy</h4>
-              </li>
-              <li>
-                <h4>Broccoli, Rice &amp; Cheese</h4>
-              </li>
-              <li>
-                <h4>Mac &amp; Cheese</h4>
-              </li>
-              <li>
-                <h4>Green Beans <abbr class="gf" title="Gluten free">GF</abbr></h4>
-              </li>
-              <li>
-                <h4>Sautéed Vegetables <abbr class="gf" title="Gluten free">GF</abbr></h4>
-              </li>
-              <li>
-                <h4>Cajun Dirty Rice <abbr class="gf" title="Gluten free">GF</abbr></h4>
-              </li>
-              <li>
-                <h4>French Fries <abbr class="gf" title="Gluten free">GF</abbr></h4>
-              </li>
-              <li>
-                <h4>Hand Battered Onion Rings</h4>
-              </li>
+            <li>
+              <h4><span class="dish-name">Au Gratin Potatoes <abbr class="gf" title="Gluten free">GF</abbr></span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Mashed Potatoes &amp; Cream Gravy</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Broccoli, Rice &amp; Cheese</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Mac &amp; Cheese</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Green Beans <abbr class="gf" title="Gluten free">GF</abbr></span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Sautéed Vegetables <abbr class="gf" title="Gluten free">GF</abbr></span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Cajun Dirty Rice <abbr class="gf" title="Gluten free">GF</abbr></span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">French Fries <abbr class="gf" title="Gluten free">GF</abbr></span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Hand Battered Onion Rings</span><span class="dish-price">+1</span></h4>
+            </li>
           </ul>
-
         </section>
+
         <section class="menu-group" id="menu-desserts" data-category="desserts">
           <h3>Desserts</h3>
           <ul class="dish-grid">
-              <li>
-                <h4>Cheesecake</h4>
-                <p>Topped with strawberry sauce</p>
-              </li>
-              <li>
-                <h4>Pecan Cobbler</h4>
-                <p>Vanilla ice cream</p>
-              </li>
+            <li>
+              <h4><span class="dish-name">Cheesecake</span><span class="dish-price">8.95</span></h4>
+              <p>Topped with strawberry sauce</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Pecan Cobbler</span><span class="dish-price">8.95</span></h4>
+              <p>Vanilla ice cream</p>
+            </li>
           </ul>
-
         </section>
+
         <section class="menu-group" id="menu-kids" data-category="kids">
-          <h3>Kid's Menu</h3>
-          <p class="menu-subtitle">Includes Your Choice Of One Side &amp; A Kid's Drink</p>
+          <h3>Kid’s Menu</h3>
+          <p class="menu-subtitle">Includes your choice of one side &amp; a kid’s drink</p>
           <ul class="dish-grid">
-              <li>
-                <h4>Hamburger</h4>
-              </li>
-              <li>
-                <h4>Corn Dog Bites</h4>
-              </li>
-              <li>
-                <h4>Chicken Tenders</h4>
-              </li>
-              <li>
-                <h4>Mac &amp; Cheese</h4>
-              </li>
-              <li>
-                <h4>Grilled Cheese</h4>
-              </li>
-              <li>
-                <h4>Chicken Alfredo</h4>
-              </li>
+            <li>
+              <h4><span class="dish-name">Hamburger</span><span class="dish-price">8.95</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Corn Dog Bites</span><span class="dish-price">7.95</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Chicken Tenders</span><span class="dish-price">8.95</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Mac &amp; Cheese</span><span class="dish-price">7.95</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Grilled Cheese</span><span class="dish-price">7.95</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Chicken Alfredo</span><span class="dish-price">8.95</span></h4>
+            </li>
           </ul>
-
         </section>
-          <div class="menu-footnotes">
+
+        <div class="menu-footnotes">
           <p><abbr class="gf" title="Gluten free">GF</abbr> 1822 Kitchen &amp; Bar cannot guarantee against the cross contamination of gluten-free products and products which contain gluten.</p>
           <p><sup class="advisory">*</sup> Consuming raw or undercooked meats, poultry, seafood, shellfish or eggs may increase your risk of foodborne illness, especially if you have certain medical conditions. Before placing your order, please inform your server if a person in your party has a food allergy.</p>
           <p>A suggested gratuity of 18% to 20% is customary. The amount of gratuity is discretionary. 20% auto-gratuity on parties of 8 or more.</p>
-          </div>
         </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="bar-menu" aria-labelledby="bar-menu-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Bar</p>
+          <h2 id="bar-menu-heading">Bar Menu</h2>
+          <p class="menu-edition">1822 12.2026</p>
+        <p class="menu-downloads">
+          <a href="#menu">Food Menu</a>
+          <a href="menus/1822-food-menu-12-2026.pdf" download="1822-food-menu-12-2026.pdf">Download Food Menu</a>
+          <a href="menus/1822-bar-menu.pdf" download="1822-bar-menu.pdf">Download Bar Menu</a>
+        </p>
+        </div>
+        <section class="menu-group" id="bar-happy-hour">
+          <h3>Happy Hour</h3>
+          <p class="menu-subtitle">Monday – Friday 3pm – 6pm</p>
+          <p class="menu-subtitle">Drinks</p>
+          <ul class="dish-grid">
+            <li>
+              <h4><span class="dish-name">$1 off All Draft Beer</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">$2 off All House Wine by the Glass</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">$1 off Tito’s</span></h4>
+            </li>
+          </ul>
+        </section>
+
+        <section class="menu-group" id="bar-cocktails">
+          <h3>Cocktails</h3>
+          <ul class="dish-grid">
+            <li>
+              <h4><span class="dish-name">Smoked Brown Sugar Old Fashioned</span><span class="dish-price">15</span></h4>
+              <p>Garrison Brothers bourbon, brown sugar, aromatic bitters &amp; smoked with hickory</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Dragon Fruit Cosmopolitan</span><span class="dish-price">14</span></h4>
+              <p>Ketel One vodka, Cointreau, cranberry, lime &amp; dragon fruit purée</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Smoked Cinnamon Maple Manhattan</span><span class="dish-price">14</span></h4>
+              <p>Woodford Reserve bourbon, sweet vermouth &amp; aromatic bitters</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Strawberry Mint Lemonade</span><span class="dish-price">13</span></h4>
+              <p>Tito’s vodka, strawberry, fresh lemon, mint &amp; lemonade</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Gold Rush</span><span class="dish-price">14</span></h4>
+              <p>Buffalo Trace bourbon, hot honey syrup &amp; fresh lemon juice</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Spicy Blackberry Margarita</span><span class="dish-price">14</span></h4>
+              <p>Lalo tequila, blackberry, lime, agave &amp; fire bitters</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Kentucky Bourbon Pear Mule</span><span class="dish-price">15</span></h4>
+              <p>Woodford Reserve bourbon, pear liqueur, salted caramel &amp; simple syrup</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Herradura Double Barrel Select Margarita</span><span class="dish-price">15</span></h4>
+              <p>Herradura Double Barrel Select Reposado, Grand Marnier, lime &amp; agave</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Espresso Martini</span><span class="dish-price">15</span></h4>
+              <p>Grey Goose vodka, Della Coffee espresso, coffee liqueur &amp; simple syrup</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">House Margarita</span><span class="dish-price">13</span></h4>
+              <p>El Jimador Tequila, orange liqueur, lemon and lime juice &amp; agave. Frozen or on the Rocks</p>
+            </li>
+          </ul>
+        </section>
+
+        <section class="menu-group" id="bar-classics">
+          <h3>Classics</h3>
+          <ul class="dish-grid">
+            <li>
+              <h4><span class="dish-name">Old Fashioned</span><span class="dish-price">13</span></h4>
+              <p>Maker’s Mark bourbon, Angostura bitters &amp; orange peel</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">French 75</span><span class="dish-price">13</span></h4>
+              <p>Tanqueray gin, lemon, simple syrup &amp; bubbles</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">White Cosmopolitan</span><span class="dish-price">13</span></h4>
+              <p>Texas Tail, St. Germain Elderflower, White Cranberry &amp; lemon</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Sangria 1822</span><span class="dish-price">13</span></h4>
+              <p>House-made red sangria</p>
+            </li>
+          </ul>
+        </section>
+
+        <section class="menu-group" id="bar-bottled-beer">
+          <h3>Bottled Beer</h3>
+          <ul class="dish-grid">
+            <li>
+              <h4><span class="dish-name">Coors Light</span><span class="dish-price">4.95</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Mich Ultra Zero</span><span class="dish-price">4.95</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Corona Premier</span><span class="dish-price">5.75</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Miller Lite</span><span class="dish-price">4.95</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Dos Equis Ambar</span><span class="dish-price">5.75</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Shiner</span><span class="dish-price">5.50</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Michelob Ultra</span><span class="dish-price">4.95</span></h4>
+            </li>
+          </ul>
+        </section>
+
+        <section class="menu-group" id="bar-draft-beer">
+          <h3>Draft Beer</h3>
+          <p class="menu-subtitle">Pint</p>
+          <ul class="dish-grid">
+            <li>
+              <h4><span class="dish-name">Michelob Ultra</span><span class="dish-price">4.95</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Dos XX</span><span class="dish-price">5.95</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Saint Arnold Art Car IPA</span><span class="dish-price">5.95</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Saint Arnold Lawnmower</span><span class="dish-price">5.95</span></h4>
+            </li>
+          </ul>
+        </section>
+
+        <section class="menu-group" id="bar-sparkling">
+          <h3>Sparkling</h3>
+          <ul class="dish-grid">
+            <li>
+              <h4><span class="dish-name">La Marca Prosecco</span><span class="dish-price">9</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Moet &amp; Chandon Imperial Brut</span><span class="dish-price">17 | 75</span></h4>
+            </li>
+          </ul>
+        </section>
+
+        <section class="menu-group" id="bar-white-wine">
+          <h3>White Wine</h3>
+          <ul class="dish-grid">
+            <li>
+              <h4><span class="dish-name">La Crema Chardonnay Sonoma</span><span class="dish-price">14 | 49</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Santa Margherita Pinot Grigio Italy</span><span class="dish-price">12 | 38</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Kim Crawford Sauvignon Blanc</span><span class="dish-price">13 | 46</span></h4>
+              <p>New Zealand</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Whitehaven Sauvignon Blanc</span><span class="dish-price">14 | 49</span></h4>
+              <p>New Zealand</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Domaine Sautereau Sancerre</span><span class="dish-price">75</span></h4>
+            </li>
+          </ul>
+        </section>
+
+        <section class="menu-group" id="bar-red-wine">
+          <h3>Red Wine</h3>
+          <ul class="dish-grid">
+            <li>
+              <h4><span class="dish-name">The Prisoner Blend Napa</span><span class="dish-price">15 | 55</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">The Red Schooner Malbec Napa</span><span class="dish-price">13 | 45</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Goldeneye Pinot Noir</span><span class="dish-price">24 | 95</span></h4>
+              <p>Anderson Valley</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Austin Hope Cabernet Sauvignon</span><span class="dish-price">19 | 85</span></h4>
+              <p>Paso Robles</p>
+            </li>
+            <li>
+              <h4><span class="dish-name">Caymus Cabernet Sauvignon Napa</span><span class="dish-price">140</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Silver Oak Cabernet Sauvignon</span><span class="dish-price">150</span></h4>
+              <p>Alexander Valley</p>
+            </li>
+          </ul>
+        </section>
+
+        <section class="menu-group" id="bar-texas-republic">
+          <h3>Texas Republic</h3>
+          <ul class="dish-grid">
+            <li>
+              <h4><span class="dish-name">“Angelina” Sweet White</span><span class="dish-price">14 | 55</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">“The Empresario” Sangiovese</span><span class="dish-price">15 | 60</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">“Come and Take It” Petite Sirah</span><span class="dish-price">15 | 60</span></h4>
+            </li>
+          </ul>
+        </section>
+
+        <section class="menu-group" id="bar-bourbon">
+          <h3>Bourbon &amp; Whiskey</h3>
+          <ul class="dish-grid">
+            <li>
+              <h4><span class="dish-name">Blanton’s</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Garrison Brothers – Small Batch</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Buffalo Trace</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Jack Daniel’s Black</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Charles Goodnight</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Maker’s Mark</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Crown Royal</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Weller</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Eagle Rare 10</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Woodford Reserve</span></h4>
+            </li>
+          </ul>
+        </section>
+
+        <section class="menu-group" id="bar-vodka">
+          <h3>Vodka</h3>
+          <ul class="dish-grid">
+            <li>
+              <h4><span class="dish-name">Deep Eddy Lemon</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Ketel One</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Grey Goose</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Texas Tail</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Grey Goose Vanilla</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Tito’s</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Goodnight Loving</span></h4>
+            </li>
+          </ul>
+        </section>
+
+        <section class="menu-group" id="bar-rum">
+          <h3>Rum</h3>
+          <ul class="dish-grid">
+            <li>
+              <h4><span class="dish-name">Bacardi</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Diplomatico</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Blue Chair Key Lime</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Kraken</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Blue Chair White</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Malibu</span></h4>
+            </li>
+          </ul>
+        </section>
+
+        <section class="menu-group" id="bar-scotch">
+          <h3>Scotch</h3>
+          <ul class="dish-grid">
+            <li>
+              <h4><span class="dish-name">Johnnie Walker Black</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Macallan 12</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Macallan 18</span></h4>
+            </li>
+          </ul>
+        </section>
+
+        <section class="menu-group" id="bar-gin">
+          <h3>Gin</h3>
+          <ul class="dish-grid">
+            <li>
+              <h4><span class="dish-name">Hendrick’s</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Monkey 47</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Tanqueray</span></h4>
+            </li>
+          </ul>
+        </section>
+
+        <section class="menu-group" id="bar-tequila">
+          <h3>Tequila</h3>
+          <ul class="dish-grid">
+            <li>
+              <h4><span class="dish-name">Clase Azul</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Don Julio 1942</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Don Julio Blanco</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Don Julio Reposado</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">El Jimador Reposado</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Herradura Double Barrel – RRC</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Herradura Legend</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Herradura Silver</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Lalo Blanco</span></h4>
+            </li>
+            <li>
+              <h4><span class="dish-name">Patron Silver</span></h4>
+            </li>
+          </ul>
+        </section>
+
       </div>
     </section>
 
@@ -918,6 +2414,7 @@
           </dl>
           <p class="visit-links">
             <a href="#menu">Menu</a>
+            <a href="#bar-menu">Bar Menu</a>
             <a href="https://maps.google.com/?cid=8378227119734815829" target="_blank" rel="noopener">Get Directions</a>
             <a href="https://maps.google.com/?q=14008+Memorial+Drive+Suite+F+Houston+TX+77079" target="_blank" rel="noopener">Find The Table</a>
           </p>
@@ -998,6 +2495,7 @@
       </div>
       <div class="footer-links">
         <a href="#menu">Menu</a>
+        <a href="#bar-menu">Bar Menu</a>
         <a href="reviews/">Reviews</a>
         <a href="https://kiershcateringevents.com/" target="_blank" rel="noopener noreferrer">Catering &amp; Events</a>
         <a href="https://www.facebook.com/people/1822-Kitchen-Bar/61570801831789/" target="_blank" rel="noopener noreferrer">Find Us On Facebook</a>
