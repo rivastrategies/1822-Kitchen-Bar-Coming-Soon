@@ -12,7 +12,7 @@ class Page(HTMLParser):
         if tag=='h1': self.h1+=1
         if 'id' in attrs: self.ids.append(attrs['id'])
 
-PAGES = ['index.html','careers/index.html','404.html','privacy-policy/index.html','terms/index.html','accessibility/index.html']
+PAGES = ['index.html','careers/index.html','reviews/index.html','404.html','privacy-policy/index.html','terms/index.html','accessibility/index.html']
 for filename in PAGES:
     path=ROOT/filename; html=path.read_text(); p=Page(path); p.feed(html)
     assert p.h1==1, filename
