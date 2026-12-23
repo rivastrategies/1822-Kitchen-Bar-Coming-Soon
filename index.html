@@ -39,6 +39,7 @@
   <link rel="stylesheet" href="site-updates.css">
   <script defer src="site-config.js"></script>
   <script defer src="site.js"></script>
+  <script defer src="/consent.js"></script>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -1556,22 +1557,23 @@
   </script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
+  <a class="skip" href="#main">Skip To Main Content</a>
   <header class="site-header">
-    <a class="brand" href="#main" aria-label="1822 Kitchen & Bar home">
+    <a class="brand" href="#main" aria-label="1822 Kitchen & Bar Home">
       <img src="assets/brand/header-badge-v1.webp" alt="1822 Kitchen & Bar" width="400" height="240">
     </a>
-    <nav class="site-nav" aria-label="Main navigation">
+    <nav class="site-nav" aria-label="Main Navigation">
       <a href="#space">The Space</a>
       <a href="#story">Our Story</a>
       <a href="#menu">Menu</a>
       <a href="#bar-menu">Bar</a>
       <a href="#visit">Visit</a>
+      <a href="reviews/">Reviews</a>
       <a href="https://kiershcateringevents.com/" target="_blank" rel="noopener noreferrer">Catering</a>
     </nav>
   </header>
 
-  <main id="main">
+  <main id="main" tabindex="-1">
     <section class="hero" aria-labelledby="headline">
       <div class="hero-media">
         <picture>
@@ -1720,7 +1722,7 @@
         </p>
         </div>
         <div class="menu-board" data-menu-root>
-          <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+          <div class="menu-tabs" role="tablist" aria-label="Menu Categories">
           <button type="button" role="tab" id="tab-all" data-filter="all" aria-selected="true" tabindex="0">All</button>
           <button type="button" role="tab" id="tab-starters" data-filter="starters" aria-selected="false" tabindex="-1">Starters</button>
           <button type="button" role="tab" id="tab-salads" data-filter="salads" aria-selected="false" tabindex="-1">Garden Salads &amp; Soup</button>
@@ -2412,7 +2414,6 @@
           </dl>
           <p class="visit-links">
             <a href="#menu">Menu</a>
-        <a href="#bar-menu">Bar Menu</a>
             <a href="#bar-menu">Bar Menu</a>
             <a href="https://maps.google.com/?cid=8378227119734815829" target="_blank" rel="noopener">Get Directions</a>
             <a href="https://maps.google.com/?q=14008+Memorial+Drive+Suite+F+Houston+TX+77079" target="_blank" rel="noopener">Find The Table</a>
@@ -2466,14 +2467,10 @@
         </div>
       </div>
       <figure class="visit-map">
-        <iframe
-          title="Map to 1822 Kitchen & Bar at 14008 Memorial Drive, Suite F, Houston, TX 77079"
-          src="https://www.google.com/maps?q=1822+Kitchen+%26+Bar,+14008+Memorial+Dr+Suite+F,+Houston,+TX+77079&amp;output=embed"
-          width="600"
-          height="450"
-          loading="lazy"
-          referrerpolicy="no-referrer-when-downgrade"
-          allowfullscreen></iframe>
+        <div class="map-placeholder" data-map-placeholder>
+          <p>Google Maps stays off until you ask for it. Showing the map can let Google set cookies and receive your IP address.</p>
+          <button type="button" class="button" data-load-map>Show Map</button>
+        </div>
         <figcaption><a href="https://maps.google.com/?cid=8378227119734815829" target="_blank" rel="noopener">Get Directions</a></figcaption>
       </figure>
       </div>
@@ -2484,7 +2481,7 @@
   <footer class="site-footer">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a class="brand" href="#main" aria-label="1822 Kitchen & Bar home">
+        <a class="brand" href="#main" aria-label="1822 Kitchen & Bar Home">
           <img src="assets/brand/header-badge-v1.webp" alt="1822 Kitchen & Bar" width="400" height="240">
         </a>
         <p>Texas roots. A new table on Memorial Drive.</p>
@@ -2498,12 +2495,17 @@
       </div>
       <div class="footer-links">
         <a href="#menu">Menu</a>
+        <a href="#bar-menu">Bar Menu</a>
+        <a href="reviews/">Reviews</a>
         <a href="https://kiershcateringevents.com/" target="_blank" rel="noopener noreferrer">Catering &amp; Events</a>
         <a href="https://www.facebook.com/people/1822-Kitchen-Bar/61570801831789/" target="_blank" rel="noopener noreferrer">Find Us On Facebook</a>
         <a href="https://maps.google.com/?q=14008+Memorial+Drive+Suite+F+Houston+TX+77079" target="_blank" rel="noopener">Find The Table</a>
         <a href="careers/">Careers</a>
         <a href="https://redriverrestaurants.com/">Red River Restaurants</a>
-        <a href="https://redriverrestaurants.com/privacy-policy/">Privacy Policy</a>
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/terms/">Terms Of Service</a>
+        <a href="/accessibility/">Accessibility Statement</a>
+        <button type="button" class="cookie-settings" data-cookie-settings>Cookie Settings</button>
       </div>
     </div>
     <p class="copyright">© 2026 1822 Kitchen &amp; Bar</p>
