@@ -289,7 +289,7 @@ figcaption {
   -webkit-overflow-scrolling: touch;
   scrollbar-width: thin;
 }
-.menu-jump { margin: 0 0 0.35rem; }
+.menu-jump { margin: -1.4rem 0 0.15rem; }
 .menu-category-jumps {
   margin: 0 0 1.15rem;
   padding-bottom: 0.15rem;
