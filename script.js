@@ -72,6 +72,26 @@
     });
   }
 
+  function revealMenuTarget(id) {
+    const target = id && document.getElementById(id);
+    if (!target || !menuRoot.contains(target)) return null;
+    if (target.hidden) applyFilter('all');
+    return target;
+  }
+
+  document.querySelectorAll('.menu-category-jumps a').forEach(function (link) {
+    link.addEventListener('click', function () {
+      const id = (link.getAttribute('href') || '').replace('#', '');
+      revealMenuTarget(id);
+    });
+  });
+
+  if (location.hash) revealMenuTarget(location.hash.slice(1));
+  window.addEventListener('hashchange', function () {
+    const target = revealMenuTarget(location.hash.slice(1));
+    if (target) target.scrollIntoView();
+  });
+
   tabs.forEach(function (tab, index) {
     tab.addEventListener('click', function () {
       applyFilter(tab.getAttribute('data-filter'));

@@ -17,6 +17,9 @@
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 5.4rem; }
+#menu, #bar-menu, #visit, #menus-heading, #bar-menu-heading, #visit-heading, .menu-group {
+  scroll-margin-top: 5.6rem;
+}
 body {
   margin: 0;
   color: var(--ink);
@@ -275,6 +278,34 @@ figcaption {
   text-decoration: underline;
   text-underline-offset: 0.25em;
 }
+.menu-jump,
+.menu-category-jumps {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 0.15rem 1.35rem;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+}
+.menu-jump { margin: 0 0 0.35rem; }
+.menu-category-jumps {
+  margin: 0 0 1.15rem;
+  padding-bottom: 0.15rem;
+}
+.menu-jump a,
+.menu-category-jumps a {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  white-space: nowrap;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+.menu-jump a:hover,
+.menu-category-jumps a:hover { color: var(--brass-deep); }
 .menu-tabs {
   display: flex;
   flex-wrap: wrap;
@@ -634,12 +665,7 @@ figcaption {
   line-height: 1.65;
 }
 .review-source { margin-top: auto; padding-top: 1rem; color: var(--brass-deep); font-weight: 500; }
-.reviews-cta .hero-links { margin-top: 0; }
-.reviews-cta .text-link {
-  display: inline-flex;
-  align-items: center;
-  min-height: 48px;
-}
+.reviews-hero .hero-links + .hero-links { margin-top: 0.35rem; }
 
 .careers-hero {
   display: grid;
@@ -718,6 +744,10 @@ figcaption {
 }
 
 @media (max-width: 720px) {
+  html { scroll-padding-top: 8.6rem; }
+  #menu, #bar-menu, #visit, #menus-heading, #bar-menu-heading, #visit-heading, .menu-group {
+    scroll-margin-top: 8.8rem;
+  }
   .wrap { width: min(var(--measure), calc(100% - 2rem)); }
   .site-header, .masthead { flex-wrap: wrap; align-items: center; row-gap: 0.15rem; }
   .brand { width: 86px; }
